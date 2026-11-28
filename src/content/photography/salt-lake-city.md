@@ -29,7 +29,7 @@ photoCount: 18
 
 <div class="photos photos-2 wide"><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-05-d115f6ea.jpg" width="1800" height="1200" alt="Steep upward view of the temple's three central towers and tall windows" loading="lazy" decoding="async"></figure><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-06-4d04844e.jpg" width="1800" height="1200" alt="Close detail of crenellated parapets and pinnacles, white stone against black sky" loading="lazy" decoding="async"></figure></div>
 
-<figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-steps-9eab240a.jpg" width="1800" height="1200" alt="A zig-zag shadow climbing wide granite steps at night" loading="lazy" decoding="async"><figcaption>Temple steps after dark</figcaption></figure>
+<figure style="--ar:1.5013"><img src="/photography/salt-lake-city/salt-lake-city-steps-ai-e80264e4.jpg" width="1800" height="1199" alt="A zig-zag shadow climbing wide granite steps at night" loading="lazy" decoding="async"><figcaption>Temple steps after dark · AI-rebuilt from my original</figcaption></figure>
 
 <h2>Downtown</h2>
 
