@@ -6,7 +6,7 @@ cover: "/photography/salt-lake-city/salt-lake-city-03.jpg"
 tags: ["Architecture", "Salt Lake City"]
 theme: "dark"
 group: "cities"
-photoCount: 17
+photoCount: 18
 ---
 
 <p class="lede">Two days in Salt Lake City, October 2026, and most of it spent looking up.</p>
@@ -36,6 +36,8 @@ photoCount: 17
 <h2>Downtown</h2>
 
 <p>A few blocks away the city is brick, steel and neon: an old sign tower, a fire escape climbing a blank wall, a wire-mesh lamp doubled in glass, and glass lit from inside.</p>
+
+<div class="split split-right"><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-cornice.jpg" width="1200" height="1800" alt="A white terracotta facade and its carved cornice running straight up against a blue sky with soft cloud" loading="lazy" decoding="async"></figure><div class="split-text"><p>Half the frame is sky on purpose. The building only gets the right-hand edge, so the cornice reads as a line of carved light against the blue.</p></div></div>
 
 <div class="photos photos-3"><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-09.jpg" width="1200" height="1800" alt="The Walker Center sign tower against a clear blue sky" loading="lazy" decoding="async"></figure><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-10.jpg" width="1200" height="1800" alt="A brick tower with a zig-zag fire escape against blue sky" loading="lazy" decoding="async"></figure><figure style="--ar:0.7528"><img src="/photography/salt-lake-city/salt-lake-city-11.jpg" width="1355" height="1800" alt="A wire-mesh pendant lamp hanging from a white ceiling, doubled in the glass below it" loading="lazy" decoding="async"></figure></div>
 
