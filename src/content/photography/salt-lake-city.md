@@ -1,6 +1,6 @@
 ---
 title: "Salt Lake City"
-description: "Salt Lake City in October 2026 by Gary Crossey: Temple Square reflected by day and lit at night, its spires and gold angel, and the towers, fire escapes and alleys of downtown."
+description: "Ten days in Salt Lake City, October 2026, by Gary Crossey: Temple Square reflected by day and lit at night, its spires and gold angel, and the towers, fire escapes and alleys of downtown."
 pubDate: "2026-10-21"
 cover: "/photography/salt-lake-city/salt-lake-city-03.jpg"
 tags: ["Architecture", "Salt Lake City"]
@@ -9,9 +9,11 @@ group: "cities"
 photoCount: 18
 ---
 
-<p class="lede">Two days in Salt Lake City, October 2026, and most of it spent looking up.</p>
+<p class="lede">Ten days in Salt Lake City, October 2026, and most of them spent looking up.</p>
 
-<p>Temple Square is built to be seen from a distance, but the detail is in the edges: crenellations, pinnacles, a gold figure on a white ball. I went back after dark, when the floodlights turn the granite white against a black sky, and again the next afternoon when the reflecting pool doubled the whole building.</p>
+<p>It's a great city to walk. Temple Square is built to be seen from a distance, but the detail is in the edges: crenellations, pinnacles, a gold figure on a white ball. I went back after dark, when the floodlights turn the granite white against a black sky, and again in the afternoon when the reflecting pool doubled the whole building.</p>
+
+<p>In between: downtown's old brick and terracotta, glass towers lit from inside, and a long lunch at Eva's, poached egg, asparagus, prosciutto and a glass of wine, good food and good conversation.</p>
 
 <h2>Reflections</h2>
 
