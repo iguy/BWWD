@@ -15,7 +15,7 @@ photoCount: 17
 
 <h2>Reflections</h2>
 
-<div class="photos photos-2"><figure style="--ar:0.7528"><img src="/photography/salt-lake-city/salt-lake-city-01.jpg" width="1355" height="1800" alt="Salt Lake Temple and its spires mirrored in a still reflecting pool under a cloudy sky" loading="lazy" decoding="async"><figcaption>Reflecting pool, afternoon</figcaption></figure><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-02.jpg" width="1800" height="1200" alt="The temple spires upside down in black water at night, lit white" loading="lazy" decoding="async"><figcaption>The same spires after dark</figcaption></figure></div>
+<div class="photos photos-2"><figure style="--ar:0.5622"><img src="/photography/salt-lake-city/salt-lake-city-01.jpg" width="1012" height="1800" alt="The Salt Lake Temple straight on, its three east spires mirrored in the rippled reflecting pool" loading="lazy" decoding="async"><figcaption>Reflecting pool, afternoon</figcaption></figure><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-02.jpg" width="1800" height="1200" alt="The temple spires upside down in black water at night, lit white" loading="lazy" decoding="async"><figcaption>The same spires after dark</figcaption></figure></div>
 
 <h2>Temple Square by day</h2>
 
