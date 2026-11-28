@@ -23,6 +23,8 @@ photoCount: 7
 
 <div class="stagger stagger-flip"><figure><img src="/photography/fog-lifting/fog-lifting-f633bdee.jpg" width="2000" height="1333" alt="A row of rust-leaved oaks along a green field, fog filling the valley behind them" loading="lazy" decoding="async"></figure><figure><img src="/photography/fog-lifting/fog-lifting-963debd8.jpg" width="2000" height="1333" alt="Close tangle of pines, bare birches and the last yellow leaves above a grassy slope" loading="lazy" decoding="async"></figure></div>
 
-<p>By 9:03 there was blue sky over the ridge. The fog was gone, and so was the picture.</p>
+<p>This is what I love about a morning like this: the place changes while you watch it. On a clear day, that line of trees on the hilltop gets lost. It's one small stand against miles of mountain and pasture, and your eye goes straight past it. With the fog filling the valley behind, it's the only thing out there.</p>
+
+<p>Then the blue came back over the ridge, and the trees went back to being part of the view.</p>
 
 <figure class="bleed"><img src="/photography/fog-lifting/fog-lifting-b6db2ff9.jpg" width="2000" height="1125" alt="A line of autumn trees on a green hilltop as the fog thins and a blue ridge appears above" loading="lazy" decoding="async"></figure>
