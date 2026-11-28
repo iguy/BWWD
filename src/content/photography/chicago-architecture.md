@@ -5,6 +5,7 @@ pubDate: "2025-07-18"
 cover: "/photography/chicago-architecture/chicago-architecture-d6274776.jpg"
 tags: ["Architecture", "Chicago"]
 legacy: true
+group: "cities"
 photoCount: 10
 ---
 

@@ -11,7 +11,8 @@ const photography = defineCollection({
     coverSet: z.array(z.string()).optional(), // several images shown together as the thumbnail
     coverLayout: z.enum(['row', 'grid']).optional(), // row: tall screens side by side; grid: 2x2
     theme: z.enum(['light', 'dark']).optional(),
-    layout: z.enum(['immersive']).optional(), // immersive: full-bleed photos over a faded backdrop of the photo in view
+    layout: z.enum(['immersive']).optional(),
+    group: z.enum(['cities']).optional(), // stories in a group link to each other at the bottom of the page // immersive: full-bleed photos over a faded backdrop of the photo in view
     tags: z.array(z.string()).default([]),
     photoCount: z.number(),
     legacy: z.boolean().default(false),

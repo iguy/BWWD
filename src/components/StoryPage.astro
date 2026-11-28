@@ -3,7 +3,7 @@
 //   legacy stories at the root (/asheville-rugby/) — kept to preserve WordPress URLs and rankings
 //   new stories under /photography/<slug>/
 import Layout from '../layouts/Layout.astro';
-import { render, type CollectionEntry } from 'astro:content';
+import { render, getCollection, type CollectionEntry } from 'astro:content';
 import { storyPath, absolute } from '../lib/stories';
 
 interface Props {
@@ -15,6 +15,12 @@ const { story, newer, older } = Astro.props;
 const { Content } = await render(story);
 const { title, description, pubDate, photoCount } = story.data;
 const immersive = story.data.layout === 'immersive';
+// Grouped stories (e.g. cities) link to the others in their group at the foot of the page.
+const group = story.data.group;
+const siblings = group
+  ? (await getCollection('photography', (s) => s.data.group === group && s.id !== story.id)).sort((a, b) => b.data.pubDate.localeCompare(a.data.pubDate))
+  : [];
+const groupLabel = group === 'cities' ? 'Other cities' : 'More in this series';
 const cover = absolute(story.data.cover);
 const dateLabel = new Date(pubDate + 'T12:00:00').toLocaleDateString('en-US', {
   month: 'long', day: 'numeric', year: 'numeric',
@@ -52,6 +58,21 @@ const jsonLd = {
     <article class="story">
       <Content />
     </article>
+
+    {siblings.length > 0 && (
+      <section class="group" aria-labelledby="group-title">
+        <h2 id="group-title">{groupLabel}</h2>
+        <div class="group-grid">
+          {siblings.map((s) => (
+            <a class="group-card" href={storyPath(s)}>
+              <img src={s.data.cover} alt="" loading="lazy" decoding="async" />
+              <span class="group-meta">{s.data.pubDate.slice(0, 4)} · {s.data.photoCount} photos</span>
+              <span class="group-name">{s.data.title}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
 
     <aside class="cta">
       <p>Want your event, team or performance photographed like this?</p>
@@ -418,4 +439,16 @@ const jsonLd = {
   .story :global(.cycle.is-cycling img) { width: 100%; height: 100%; object-fit: cover; transform: scale(1); transition: transform 7s ease-out, opacity 0.2s; box-shadow: 0 40px 90px -40px rgba(0, 0, 0, 0.9); }
   .story :global(.cycle.is-cycling figure.on img) { transform: scale(1.04); }
   .story :global(.cycle-count) { text-align: center; font-size: 0.8rem; letter-spacing: 0.2em; color: var(--ink-soft); margin: 1rem auto 3rem; }
+
+  .story :global(.photos.narrow-row) { max-width: 680px; }
+  /* ---------- Group links (Other cities) ---------- */
+  .group { margin: 5rem auto 0; }
+  .group h2 { font-size: 0.85rem; font-family: var(--font-body); letter-spacing: 0.18em; text-transform: uppercase; color: var(--brass); margin: 0 0 1.25rem; font-weight: 600; }
+  .group-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.5rem; }
+  .group-card { text-decoration: none; color: var(--ink); display: block; }
+  .group-card img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; transition: opacity 0.2s; }
+  .group-card:hover img { opacity: 0.85; }
+  .group-meta { display: block; margin-top: 0.7rem; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); }
+  .group-name { display: block; font-family: var(--font-display); font-size: 1.35rem; line-height: 1.2; margin-top: 0.2rem; }
+  .group-card:hover .group-name { color: var(--brass); }
 </style>

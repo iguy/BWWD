@@ -5,6 +5,7 @@ pubDate: "2023-01-28"
 cover: "/photography/new-york-2023/new-york-01.jpg"
 tags: []
 legacy: true
+group: "cities"
 photoCount: 24
 ---
 

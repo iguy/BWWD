@@ -1,0 +1,36 @@
+---
+title: "Salt Lake City"
+description: "Salt Lake City in October 2026 by Gary Crossey: Temple Square reflected by day and lit at night, its spires and gold angel, and the towers, fire escapes and alleys of downtown."
+pubDate: "2026-10-21"
+cover: "/photography/salt-lake-city/salt-lake-city-03.jpg"
+tags: ["Architecture", "Salt Lake City"]
+theme: "dark"
+group: "cities"
+photoCount: 13
+---
+
+<p class="lede">Two days in Salt Lake City, October 2026, and most of it spent looking up.</p>
+
+<p>Temple Square is built to be seen from a distance, but the detail is in the edges: crenellations, pinnacles, a gold figure on a white ball. I went back after dark, when the floodlights turn the granite white against a black sky, and again the next afternoon when the reflecting pool doubled the whole building.</p>
+
+<h2>Reflections</h2>
+
+<div class="photos photos-2"><figure style="--ar:0.7528"><img src="/photography/salt-lake-city/salt-lake-city-01.jpg" width="1355" height="1800" alt="Salt Lake Temple and its spires mirrored in a still reflecting pool under a cloudy sky" loading="lazy" decoding="async"><figcaption>Reflecting pool, afternoon</figcaption></figure><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-02.jpg" width="1800" height="1200" alt="The temple spires upside down in black water at night, lit white" loading="lazy" decoding="async"><figcaption>The same spires after dark</figcaption></figure></div>
+
+<h2>Temple Square at night</h2>
+
+<figure class="wide" style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-03.jpg" width="1800" height="1200" alt="The floodlit Salt Lake Temple at night, purple light on the building beside it" loading="lazy" decoding="async"></figure>
+
+<div class="photos photos-2"><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-04.jpg" width="1800" height="1200" alt="Looking up at the temple's lit east towers, a small moon to the left" loading="lazy" decoding="async"></figure><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-05.jpg" width="1800" height="1200" alt="Steep upward view of the temple's three central towers and tall windows" loading="lazy" decoding="async"></figure></div>
+
+<div class="photos photos-2"><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-06.jpg" width="1800" height="1200" alt="Close detail of crenellated parapets and pinnacles, white stone against black sky" loading="lazy" decoding="async"></figure><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-07.jpg" width="1800" height="1200" alt="The temple's spires at night with the gold angel on the tallest" loading="lazy" decoding="async"></figure></div>
+
+<figure class="narrow" style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-08.jpg" width="1800" height="1200" alt="The gold angel statue with a trumpet, lit against a black sky" loading="lazy" decoding="async"><figcaption>The angel Moroni</figcaption></figure>
+
+<h2>Downtown</h2>
+
+<p>A few blocks away the city is brick, steel and neon: an old sign tower, a fire escape climbing a blank wall, a car waiting at the far end of an alley, and glass lit from inside.</p>
+
+<div class="photos photos-3"><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-09.jpg" width="1200" height="1800" alt="The Walker Center sign tower against a clear blue sky" loading="lazy" decoding="async"></figure><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-10.jpg" width="1200" height="1800" alt="A brick tower with a zig-zag fire escape against blue sky" loading="lazy" decoding="async"></figure><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-11.jpg" width="1200" height="1800" alt="A dark alley tunnel with a parked car framed in light at the far end" loading="lazy" decoding="async"></figure></div>
+
+<div class="photos photos-2 narrow-row"><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-12.jpg" width="1200" height="1800" alt="Curved white bands of light stacked up a dark facade" loading="lazy" decoding="async"></figure><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-13.jpg" width="1200" height="1800" alt="A glass tower at night, its grid of windows and diagonal bracing lit from inside" loading="lazy" decoding="async"></figure></div>
