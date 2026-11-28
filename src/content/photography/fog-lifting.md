@@ -1,0 +1,28 @@
+---
+title: "Fog Lifting"
+description: "Fog lifting off a valley outside Asheville, NC on a November morning: seven frames taken in under three minutes on a Nikon D500 with a long lens."
+pubDate: "2026-11-09"
+cover: "/photography/fog-lifting/fog-lifting-a0c51b8a.jpg"
+tags: ["Landscape", "Fall"]
+theme: "dark"
+layout: "immersive"
+photoCount: 7
+---
+
+<figure class="bleed hero-bleed"><img src="/photography/fog-lifting/fog-lifting-a0c51b8a.jpg" width="2000" height="1333" alt="Autumn trees in rust and dark green half swallowed by thick white fog" loading="eager" fetchpriority="high" decoding="async"><figcaption>9:00:35 am</figcaption></figure>
+
+<p class="lede">Two and a half minutes on a November morning.</p>
+
+<p>The fog was lifting off the valley and it wasn't going to wait. I kept the long lens on the tree line and let the weather do the editing. Every frame here was taken between 9:00 and 9:03 am on November 9.</p>
+
+<div class="stagger"><figure><img src="/photography/fog-lifting/fog-lifting-fff53547.jpg" width="2000" height="1333" alt="Dark pines on a hillside of dry grass, with a misty valley and a greenhouse roof below" loading="lazy" decoding="async"><figcaption>9:00:31 am</figcaption></figure><figure><img src="/photography/fog-lifting/fog-lifting-36816607.jpg" width="2000" height="1333" alt="A white farmhouse and shed tucked below rolling hills of brown grass and bare trees" loading="lazy" decoding="async"><figcaption>9:00:45 am</figcaption></figure></div>
+
+<p>Fog turns a landscape into layers. The nearest trees go black, the next ridge goes grey, and anything further away stops existing until the sun gets to it.</p>
+
+<figure class="bleed"><img src="/photography/fog-lifting/fog-lifting-3e06619a.jpg" width="2000" height="1333" alt="A country road curving through fog between bare trees, a fence line along a brown field in front" loading="lazy" decoding="async"><figcaption>9:01:09 am</figcaption></figure>
+
+<div class="stagger stagger-flip"><figure><img src="/photography/fog-lifting/fog-lifting-f633bdee.jpg" width="2000" height="1333" alt="A row of rust-leaved oaks along a green field, fog filling the valley behind them" loading="lazy" decoding="async"><figcaption>9:01:13 am</figcaption></figure><figure><img src="/photography/fog-lifting/fog-lifting-963debd8.jpg" width="2000" height="1333" alt="Close tangle of pines, bare birches and the last yellow leaves above a grassy slope" loading="lazy" decoding="async"><figcaption>9:00:59 am</figcaption></figure></div>
+
+<p>By 9:03 there was blue sky over the ridge. The fog was gone, and so was the picture.</p>
+
+<figure class="bleed"><img src="/photography/fog-lifting/fog-lifting-b6db2ff9.jpg" width="2000" height="1125" alt="A line of autumn trees on a green hilltop as the fog thins and a blue ridge appears above" loading="lazy" decoding="async"><figcaption>9:03:07 am</figcaption></figure>
