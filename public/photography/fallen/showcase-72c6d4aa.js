@@ -57,8 +57,8 @@
   }
 
   function build(root) {
-    const n = +root.dataset.count;
-    const srcs = Array.from({ length: n }, (_, i) => root.dataset.src.replace('NN', String(i + 1).padStart(2, '0')));
+    const srcs = root.dataset.srcs.trim().split(/\s+/);
+    const n = srcs.length;
     const openText = root.dataset.open || '';
     const closeText = root.dataset.close || '';
     root.innerHTML = '';
