@@ -29,3 +29,9 @@ photoCount: 12
 <div class="photos photos-2"><figure style="--ar:1.5005"><img src="/photography/best-of/best-of-11.jpg" data-full="/photography/best-of/best-of-11-full.jpg" width="1400" height="933" alt="Woman in a straw hat with her hand on an older man's shoulder, both smiling" loading="lazy" decoding="async"><figcaption><a href="/people/">People</a></figcaption></figure><figure style="--ar:1.5000"><img src="/photography/best-of/best-of-12.jpg" data-full="/photography/best-of/best-of-12-full.jpg" width="1200" height="800" alt="Boy George singing on stage with another performer in London" loading="lazy" decoding="async"><figcaption><a href="/people/">Boy George on stage, London</a></figcaption></figure></div>
 
 <p>Each caption links to the full story the photograph comes from.</p>
+
+<h2>Viewers’ favourites</h2>
+
+<p>Chosen by you. Rate any photo on the site with the stars beneath it, and the most-loved land here.</p>
+
+<div class="viewer-favs" data-count="12"></div>

@@ -53,7 +53,7 @@ const jsonLd = {
     </div>
   )}
 
-  <main class:list={{ immersive }}>
+  <main class:list={{ immersive }} data-norate={story.id === 'best-of' ? '' : undefined}>
 
     <article class="story">
       <Content />
@@ -93,6 +93,8 @@ const jsonLd = {
     <button class="lb-btn lb-next" type="button" aria-label="Next photo">›</button>
   </dialog>
 </Layout>
+
+<script is:inline src="/photography/rate-1.js" defer></script>
 
 <script>
   const photos = Array.from(document.querySelectorAll<HTMLImageElement>('.story figure img'));
