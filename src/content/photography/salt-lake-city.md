@@ -9,11 +9,9 @@ group: "cities"
 photoCount: 18
 ---
 
-<p class="lede">Ten days in Salt Lake City, October 2026, and most of them spent looking up.</p>
+<p class="lede">Ten days in Salt Lake City.</p>
 
-<p>It's a great city to walk. Temple Square is built to be seen from a distance, but the detail is in the edges: crenellations, pinnacles, a gold figure on a white ball. I went back after dark, when the floodlights turn the granite white against a black sky, and again in the afternoon when the reflecting pool doubled the whole building.</p>
-
-<p>In between: downtown's old brick and terracotta, glass towers lit from inside, and a long lunch at Eva's, poached egg, asparagus, prosciutto and a glass of wine, good food and good conversation.</p>
+<p>From Harvey Milk to Moroni in a clean blue sky, through quiet architecture and good food. But behind the visuals was something far deeper: the absolute sweetness of the people. After waiting thirty years for some of these conversations, walking away feeling seen and genuinely cared for was the real gift.</p>
 
 <h2>Reflections</h2>
 
@@ -44,3 +42,5 @@ photoCount: 18
 <div class="photos photos-3"><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-09-6717d997.jpg" width="1200" height="1800" alt="The Walker Center sign tower against a clear blue sky" loading="lazy" decoding="async"></figure><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-10-85f06e7b.jpg" width="1200" height="1800" alt="A brick tower with a zig-zag fire escape against blue sky" loading="lazy" decoding="async"></figure><figure style="--ar:0.7528"><img src="/photography/salt-lake-city/salt-lake-city-11-d071bcaf.jpg" width="1355" height="1800" alt="A wire-mesh pendant lamp hanging from a white ceiling, doubled in the glass below it" loading="lazy" decoding="async"></figure></div>
 
 <div class="photos photos-2 narrow-row"><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-12-afbec4d3.jpg" width="1200" height="1800" alt="Curved white bands of light stacked up a dark facade" loading="lazy" decoding="async"></figure><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-13-3f6bcb3b.jpg" width="1200" height="1800" alt="A glass tower at night, its grid of windows and diagonal bracing lit from inside" loading="lazy" decoding="async"></figure></div>
+
+<p class="embed-link"><a href="https://www.instagram.com/p/DevtrG2FAGM/">See the post on Instagram →</a></p>
