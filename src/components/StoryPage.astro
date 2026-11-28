@@ -170,41 +170,6 @@ const jsonLd = {
     }, { rootMargin: '-45% 0px -45% 0px' });
     photos.forEach((p) => io.observe(p));
   }
-  // Cycle: a big square stage above the grid where each photo fades into the next with a long overlap.
-  const cycle = document.querySelector<HTMLElement>('.story .cycle');
-  if (cycle) {
-    const sources = Array.from(cycle.querySelectorAll<HTMLImageElement>('figure img'));
-    const stage = document.createElement('div');
-    stage.className = 'cycle-stage';
-    stage.setAttribute('role', 'button');
-    stage.setAttribute('aria-label', 'Slideshow: each photo fades into the next. Click to enlarge the one showing.');
-    const layers = sources.map((src, i) => {
-      const im = document.createElement('img');
-      im.alt = '';
-      im.decoding = 'async';
-      if (i < 3) im.src = src.src;
-      stage.appendChild(im);
-      return im;
-    });
-    const counter = document.createElement('p');
-    counter.className = 'cycle-count';
-    cycle.before(stage, counter);
-    let at = 0;
-    const warm = (i: number) => { const l = layers[i % layers.length]; if (!l.src) l.src = sources[i % sources.length].src; };
-    const show = (i: number) => {
-      layers[at].classList.remove('on');
-      at = (i + layers.length) % layers.length;
-      warm(at); layers[at].classList.add('on');
-      counter.textContent = `${at + 1} / ${layers.length}`;
-      warm(at + 1); warm(at + 2);
-    };
-    show(0);
-    let paused = false;
-    stage.addEventListener('mouseenter', () => { paused = true; });
-    stage.addEventListener('mouseleave', () => { paused = false; });
-    stage.addEventListener('click', () => sources[at].click());
-    setInterval(() => { if (!paused && !box.open && !document.hidden) show(at + 1); }, 4200);
-  }
 </script>
 
 <style>
@@ -425,30 +390,17 @@ const jsonLd = {
   }
   @media (prefers-reduced-motion: reduce) { .env img { transition: none; } }
 
-  /* ---------- Cycle (fading stack) ---------- */
-  .story :global(.cycle) { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: var(--wide); margin: 0 auto 2rem; }
-  .story :global(.cycle figure) { margin: 0; }
-  .story :global(.cycle-stage) {
-    position: relative;
-    width: min(80vh, 92vw, 920px);
-    aspect-ratio: 1;
-    margin: 0 auto;
-    cursor: zoom-in;
-    box-shadow: 0 50px 100px -40px rgba(0, 0, 0, 0.95);
+  /* ---------- Showcase (Fallen) + square photo grid ---------- */
+  /* Stage spans the grid; the leaf sits exactly over the middle column so the edges line up with the photos below */
+  .story :global(.showcase-wrap) { max-width: var(--wide); aspect-ratio: 5 / 2; margin: 0 auto 10px; }
+  .story :global(.showcase-wrap .showcase .sc-frame) { inset: auto; top: 50%; left: calc((100% - 20px) / 3 + 10px); width: calc((100% - 20px) / 3); aspect-ratio: 1; transform: translateY(-50%); }
+  @media (max-width: 600px) {
+    .story :global(.showcase-wrap) { aspect-ratio: 1; }
+    .story :global(.showcase-wrap .showcase .sc-frame) { left: 12%; width: 76%; }
   }
-  .story :global(.cycle-stage img) {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    opacity: 0;
-    transform: scale(1);
-    transition: opacity 2.8s ease-in-out, transform 7s ease-out;
-  }
-  .story :global(.cycle-stage img.on) { opacity: 1; transform: scale(1.04); }
-  @media (prefers-reduced-motion: reduce) { .story :global(.cycle-stage img) { transform: none !important; transition: opacity 2.8s ease-in-out; } }
-  .story :global(.cycle-count) { text-align: center; font-size: 0.8rem; letter-spacing: 0.2em; color: var(--ink-soft); margin: 1rem auto 3rem; }
+  .story :global(.leaf-grid) { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: var(--wide); margin: 0 auto 2.5rem; }
+  .story :global(.leaf-grid figure) { margin: 0; }
+  @media (max-width: 600px) { .story :global(.leaf-grid) { grid-template-columns: repeat(2, 1fr); } }
 
   .story :global(.photos.narrow-row) { max-width: 680px; }
   /* ---------- Group links (Other cities) ---------- */
