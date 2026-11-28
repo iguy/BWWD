@@ -14,4 +14,4 @@ photoCount: 15
 
 <p>Every one of these was on the ground within twenty minutes of each other, and no two had turned the same way. I've put them in order of colour, from the first yellows through the reds and purples to the browns, the way a tree goes through them.</p>
 
-<p>Let them run and each leaf fades into the next. For a moment two of them share the frame. Click any one to see it on its own.</p>
+<p>At the top, each leaf fades into the next, and for a moment two of them share the frame. Below, all fifteen side by side. Click any one to see it on its own.</p>

@@ -170,34 +170,40 @@ const jsonLd = {
     }, { rootMargin: '-45% 0px -45% 0px' });
     photos.forEach((p) => io.observe(p));
   }
-  // Cycle: leaves (or any set) stacked in one square, each fading into the next with a long overlap.
+  // Cycle: a big square stage above the grid where each photo fades into the next with a long overlap.
   const cycle = document.querySelector<HTMLElement>('.story .cycle');
   if (cycle) {
-    const figs = Array.from(cycle.querySelectorAll<HTMLElement>('figure'));
+    const sources = Array.from(cycle.querySelectorAll<HTMLImageElement>('figure img'));
+    const stage = document.createElement('div');
+    stage.className = 'cycle-stage';
+    stage.setAttribute('role', 'button');
+    stage.setAttribute('aria-label', 'Slideshow: each photo fades into the next. Click to enlarge the one showing.');
+    const layers = sources.map((src, i) => {
+      const im = document.createElement('img');
+      im.alt = '';
+      im.decoding = 'async';
+      if (i < 3) im.src = src.src;
+      stage.appendChild(im);
+      return im;
+    });
     const counter = document.createElement('p');
     counter.className = 'cycle-count';
-    cycle.after(counter);
-    cycle.classList.add('is-cycling');
+    cycle.before(stage, counter);
     let at = 0;
-    const warm = (i: number) => { const im = figs[i % figs.length]?.querySelector('img'); if (im) im.loading = 'eager'; };
+    const warm = (i: number) => { const l = layers[i % layers.length]; if (!l.src) l.src = sources[i % sources.length].src; };
     const show = (i: number) => {
-      figs[at].classList.remove('on');
-      at = (i + figs.length) % figs.length;
-      figs[at].classList.add('on');
-      counter.textContent = `${at + 1} / ${figs.length}`;
+      layers[at].classList.remove('on');
+      at = (i + layers.length) % layers.length;
+      warm(at); layers[at].classList.add('on');
+      counter.textContent = `${at + 1} / ${layers.length}`;
       warm(at + 1); warm(at + 2);
     };
-    figs[0].classList.add('on');
-    counter.textContent = `1 / ${figs.length}`;
-    warm(1); warm(2);
+    show(0);
     let paused = false;
-    cycle.addEventListener('mouseenter', () => { paused = true; });
-    cycle.addEventListener('mouseleave', () => { paused = false; });
+    stage.addEventListener('mouseenter', () => { paused = true; });
+    stage.addEventListener('mouseleave', () => { paused = false; });
+    stage.addEventListener('click', () => sources[at].click());
     setInterval(() => { if (!paused && !box.open && !document.hidden) show(at + 1); }, 4200);
-    // Clicking the stage opens the leaf that is showing.
-    figs.forEach((f) => f.querySelector('img')!.addEventListener('click', (e) => {
-      if (!f.classList.contains('on')) { e.stopImmediatePropagation(); figs[at].querySelector('img')!.click(); }
-    }, true));
   }
 </script>
 
@@ -422,23 +428,26 @@ const jsonLd = {
   /* ---------- Cycle (fading stack) ---------- */
   .story :global(.cycle) { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: var(--wide); margin: 0 auto 2rem; }
   .story :global(.cycle figure) { margin: 0; }
-  .story :global(.cycle.is-cycling) {
-    display: block;
+  .story :global(.cycle-stage) {
     position: relative;
-    width: min(78vh, 92vw, 900px);
+    width: min(80vh, 92vw, 920px);
     aspect-ratio: 1;
     margin: 0 auto;
+    cursor: zoom-in;
+    box-shadow: 0 50px 100px -40px rgba(0, 0, 0, 0.95);
   }
-  .story :global(.cycle.is-cycling figure) {
+  .story :global(.cycle-stage img) {
     position: absolute;
     inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     opacity: 0;
-    transition: opacity 2.8s ease-in-out;
+    transform: scale(1);
+    transition: opacity 2.8s ease-in-out, transform 7s ease-out;
   }
-  .story :global(.cycle.is-cycling figure.on) { opacity: 1; z-index: 1; }
-  .story :global(.cycle.is-cycling img) { width: 100%; height: 100%; object-fit: cover; transform: scale(1); transition: transform 7s ease-out, opacity 0.2s; box-shadow: 0 40px 90px -40px rgba(0, 0, 0, 0.9); }
-  .story :global(.cycle.is-cycling figure.on img) { transform: scale(1.04); }
-  @media (prefers-reduced-motion: reduce) { .story :global(.cycle.is-cycling img), .story :global(.cycle.is-cycling figure.on img) { transform: none; transition: none; } }
+  .story :global(.cycle-stage img.on) { opacity: 1; transform: scale(1.04); }
+  @media (prefers-reduced-motion: reduce) { .story :global(.cycle-stage img) { transform: none !important; transition: opacity 2.8s ease-in-out; } }
   .story :global(.cycle-count) { text-align: center; font-size: 0.8rem; letter-spacing: 0.2em; color: var(--ink-soft); margin: 1rem auto 3rem; }
 
   .story :global(.photos.narrow-row) { max-width: 680px; }
