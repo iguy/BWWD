@@ -6,14 +6,10 @@ cover: "/photography/salt-lake-city/salt-lake-city-03-b0fca7ca.jpg"
 tags: ["Architecture", "Salt Lake City"]
 theme: "dark"
 group: "cities"
-photoCount: 19
+photoCount: 20
 ---
 
-<p class="lede">Ten days in Salt Lake City.</p>
-
-<p>From Harvey Milk to Moroni in a clean blue sky, through quiet architecture and good food. But behind the visuals was something far deeper: the absolute sweetness of the people. After waiting thirty years for some of these conversations, walking away feeling seen and genuinely cared for was the real gift.</p>
-
-<figure class="narrow" style="--ar:0.7528"><img src="/photography/salt-lake-city/salt-lake-city-harvey-milk-796ab19f.jpg" width="1355" height="1800" alt="Stencil portrait of Harvey Milk, smiling, painted over a rainbow on a cinder-block wall" loading="lazy" decoding="async"><figcaption>Harvey Milk, near Harvey Milk Boulevard</figcaption></figure>
+<div class="split split-right opening"><div class="split-text"><p class="lede">Ten days in Salt Lake City.</p><p>From Harvey Milk to Moroni in a clean blue sky, through quiet architecture and good food. But behind the visuals was something far deeper: the absolute sweetness of the people. After waiting thirty years for some of these conversations, walking away feeling seen and genuinely cared for was the real gift.</p></div><figure style="--ar:0.7528"><img src="/photography/salt-lake-city/salt-lake-city-harvey-milk-796ab19f.jpg" width="1355" height="1800" alt="Stencil portrait of Harvey Milk, smiling, painted over a rainbow on a cinder-block wall" loading="lazy" decoding="async"><figcaption>Harvey Milk, near Harvey Milk Boulevard</figcaption></figure></div>
 
 <h2>Reflections</h2>
 
@@ -34,6 +30,8 @@ photoCount: 19
 <div class="photos photos-2"><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-04-3ece12d2.jpg" width="1800" height="1200" alt="Looking up at the temple's lit east towers, a small moon to the left" loading="lazy" decoding="async"></figure><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-05-d115f6ea.jpg" width="1800" height="1200" alt="Steep upward view of the temple's three central towers and tall windows" loading="lazy" decoding="async"></figure></div>
 
 <div class="photos photos-2"><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-06-4d04844e.jpg" width="1800" height="1200" alt="Close detail of crenellated parapets and pinnacles, white stone against black sky" loading="lazy" decoding="async"></figure><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-07-812e0036.jpg" width="1800" height="1200" alt="The temple's spires at night with the gold angel on the tallest" loading="lazy" decoding="async"></figure></div>
+
+<figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-steps-9eab240a.jpg" width="1800" height="1200" alt="A zig-zag shadow climbing wide granite steps at night" loading="lazy" decoding="async"><figcaption>Temple steps after dark</figcaption></figure>
 
 <h2>Downtown</h2>
 
