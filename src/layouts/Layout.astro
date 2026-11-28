@@ -95,7 +95,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
     .masthead .site-header { border-bottom: 1px solid #3d2f22; padding-top: 1.1rem; padding-bottom: 1.1rem; }
     .brand { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; color: #efe6d6; text-decoration: none; }
     .brand:hover { color: #c8813a; }
-    .site-nav { display: flex; gap: 1.4rem; font-size: 0.95rem; }
+    .site-nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; font-size: 0.95rem; }
+    @media (max-width: 600px) { .site-nav { gap: 0.4rem 1rem; font-size: 0.88rem; } }
     .site-nav a { color: #d8cbb4; text-decoration: none; }
     .site-nav a:hover, .site-nav a.is-section { color: #c8813a; }
     .site-nav a.nav-book { color: #1a1714; background: #c8813a; padding: 0.15rem 0.7rem; }
@@ -121,6 +122,10 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
     <header class="site-header">
       <a class="brand" href="https://betterworldwithdesign.com/">Better World With Design</a>
       <nav class="site-nav" aria-label="Main">
+        <a href="https://betterworldwithdesign.com/category/art-design-insights/">Art &amp; Design</a>
+        <a href="https://betterworldwithdesign.com/category/book-reviews-reading-lists/">Books</a>
+        <a href="https://betterworldwithdesign.com/category/music-discovery-reviews/">Music</a>
+        <a href="https://betterworldwithdesign.com/category/technology-trends-tips/">Technology</a>
         <a class={Astro.url.pathname.startsWith('/book') ? undefined : 'is-section'} href="/" aria-current={Astro.url.pathname === '/' ? 'page' : undefined}>Photography</a>
         <a href="https://podcast.betterworldwithdesign.com/">Podcast</a>
         <a class="nav-book" href="/book/">Book a session</a>
