@@ -6,12 +6,14 @@ cover: "/photography/salt-lake-city/salt-lake-city-03-b0fca7ca.jpg"
 tags: ["Architecture", "Salt Lake City"]
 theme: "dark"
 group: "cities"
-photoCount: 18
+photoCount: 19
 ---
 
 <p class="lede">Ten days in Salt Lake City.</p>
 
 <p>From Harvey Milk to Moroni in a clean blue sky, through quiet architecture and good food. But behind the visuals was something far deeper: the absolute sweetness of the people. After waiting thirty years for some of these conversations, walking away feeling seen and genuinely cared for was the real gift.</p>
+
+<figure class="narrow" style="--ar:0.7528"><img src="/photography/salt-lake-city/salt-lake-city-harvey-milk-796ab19f.jpg" width="1355" height="1800" alt="Stencil portrait of Harvey Milk, smiling, painted over a rainbow on a cinder-block wall" loading="lazy" decoding="async"><figcaption>Harvey Milk, near Harvey Milk Boulevard</figcaption></figure>
 
 <h2>Reflections</h2>
 
