@@ -6,7 +6,7 @@ cover: "/photography/salt-lake-city/salt-lake-city-03-b0fca7ca.jpg"
 tags: ["Architecture", "Salt Lake City"]
 theme: "dark"
 group: "cities"
-photoCount: 18
+photoCount: 21
 ---
 
 <div class="split split-right opening"><div class="split-text"><p class="lede">Ten days in Salt Lake City.</p><p>From Harvey Milk to Moroni in a clean blue sky, through quiet architecture and good food. But behind the visuals was something far deeper: the absolute sweetness of the people. After waiting thirty years for some of these conversations, walking away feeling seen and genuinely cared for was the real gift.</p></div><figure style="--ar:0.7528"><img src="/photography/salt-lake-city/salt-lake-city-harvey-milk-796ab19f.jpg" width="1355" height="1800" alt="Stencil portrait of Harvey Milk, smiling, painted over a rainbow on a cinder-block wall" loading="lazy" decoding="async"><figcaption>Harvey Milk, near Harvey Milk Boulevard</figcaption></figure></div>
@@ -39,6 +39,8 @@ photoCount: 18
 
 <h2>Downtown after dark</h2>
 
-<div class="photos photos-3"><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-12-afbec4d3.jpg" width="1200" height="1800" alt="Curved white bands of light stacked up a dark facade" loading="lazy" decoding="async"></figure><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-13-3f6bcb3b.jpg" width="1200" height="1800" alt="A glass tower at night, its grid of windows and diagonal bracing lit from inside" loading="lazy" decoding="async"></figure><figure style="--ar:0.7528"><img src="/photography/salt-lake-city/salt-lake-city-11-d071bcaf.jpg" width="1355" height="1800" alt="A wire-mesh pendant lamp hanging from a white ceiling, doubled in the glass below it" loading="lazy" decoding="async"></figure></div>
+<div class="photos photos-4"><figure style="--ar:0.6664"><img src="/photography/salt-lake-city/salt-lake-city-arcs-df4f033c.jpg" width="933" height="1400" alt="Broad bands of white light curving around a tower at night" loading="lazy" decoding="async"></figure><figure style="--ar:0.6664"><img src="/photography/salt-lake-city/salt-lake-city-arcs-b5f7380f.jpg" width="933" height="1400" alt="Thin arcs of white light stacked up a dark curved tower" loading="lazy" decoding="async"></figure><figure style="--ar:0.6671"><img src="/photography/salt-lake-city/salt-lake-city-arcs-c87e2153.jpg" width="934" height="1400" alt="Streaks of warm light reflected across the dark body of a car" loading="lazy" decoding="async"></figure><figure style="--ar:0.6664"><img src="/photography/salt-lake-city/salt-lake-city-arcs-365d1aff.jpg" width="933" height="1400" alt="Evenly spaced arcs of light climbing a tower at night" loading="lazy" decoding="async"></figure></div>
+
+<div class="photos photos-2"><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-13-3f6bcb3b.jpg" width="1200" height="1800" alt="A glass tower at night, its grid of windows and diagonal bracing lit from inside" loading="lazy" decoding="async"></figure><figure style="--ar:0.7528"><img src="/photography/salt-lake-city/salt-lake-city-11-d071bcaf.jpg" width="1355" height="1800" alt="A wire-mesh pendant lamp hanging from a white ceiling, doubled in the glass below it" loading="lazy" decoding="async"></figure></div>
 
 <p class="embed-link"><a href="https://www.instagram.com/p/DevtrG2FAGM/">See the post on Instagram →</a></p>

@@ -326,8 +326,11 @@ const jsonLd = {
   .pager span { display: block; font-family: var(--font-body); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brass); }
   .pager .older { text-align: right; }
 
+  .story :global(.photos-4) { gap: 8px; }
   @media (max-width: 560px) {
-    .story :global(.photos:not(.photos-grid)) { flex-direction: column; }
+    .story :global(.photos:not(.photos-grid):not(.photos-4)) { flex-direction: column; }
+    .story :global(.photos-4) { flex-wrap: wrap; }
+    .story :global(.photos-4 figure) { flex: 0 0 calc(50% - 4px); }
   }
 
   /* ---------- Immersive stories (layout: immersive) ---------- */
