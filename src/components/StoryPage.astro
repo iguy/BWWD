@@ -149,6 +149,35 @@ const jsonLd = {
     }, { rootMargin: '-45% 0px -45% 0px' });
     photos.forEach((p) => io.observe(p));
   }
+  // Cycle: leaves (or any set) stacked in one square, each fading into the next with a long overlap.
+  const cycle = document.querySelector<HTMLElement>('.story .cycle');
+  if (cycle && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const figs = Array.from(cycle.querySelectorAll<HTMLElement>('figure'));
+    const counter = document.createElement('p');
+    counter.className = 'cycle-count';
+    cycle.after(counter);
+    cycle.classList.add('is-cycling');
+    let at = 0;
+    const warm = (i: number) => { const im = figs[i % figs.length]?.querySelector('img'); if (im) im.loading = 'eager'; };
+    const show = (i: number) => {
+      figs[at].classList.remove('on');
+      at = (i + figs.length) % figs.length;
+      figs[at].classList.add('on');
+      counter.textContent = `${at + 1} / ${figs.length}`;
+      warm(at + 1); warm(at + 2);
+    };
+    figs[0].classList.add('on');
+    counter.textContent = `1 / ${figs.length}`;
+    warm(1); warm(2);
+    let paused = false;
+    cycle.addEventListener('mouseenter', () => { paused = true; });
+    cycle.addEventListener('mouseleave', () => { paused = false; });
+    setInterval(() => { if (!paused && !box.open && !document.hidden) show(at + 1); }, 4200);
+    // Clicking the stage opens the leaf that is showing.
+    figs.forEach((f) => f.querySelector('img')!.addEventListener('click', (e) => {
+      if (!f.classList.contains('on')) { e.stopImmediatePropagation(); figs[at].querySelector('img')!.click(); }
+    }, true));
+  }
 </script>
 
 <style>
@@ -368,4 +397,25 @@ const jsonLd = {
     .immersive .story :global(.stagger figure) { margin-bottom: 3rem; }
   }
   @media (prefers-reduced-motion: reduce) { .env img { transition: none; } }
+
+  /* ---------- Cycle (fading stack) ---------- */
+  .story :global(.cycle) { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: var(--wide); margin: 0 auto 2rem; }
+  .story :global(.cycle figure) { margin: 0; }
+  .story :global(.cycle.is-cycling) {
+    display: block;
+    position: relative;
+    width: min(78vh, 92vw, 900px);
+    aspect-ratio: 1;
+    margin: 0 auto;
+  }
+  .story :global(.cycle.is-cycling figure) {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 2.8s ease-in-out;
+  }
+  .story :global(.cycle.is-cycling figure.on) { opacity: 1; z-index: 1; }
+  .story :global(.cycle.is-cycling img) { width: 100%; height: 100%; object-fit: cover; transform: scale(1); transition: transform 7s ease-out, opacity 0.2s; box-shadow: 0 40px 90px -40px rgba(0, 0, 0, 0.9); }
+  .story :global(.cycle.is-cycling figure.on img) { transform: scale(1.04); }
+  .story :global(.cycle-count) { text-align: center; font-size: 0.8rem; letter-spacing: 0.2em; color: var(--ink-soft); margin: 1rem auto 3rem; }
 </style>
