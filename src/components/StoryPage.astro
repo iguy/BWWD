@@ -172,7 +172,7 @@ const jsonLd = {
   }
   // Cycle: leaves (or any set) stacked in one square, each fading into the next with a long overlap.
   const cycle = document.querySelector<HTMLElement>('.story .cycle');
-  if (cycle && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if (cycle) {
     const figs = Array.from(cycle.querySelectorAll<HTMLElement>('figure'));
     const counter = document.createElement('p');
     counter.className = 'cycle-count';
@@ -438,6 +438,7 @@ const jsonLd = {
   .story :global(.cycle.is-cycling figure.on) { opacity: 1; z-index: 1; }
   .story :global(.cycle.is-cycling img) { width: 100%; height: 100%; object-fit: cover; transform: scale(1); transition: transform 7s ease-out, opacity 0.2s; box-shadow: 0 40px 90px -40px rgba(0, 0, 0, 0.9); }
   .story :global(.cycle.is-cycling figure.on img) { transform: scale(1.04); }
+  @media (prefers-reduced-motion: reduce) { .story :global(.cycle.is-cycling img), .story :global(.cycle.is-cycling figure.on img) { transform: none; transition: none; } }
   .story :global(.cycle-count) { text-align: center; font-size: 0.8rem; letter-spacing: 0.2em; color: var(--ink-soft); margin: 1rem auto 3rem; }
 
   .story :global(.photos.narrow-row) { max-width: 680px; }
