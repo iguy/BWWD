@@ -6,7 +6,7 @@ cover: "/photography/salt-lake-city/salt-lake-city-03.jpg"
 tags: ["Architecture", "Salt Lake City"]
 theme: "dark"
 group: "cities"
-photoCount: 13
+photoCount: 17
 ---
 
 <p class="lede">Two days in Salt Lake City, October 2026, and most of it spent looking up.</p>
@@ -17,6 +17,14 @@ photoCount: 13
 
 <div class="photos photos-2"><figure style="--ar:0.7528"><img src="/photography/salt-lake-city/salt-lake-city-01.jpg" width="1355" height="1800" alt="Salt Lake Temple and its spires mirrored in a still reflecting pool under a cloudy sky" loading="lazy" decoding="async"><figcaption>Reflecting pool, afternoon</figcaption></figure><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-02.jpg" width="1800" height="1200" alt="The temple spires upside down in black water at night, lit white" loading="lazy" decoding="async"><figcaption>The same spires after dark</figcaption></figure></div>
 
+<h2>Temple Square by day</h2>
+
+<div class="split"><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-day-angel.jpg" width="1200" height="1800" alt="The gold angel Moroni raising a trumpet against a deep blue sky" loading="lazy" decoding="async"></figure><div class="split-text"><p>Up close the angel on the east spire is all gilt and folds, polished enough to throw the sun back. From the ground it's a gold speck; through a long lens it's a figure mid-breath.</p></div></div>
+
+<div class="photos photos-2"><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-day-angel-profile.jpg" width="1800" height="1200" alt="The gold angel in profile, trumpet held out, soft cloud behind" loading="lazy" decoding="async"></figure><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-day-spires.jpg" width="1200" height="1800" alt="Two granite spires topped with stone balls and green bronze finials against blue sky" loading="lazy" decoding="async"></figure></div>
+
+<div class="photos photos-2"><figure style="--ar:0.6667"><img src="/photography/salt-lake-city/salt-lake-city-day-temple.jpg" width="1200" height="1800" alt="The temple in afternoon light behind a dark cedar, a bench and path in the foreground" loading="lazy" decoding="async"></figure><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-day-lamps.jpg" width="1800" height="1200" alt="Two black lanterns lit by the sun, orange autumn leaves blurred behind" loading="lazy" decoding="async"><figcaption>Autumn on the square</figcaption></figure></div>
+
 <h2>Temple Square at night</h2>
 
 <figure class="wide" style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-03.jpg" width="1800" height="1200" alt="The floodlit Salt Lake Temple at night, purple light on the building beside it" loading="lazy" decoding="async"></figure>
@@ -24,8 +32,6 @@ photoCount: 13
 <div class="photos photos-2"><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-04.jpg" width="1800" height="1200" alt="Looking up at the temple's lit east towers, a small moon to the left" loading="lazy" decoding="async"></figure><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-05.jpg" width="1800" height="1200" alt="Steep upward view of the temple's three central towers and tall windows" loading="lazy" decoding="async"></figure></div>
 
 <div class="photos photos-2"><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-06.jpg" width="1800" height="1200" alt="Close detail of crenellated parapets and pinnacles, white stone against black sky" loading="lazy" decoding="async"></figure><figure style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-07.jpg" width="1800" height="1200" alt="The temple's spires at night with the gold angel on the tallest" loading="lazy" decoding="async"></figure></div>
-
-<figure class="narrow" style="--ar:1.5000"><img src="/photography/salt-lake-city/salt-lake-city-08.jpg" width="1800" height="1200" alt="The gold angel statue with a trumpet, lit against a black sky" loading="lazy" decoding="async"><figcaption>The angel Moroni</figcaption></figure>
 
 <h2>Downtown</h2>
 
