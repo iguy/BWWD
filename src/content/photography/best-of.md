@@ -12,6 +12,6 @@ photoCount: 0
 
 <p>Every photo story on this site has stars beneath each frame. Give a photo five stars and it can land here, ranked by how much it's loved. The list changes as the votes come in.</p>
 
-<div id="viewers-favourites" class="viewer-favs" data-count="24"></div>
+<div id="viewers-favourites" class="viewer-favs" data-count="20"></div>
 
 <p>Haven't voted yet? Pick a story, find the photo that stopped you, and give it the stars.</p>
