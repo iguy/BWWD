@@ -37,7 +37,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
   {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@600;700&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-02EPG8KK2Y"></script>
   <script is:inline>
     (function(){
@@ -91,16 +91,23 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
       flex-wrap: wrap;
     }
     /* Masthead: dark band holding the nav and (optionally) the page title */
-    .masthead { background: #1a1714; color: #efe6d6; border-bottom: 4px solid #c8813a; }
-    .masthead .site-header { border-bottom: 1px solid #3d2f22; padding-top: 1.1rem; padding-bottom: 1.1rem; }
-    .brand { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; color: #efe6d6; text-decoration: none; }
-    .brand:hover { color: #c8813a; }
-    .site-nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; font-size: 0.95rem; }
-    @media (max-width: 600px) { .site-nav { gap: 0.4rem 1rem; font-size: 0.88rem; } }
-    .site-nav a { color: #d8cbb4; text-decoration: none; }
-    .site-nav a:hover, .site-nav a.is-section { color: #c8813a; }
-    .site-nav a.nav-book { color: #1a1714; background: #c8813a; padding: 0.15rem 0.7rem; }
-    .site-nav a.nav-book:hover { background: #efe6d6; color: #1a1714; }
+    /* Header matches the main site: ink bar, geometric mark, lowercase name, uppercase tracked nav */
+    .masthead { background: #2a2622; color: #ece4d3; border-bottom: 4px solid #c8813a; }
+    .masthead .site-header { border-bottom: 1px solid #2b2b2b; padding-top: 1rem; padding-bottom: 1rem; align-items: center; }
+    .brand { display: flex; align-items: center; gap: 0.7rem; font-family: 'Jost', 'Futura', 'Century Gothic', sans-serif; font-weight: 700; font-size: 1.05rem; letter-spacing: 0.01em; text-transform: lowercase; color: #ece4d3; text-decoration: none; }
+    .brand:hover { color: #c79d4f; }
+    .mark { display: inline-flex; align-items: flex-end; gap: 3px; height: 22px; }
+    .mark i { display: block; }
+    .mark .c { width: 20px; height: 20px; border-radius: 50%; background: #a9503d; }
+    .mark .s { width: 16px; height: 16px; background: #c79d4f; }
+    .mark .t { width: 0; height: 0; border-left: 10px solid transparent; border-right: 10px solid transparent; border-bottom: 18px solid #44596f; }
+    .site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1.5rem; font-family: 'Jost', 'Futura', 'Century Gothic', sans-serif; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }
+    @media (max-width: 600px) { .site-nav { gap: 0.4rem 1rem; font-size: 0.74rem; } }
+    .site-nav a { color: #cfc8bb; text-decoration: none; padding: 0.15rem 0; border-bottom: 3px solid transparent; }
+    .site-nav a:hover { color: #ece4d3; border-color: #c79d4f; }
+    .site-nav a.is-section { color: #ece4d3; border-color: #a9503d; }
+    .site-nav a.nav-book { color: #ece4d3; background: #a9503d; padding: 0.3rem 0.65rem; border: 0; }
+    .site-nav a.nav-book:hover { background: #c79d4f; color: #2a2622; }
     /* Dark story pages: same layout, night palette */
     html:has(body.dark) { background: #16130f; }
     body.dark {
@@ -120,7 +127,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
 <body class={theme === 'dark' ? 'dark' : undefined}>
   <div class="masthead">
     <header class="site-header">
-      <a class="brand" href="https://betterworldwithdesign.com/">Better World With Design</a>
+      <a class="brand" href="https://betterworldwithdesign.com/"><span class="mark" aria-hidden="true"><i class="c"></i><i class="s"></i><i class="t"></i></span>better world with design</a>
       <nav class="site-nav" aria-label="Main">
         <a href="https://betterworldwithdesign.com/category/art-design-insights/">Art &amp; Design</a>
         <a href="https://betterworldwithdesign.com/category/book-reviews-reading-lists/">Books</a>
