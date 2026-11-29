@@ -188,10 +188,10 @@
       () => {
         const a = queue.shift(), b = queue.shift();
         if (!b) return single(a);
-        const big = tall(a) && !tall(b) ? [b, a] : [a, b];
-        const [x, y] = big;
-        const xCol = tall(x) ? '1 / 6' : '1 / 8', yCol = tall(y) ? '9 / 13' : '8 / 13';
-        return `<div class="vf-row">${block(x, xCol)}${block(y, yCol, 'margin-top:7rem')}</div>`;
+        // Keep rank order (left = higher). Wide frames get the larger share.
+        const aCol = tall(a) ? (tall(b) ? '1 / 6' : '1 / 5') : (tall(b) ? '1 / 8' : '1 / 8');
+        const bCol = tall(b) ? (tall(a) ? '8 / 13' : '9 / 13') : (tall(a) ? '6 / 13' : '8 / 13');
+        return `<div class="vf-row">${block(a, aCol)}${block(b, bCol, 'margin-top:7rem')}</div>`;
       },
       // feature with the caption on the left
       () => {
