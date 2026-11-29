@@ -36,7 +36,7 @@
     fetch('/api/' + path, body ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), credentials: 'same-origin' } : { credentials: 'same-origin' })
       .then((r) => r.json().then((j) => ({ ok: r.ok, ...j })));
 
-  const stableId = (src) => src.replace(/-[0-9a-f]{8}(\.\w+)$/, '$1');
+  const stableId = (src) => src;
   let state = 'none';
   let promptShown = false;
 
