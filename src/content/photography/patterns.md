@@ -67,6 +67,6 @@ photoCount: 36
 
 <figure class="wide" style="--ar:1.5000;"><img src="/photography/patterns/patterns-f235c7c5.jpg" width="1620" height="1080" alt="Mosaic ceiling of swirling vines in green and gold" loading="lazy" decoding="async"><figcaption>Mosaic ceiling, Chicago Cultural Center</figcaption></figure>
 
-<div class="photos photos-2"><figure style="--ar:1.5000;"><img src="/photography/patterns/patterns-32970471.jpg" width="1620" height="1080" alt="Close view of the Tiffany dome&#x27;s glass scales" loading="lazy" decoding="async"><figcaption>Tiffany dome, close</figcaption></figure><figure style="--ar:0.5622;"><img src="/photography/patterns/patterns-a156a9ec.jpg" width="1012" height="1800" alt="Painted ceiling panels with medallions" loading="lazy" decoding="async"><figcaption>Painted ceiling</figcaption></figure></div>
+<div class="photos photos-2"><figure style="--ar:1.5000;"><img src="/photography/patterns/patterns-32970471.jpg" width="1620" height="1080" alt="Close view of the Tiffany dome&#x27;s glass scales" loading="lazy" decoding="async"><figcaption>Tiffany dome, close</figcaption></figure><figure style="--ar:0.5000;"><img src="/photography/patterns/patterns-693b56ff.jpg" width="810" height="1620" alt="Painted ceiling panels with medallions" loading="lazy" decoding="async"><figcaption>Painted ceiling</figcaption></figure></div>
 
 <p>I keep finding more of these. This page will grow as they turn up.</p>
