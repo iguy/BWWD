@@ -2,7 +2,7 @@
 title: "Patterns"
 description: "Pattern photography by Gary Crossey: floors, carpets, glass, steel and ornament, cropped in close until only the repeat is left."
 pubDate: "2026-11-29"
-cover: "/photography/patterns/patterns-b9ff2da4.jpg"
+cover: "/photography/patterns/patterns-8747f7d3.jpg"
 tags: ["Patterns"]
 theme: "dark"
 photoCount: 27
@@ -25,13 +25,13 @@ photoCount: 27
 
 <h2>Underfoot</h2>
 
-<div class="photos photos-2"><figure style="--ar:1.5000;"><img src="/photography/patterns/patterns-9af299f4.jpg" width="1620" height="1080" alt="Mosaic floor of interlocking stars in gold and rose tiles" loading="lazy" decoding="async"><figcaption>Mosaic floor, Chicago</figcaption></figure><figure style="--ar:0.7528;"><img src="/photography/patterns/patterns-2fb6767c.jpg" width="1355" height="1800" alt="Purple and amber geometric pattern with fine gold lines" loading="lazy" decoding="async"><figcaption>Purple geometry</figcaption></figure></div>
+<div class="photos photos-2"><figure style="--ar:1.5000;"><img src="/photography/patterns/patterns-9af299f4.jpg" width="1620" height="1080" alt="Mosaic floor of interlocking stars in gold and rose tiles" loading="lazy" decoding="async"><figcaption>Mosaic floor, Chicago</figcaption></figure><figure style="--ar:0.9183;"><img src="/photography/patterns/patterns-016fe010.jpg" width="1506" height="1640" alt="Purple and amber geometric pattern with fine gold lines" loading="lazy" decoding="async"><figcaption>Purple geometry</figcaption></figure></div>
 
-<div class="photos photos-2"><figure style="--ar:0.7528;"><img src="/photography/patterns/patterns-b9ff2da4.jpg" width="1355" height="1800" alt="Red, black and white tumbling-block tiles" loading="lazy" decoding="async"><figcaption>Tumbling blocks</figcaption></figure><figure style="--ar:1.5000;"><img src="/photography/patterns/patterns-2b53d323.jpg" width="1620" height="1080" alt="Steel bridge grating crossing in dark diagonals" loading="lazy" decoding="async"><figcaption>Bridge grating, Chicago River</figcaption></figure></div>
+<div class="photos photos-2"><figure style="--ar:0.8132;"><img src="/photography/patterns/patterns-8747f7d3.jpg" width="1415" height="1740" alt="Red, black and white tumbling-block tiles" loading="lazy" decoding="async"><figcaption>Tumbling blocks</figcaption></figure><figure style="--ar:1.5000;"><img src="/photography/patterns/patterns-2b53d323.jpg" width="1620" height="1080" alt="Steel bridge grating crossing in dark diagonals" loading="lazy" decoding="async"><figcaption>Bridge grating, Chicago River</figcaption></figure></div>
 
-<div class="photos photos-2"><figure style="--ar:0.5622;"><img src="/photography/patterns/patterns-84aebde0.jpg" width="1012" height="1800" alt="Grey carpet with looping cream swirls" loading="lazy" decoding="async"><figcaption>Hotel carpet</figcaption></figure><figure style="--ar:0.4617;"><img src="/photography/patterns/patterns-15eb38a2.jpg" width="831" height="1800" alt="Pale pink tiles scattered on dark cobblestones" loading="lazy" decoding="async"><figcaption>Pink on cobbles</figcaption></figure></div>
+<div class="photos photos-2"><figure style="--ar:0.6541;"><img src="/photography/patterns/patterns-17d1d2c9.jpg" width="1125" height="1720" alt="Grey carpet with looping cream swirls" loading="lazy" decoding="async"><figcaption>Hotel carpet</figcaption></figure><figure style="--ar:0.5305;"><img src="/photography/patterns/patterns-b4b1c0ec.jpg" width="923" height="1740" alt="Pale pink tiles scattered on dark cobblestones" loading="lazy" decoding="async"><figcaption>Pink on cobbles</figcaption></figure></div>
 
-<figure class="wide" style="--ar:1.7769;"><img src="/photography/patterns/patterns-9141e922.jpg" width="1800" height="1013" alt="Close grey weave of a textured carpet" loading="lazy" decoding="async"><figcaption>Grey weave</figcaption></figure>
+<figure class="wide" style="--ar:1.6349;"><img src="/photography/patterns/patterns-68a66588.jpg" width="1800" height="1101" alt="Close grey weave of a textured carpet" loading="lazy" decoding="async"><figcaption>Grey weave</figcaption></figure>
 
 <h2>Glass</h2>
 
