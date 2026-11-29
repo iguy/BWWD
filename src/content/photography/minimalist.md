@@ -33,7 +33,7 @@ photoCount: 21
 
 <div class="photos photos-2"><figure style="--ar:1.4162;"><img src="/photography/minimalist/gary-crossey-centre-magenta-flower-minimalist.jpg" width="1800" height="1271" alt="The centre of a magenta flower" loading="lazy" decoding="async"><figcaption>Magenta</figcaption></figure><figure style="--ar:1.0000;"><img src="/photography/minimalist/gary-crossey-red-petal-curling-soft-focus-minimalist.jpg" width="1080" height="1080" alt="A red petal curling into soft focus" loading="lazy" decoding="async"><figcaption>Red petal</figcaption></figure></div>
 
-<figure class="wide" style="--ar:3.0566;"><img src="/photography/minimalist/gary-crossey-thin-band-red-sky-over-dark-minimalist.jpg" width="1296" height="424" alt="A thin band of red sky over dark hills" loading="lazy" decoding="async"><figcaption>Last light</figcaption></figure>
+<figure class="wide" style="--ar:3.0566;"><img src="/photography/minimalist/gary-crossey-thin-band-red-sky-over-dark-minimalist.jpg" width="1296" height="424" alt="A thin band of red sky over dark hills" loading="lazy" decoding="async"><figcaption>Last light. Used for the Mountain Xpress cover story on Alice</figcaption></figure>
 
 <div class="photos photos-2"><figure style="--ar:1.5000;"><img src="/photography/minimalist/gary-crossey-sun-water-boats-silhouette-minimalist.jpg" width="1620" height="1080" alt="Sun on the water, boats in silhouette" loading="lazy" decoding="async"><figcaption>Harbour light</figcaption></figure><figure style="--ar:1.7769;"><img src="/photography/minimalist/gary-crossey-lone-tree-half-hidden-fog-minimalist.jpg" width="1800" height="1013" alt="A lone tree half hidden in fog" loading="lazy" decoding="async"><figcaption>One tree</figcaption></figure></div>
 
