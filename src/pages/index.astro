@@ -66,7 +66,7 @@ const mail = 'mailto:garycrossey@irishguy.us?subject=Photography';
 
   <!-- Best of card shows the current top-rated photo -->
   <script is:inline>
-    (function () {
+    document.addEventListener('DOMContentLoaded', function () {
       var img = document.querySelector('img[data-live-top]');
       if (!img) return;
       fetch('/api/top?n=1').then(function (r) { return r.json(); }).then(function (d) {
@@ -76,7 +76,7 @@ const mail = 'mailto:garycrossey@irishguy.us?subject=Photography';
         pre.onload = function () { img.src = p.src; img.alt = p.alt || img.alt; img.style.objectPosition = 'center'; };
         pre.src = p.src;
       }).catch(function () {});
-    })();
+    });
   </script>
 
   <!-- 2. The work -->
