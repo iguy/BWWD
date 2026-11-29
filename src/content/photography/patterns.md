@@ -9,9 +9,11 @@ photoCount: 27
 ---
 
 <style>
-  .story figure.pat-circle img { clip-path: circle(48% at 50% 50%); transition: clip-path .6s ease; }
-  .story figure.pat-circle:hover img { clip-path: circle(75% at 50% 50%); }
-  .story figure.pat-strip img { aspect-ratio: 4 / 1; object-fit: cover; width: 100%; height: auto; }
+  .story figure.pat-circle { max-width: 640px !important; --ar: 1 !important; }
+  .story figure.pat-circle img { aspect-ratio: 1; object-fit: cover; width: 100%; height: auto; clip-path: circle(50% at 50% 50%); transition: clip-path .6s ease; }
+  .story figure.pat-circle:hover img { clip-path: circle(71% at 50% 50%); }
+  .story figure.pat-circle figcaption { text-align: center; }
+  .story figure.pat-strip img { aspect-ratio: 4 / 1; object-fit: cover; object-position: 50% 12%; width: 100%; height: auto; }
   .story figure.pat-strip { --ar: 4 !important; }
 </style>
 
@@ -19,7 +21,7 @@ photoCount: 27
 
 <p>These are the shots I take when I stop looking at the whole thing: a floor, a carpet, a ceiling, the underside of a bridge. Cropped in until it's just the repeat. Some are from a weekend in Chicago, some from hotel hallways and floors I happened to be standing on. Click any photo to see it whole.</p>
 
-<figure class="wide pat-circle" style="--ar:1.5000;"><img src="/photography/patterns/patterns-7a8cea20.jpg" width="1620" height="1080" alt="The Tiffany glass dome, its panels radiating from the centre" loading="lazy" decoding="async"><figcaption>Tiffany dome, Chicago Cultural Center</figcaption></figure>
+<figure class="pat-circle" style="--ar:1.5000;"><img src="/photography/patterns/patterns-7a8cea20.jpg" width="1620" height="1080" alt="The Tiffany glass dome, its panels radiating from the centre" loading="lazy" decoding="async"><figcaption>Tiffany dome, Chicago Cultural Center</figcaption></figure>
 
 <h2>Underfoot</h2>
 
@@ -27,7 +29,9 @@ photoCount: 27
 
 <div class="photos photos-2"><figure style="--ar:0.7528;"><img src="/photography/patterns/patterns-b9ff2da4.jpg" width="1355" height="1800" alt="Red, black and white tumbling-block tiles" loading="lazy" decoding="async"><figcaption>Tumbling blocks</figcaption></figure><figure style="--ar:1.5000;"><img src="/photography/patterns/patterns-2b53d323.jpg" width="1620" height="1080" alt="Steel bridge grating crossing in dark diagonals" loading="lazy" decoding="async"><figcaption>Bridge grating, Chicago River</figcaption></figure></div>
 
-<div class="photos photos-3"><figure style="--ar:0.5622;"><img src="/photography/patterns/patterns-84aebde0.jpg" width="1012" height="1800" alt="Grey carpet with looping cream swirls" loading="lazy" decoding="async"><figcaption>Hotel carpet</figcaption></figure><figure style="--ar:1.7769;"><img src="/photography/patterns/patterns-9141e922.jpg" width="1800" height="1013" alt="Close grey weave of a textured carpet" loading="lazy" decoding="async"><figcaption>Grey weave</figcaption></figure><figure style="--ar:0.4617;"><img src="/photography/patterns/patterns-15eb38a2.jpg" width="831" height="1800" alt="Pale pink tiles scattered on dark cobblestones" loading="lazy" decoding="async"><figcaption>Pink on cobbles</figcaption></figure></div>
+<div class="photos photos-2"><figure style="--ar:0.5622;"><img src="/photography/patterns/patterns-84aebde0.jpg" width="1012" height="1800" alt="Grey carpet with looping cream swirls" loading="lazy" decoding="async"><figcaption>Hotel carpet</figcaption></figure><figure style="--ar:0.4617;"><img src="/photography/patterns/patterns-15eb38a2.jpg" width="831" height="1800" alt="Pale pink tiles scattered on dark cobblestones" loading="lazy" decoding="async"><figcaption>Pink on cobbles</figcaption></figure></div>
+
+<figure class="wide" style="--ar:1.7769;"><img src="/photography/patterns/patterns-9141e922.jpg" width="1800" height="1013" alt="Close grey weave of a textured carpet" loading="lazy" decoding="async"><figcaption>Grey weave</figcaption></figure>
 
 <h2>Glass</h2>
 
