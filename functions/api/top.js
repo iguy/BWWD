@@ -8,7 +8,7 @@ export async function onRequestGet({ request, env }) {
   const n = Math.min(24, Math.max(1, Number(new URL(request.url).searchParams.get('n')) || 12));
   const { results } = await env.DB.prepare(
     `SELECT photo, MAX(src) AS src, MAX(page) AS page, MAX(alt) AS alt, AVG(stars) AS avg, COUNT(*) AS votes
-     FROM votes GROUP BY photo HAVING votes >= ?`
+     FROM votes GROUP BY photo HAVING votes >= ? AND AVG(stars) >= 4.5`
   ).bind(MIN_VOTES).all();
   const ranked = results
     .map((r) => ({ ...r, score: (r.avg * r.votes + PRIOR * MIN_VOTES) / (r.votes + MIN_VOTES) }))

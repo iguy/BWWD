@@ -27,11 +27,27 @@
   .rate-signup button { padding: .55rem .9rem; border: 0; background: #c8813a; color: #1a1714; font: 600 .9rem/1 var(--font-body, Georgia, serif); cursor: pointer; }
   .rate-signup .close { position: absolute; top: 6px; right: 8px; background: none; color: #a8987f; font-size: 1.1rem; padding: 4px; }
   .rate-signup .err { color: #e8a08a; font-size: .85rem; margin: .5rem 0 0; }
-  .viewer-favs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: var(--wide, 1180px); margin: 1.5rem auto 2.5rem; }
-  .viewer-favs-grid a { display: block; position: relative; }
-  .viewer-favs-grid img { width: 100%; aspect-ratio: 1; object-fit: cover; }
-  .viewer-favs-grid span { position: absolute; left: 8px; bottom: 8px; background: rgba(15,13,11,.75); color: #efe6d6; font-size: .72rem; letter-spacing: .06em; padding: 3px 7px; }
-  @media (max-width: 700px) { .viewer-favs-grid { grid-template-columns: repeat(2, 1fr); } }
+  .vf { max-width: var(--wide, 1180px); margin: 2.5rem auto 3rem; }
+  .vf-item { margin: 0 0 3.5rem; break-inside: avoid; opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
+  .vf-item.in { opacity: 1; transform: none; }
+  .vf-item a.vf-img { display: block; }
+  .vf-item img { display: block; width: 100%; height: auto; background: rgba(255,255,255,.03); }
+  .vf-item a.vf-img:hover img { opacity: .92; }
+  .vf-cap { display: grid; grid-template-columns: auto 1fr; gap: 0 1.1rem; align-items: start; margin-top: 1rem; }
+  .vf-rank { font-family: var(--font-display, Georgia, serif); font-size: 2.6rem; line-height: .9; color: var(--brass, #c8813a); font-variant-numeric: lining-nums; }
+  .vf-cap, .vf-cap p { text-transform: none; letter-spacing: normal; }
+  .vf-desc { margin: 0; font-family: var(--font-display, Georgia, serif); font-size: 1.15rem; line-height: 1.35; color: var(--ink, #efe6d6); }
+  .vf-cap .vf-meta { margin: .45rem 0 0; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft, #a8987f); }
+  .vf-meta a { color: var(--brass, #c8813a); text-decoration: none; }
+  .vf-meta a:hover { text-decoration: underline; }
+  .vf-lead { margin-bottom: 4.5rem; }
+  .vf-lead .vf-rank { font-size: 4rem; }
+  .vf-lead .vf-desc { font-size: clamp(1.3rem, 2.4vw, 1.75rem); }
+  .vf-lead img { max-height: 88vh; width: auto; max-width: 100%; margin: 0 auto; }
+  .vf-rest { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.5rem; align-items: start; }
+  .vf-col { min-width: 0; }
+  .vf-col:nth-child(2) { padding-top: 5rem; }
+  @media (max-width: 760px) { .vf-rest { display: flex; flex-direction: column; } .vf-col { display: contents; } .vf-lead .vf-rank { font-size: 3rem; } }
   `;
   const api = (path, body) =>
     fetch('/api/' + path, body ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), credentials: 'same-origin' } : { credentials: 'same-origin' })
@@ -114,18 +130,35 @@
     bar.querySelectorAll('button').forEach((b, i) => b.addEventListener('click', () => (bar.dataset.v = i + 1)));
   }
 
+  const esc = (s) => String(s || '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
   async function favourites(el) {
-    const r = await api('top?n=' + (el.dataset.count || 12)).catch(() => null);
+    const [r, titles] = await Promise.all([
+      api('top?n=' + (el.dataset.count || 12)).catch(() => null),
+      fetch('/stories.json').then((x) => x.json()).catch(() => ({})),
+    ]);
     if (!r || !r.photos) { el.remove(); return; }
     if (!r.photos.length) {
       el.innerHTML = '<p class="viewer-favs-empty">Nothing here yet. Rate photos across the site and the most-loved land here.</p>';
       return;
     }
-    const grid = document.createElement('div');
-    grid.className = 'viewer-favs-grid';
-    grid.innerHTML = r.photos.map((p) =>
-      `<a href="${p.page}"><img src="${p.src}" alt="${(p.alt || '').replace(/"/g, '&quot;')}" loading="lazy" decoding="async"><span>★ ${p.avg} · ${p.votes} votes</span></a>`).join('');
-    el.appendChild(grid);
+    const item = (p, i) => {
+      const n = String(i + 1).padStart(2, '0');
+      const story = titles[p.page] || 'the full story';
+      return `<figure class="vf-item${i === 0 ? ' vf-lead' : ''}" style="order:${i}">
+        <a class="vf-img" href="${esc(p.page)}"><img src="${esc(p.src)}" alt="${esc(p.alt)}" loading="${i < 3 ? 'eager' : 'lazy'}" decoding="async"></a>
+        <figcaption class="vf-cap"><span class="vf-rank">${n}</span><div>
+          <p class="vf-desc">${esc(p.alt)}</p>
+          <p class="vf-meta">${p.avg} ★ · ${p.votes} rating${p.votes === 1 ? '' : 's'} · From <a href="${esc(p.page)}">${esc(story)}</a></p>
+        </div></figcaption></figure>`;
+    };
+    const [lead, ...rest] = r.photos;
+    el.innerHTML = `<div class="vf">${item(lead, 0)}${rest.length ? `<div class="vf-rest"><div class="vf-col">${rest.map((p, i) => i % 2 ? '' : item(p, i + 1)).join('')}</div><div class="vf-col">${rest.map((p, i) => i % 2 ? item(p, i + 1) : '').join('')}</div></div>` : ''}</div>`;
+    const items = el.querySelectorAll('.vf-item');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+      items.forEach((x) => io.observe(x));
+    } else items.forEach((x) => x.classList.add('in'));
   }
 
   async function init() {
