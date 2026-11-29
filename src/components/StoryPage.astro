@@ -75,7 +75,12 @@ const jsonLd = {
     )}
 
     <aside class="rate-help" hidden>
-      <p><strong>Rate these photos.</strong> Tap the stars under any photo. The most-loved go to <a href="/best-of/#viewers-favourites">Viewers' favourites</a> on the Best of page.</p>
+      <span class="rh-stars" aria-hidden="true">★★★★★</span>
+      <div class="rh-text">
+        <p class="rh-head">Which photo stopped you?</p>
+        <p class="rh-sub">Rate any photo with the stars beneath it. Five-star picks join the Viewers' favourites.</p>
+      </div>
+      <a href="/best-of/#viewers-favourites">See the favourites →</a>
     </aside>
 
     <aside class="cta">
@@ -98,7 +103,7 @@ const jsonLd = {
   </dialog>
 </Layout>
 
-<script is:inline src="/photography/rate-6.js" defer></script>
+<script is:inline src="/photography/rate-7.js" defer></script>
 
 <script>
   const photos = Array.from(document.querySelectorAll<HTMLImageElement>('.story figure img'));
@@ -315,6 +320,16 @@ const jsonLd = {
     .lb-prev, .lb-next { top: auto; bottom: 0.25rem; transform: none; }
   }
 
+  .rate-help { max-width: var(--text); margin: 4rem auto 0; padding: 1.75rem 1.5rem; background: #1a1714; color: #efe6d6; border-bottom: 4px solid #c8813a; display: grid; grid-template-columns: auto 1fr auto; gap: 0.5rem 1.5rem; align-items: center; }
+  .rate-help[hidden] { display: none; }
+  .rh-stars { color: #c8813a; font-size: 1.1rem; letter-spacing: 0.15em; }
+  .rh-text p { margin: 0; }
+  .rh-head { font-family: var(--font-display); font-size: 1.25rem; line-height: 1.3; }
+  .rh-sub { margin-top: 0.3rem !important; font-size: 0.92rem; line-height: 1.45; color: #c9bba3; }
+  .rate-help a { color: #c8813a; font-weight: 600; text-decoration: none; white-space: nowrap; }
+  .rate-help a:hover { color: #efe6d6; }
+  @media (max-width: 640px) { .rate-help { grid-template-columns: 1fr; } }
+  .rate-help + .cta { margin-top: 1rem; }
   .cta { max-width: var(--text); margin: 4rem auto 0; padding: 1.75rem 1.5rem; background: #1a1714; color: #efe6d6; border-bottom: 4px solid #c8813a; display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; justify-content: space-between; }
   .cta p { margin: 0; font-family: var(--font-display); font-size: 1.25rem; line-height: 1.3; }
   .cta a { color: #c8813a; font-weight: 600; text-decoration: none; white-space: nowrap; }

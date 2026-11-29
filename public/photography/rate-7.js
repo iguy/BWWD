@@ -16,8 +16,6 @@
   .rate .rate-tally { margin-left: auto; padding-left: .8rem; font-size: .78rem; letter-spacing: .04em; color: var(--ink-soft, #888); white-space: nowrap; }
   .rate.just button.on { animation: rate-pop .35s ease; }
   @keyframes rate-pop { 50% { transform: scale(1.35); } }
-  .rate-help { max-width: 680px; margin: 2.5rem auto 0; padding: 14px 16px; border-left: 3px solid var(--brass, #c8813a); font-size: .95rem; }
-  .rate-help p { margin: 0; }
   .rate-signup { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50; width: min(440px, calc(100vw - 32px));
     background: #1a1714; color: #efe6d6; border-bottom: 3px solid #c8813a; padding: 18px 18px 16px; box-shadow: 0 20px 50px -20px rgba(0,0,0,.8);
     font-family: var(--font-body, Georgia, serif); }
