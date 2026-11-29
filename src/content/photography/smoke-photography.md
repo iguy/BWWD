@@ -2,7 +2,7 @@
 title: "Smoke Photography"
 description: "An essay on smoke photography by Gary Crossey: winter sunlight racing across a dark room, a handful of frames, and figures that exist for a moment before they're gone."
 pubDate: "2023-04-02"
-cover: "/photography/smoke/smoke-3-Edit-1024x683.jpg"
+cover: "/photography/smoke/white-smoke-folding-into-loops-against-warm-amber-and-deep-purple.jpg"
 tags: []
 legacy: true
 theme: "dark"
@@ -17,7 +17,7 @@ photoCount: 6
 
 <p>Those evenings taught me more about photography than I realised, what to do and, mostly, what not to do. Nearly everything I photograph now is about people once they've stopped performing. Surrounded by performers and pretenders, I turned to what was real. Smoke is the purest version of that. It can't pose. It doesn't know you're there.</p>
 
-<figure class="wide" style="--ar:1.4993"><img src="/photography/smoke/smoke-3-Edit-1024x683.jpg" alt="White smoke folding into loops against warm amber and deep purple" loading="lazy" decoding="async"></figure>
+<figure class="wide" style="--ar:1.4993"><img src="/photography/smoke/white-smoke-folding-into-loops-against-warm-amber-and-deep-purple.jpg" alt="White smoke folding into loops against warm amber and deep purple" loading="lazy" decoding="async"></figure>
 
 <h2>Nothing to hold onto</h2>
 
@@ -27,7 +27,7 @@ photoCount: 6
 
 <p>What you see on this page isn't smoke so much as light. Smoke only becomes visible where light catches it. Every blue column and amber fold is that low sun finding a surface for a fraction of a second. Wait a few moments and the angle shifts, the light moves on, and the illusion is gone.</p>
 
-<div class="photos photos-2"><figure style="--ar:1.4993"><img src="/photography/smoke/smoke-1-1024x683.jpg" alt="Single blue column of smoke rising against a dark teal background" loading="lazy" decoding="async"></figure><figure style="--ar:1.4993"><img src="/photography/smoke/smoke-7-1024x683.jpg" alt="Blue smoke column bending into a soft S-curve" loading="lazy" decoding="async"></figure></div>
+<div class="photos photos-2"><figure style="--ar:1.4993"><img src="/photography/smoke/single-blue-column-of-smoke-rising-against-a-dark-teal-background.jpg" alt="Single blue column of smoke rising against a dark teal background" loading="lazy" decoding="async"></figure><figure style="--ar:1.4993"><img src="/photography/smoke/blue-smoke-column-bending-into-a-soft-s-curve.jpg" alt="Blue smoke column bending into a soft S-curve" loading="lazy" decoding="async"></figure></div>
 
 <h2>Figures without a figure</h2>
 
@@ -37,7 +37,7 @@ photoCount: 6
 
 <p>This is where the creative decision really happens: in recognising the shape the instant it appears, and pressing the shutter before it's gone. There's no second take.</p>
 
-<figure class="wide" style="--ar:1.4993"><img src="/photography/smoke/smoke-2-1024x683.jpg" alt="Violet smoke drifting in wide, overlapping loops" loading="lazy" decoding="async"></figure>
+<figure class="wide" style="--ar:1.4993"><img src="/photography/smoke/violet-smoke-drifting-in-wide-overlapping-loops.jpg" alt="Violet smoke drifting in wide, overlapping loops" loading="lazy" decoding="async"></figure>
 
 <h2>Holding still what won't</h2>
 
@@ -45,7 +45,7 @@ photoCount: 6
 
 <p>That stillness is the point. Everything here is temporary: the smoke, the light, the form. If you miss it, it's gone. It's the same thing I chase everywhere else, with a rugby player waiting for a pass or two people deep in conversation: the instant just before something changes. With people there's always a story around that moment. With smoke there's nothing else. It's the moment and only the moment, which might be why I keep coming back to it.</p>
 
-<div class="photos photos-2"><figure style="--ar:1.4993"><img src="/photography/smoke/smoke-6-1024x683.jpg" alt="Two ribbons of blue smoke crossing as they rise" loading="lazy" decoding="async"></figure><figure style="--ar:1.4993"><img src="/photography/smoke/smoke-11-1024x683.jpg" alt="Fine blue strands of smoke peeling away from a column" loading="lazy" decoding="async"></figure></div>
+<div class="photos photos-2"><figure style="--ar:1.4993"><img src="/photography/smoke/two-ribbons-of-blue-smoke-crossing-as-they-rise.jpg" alt="Two ribbons of blue smoke crossing as they rise" loading="lazy" decoding="async"></figure><figure style="--ar:1.4993"><img src="/photography/smoke/fine-blue-strands-of-smoke-peeling-away-from-a-column.jpg" alt="Fine blue strands of smoke peeling away from a column" loading="lazy" decoding="async"></figure></div>
 
 <p>These last two remind me of x-rays: cold blue light on black, as if I'm seeing through something solid to the structure inside it. Long and pale, they look like leg bones on a lightbox. Smoke has no inside, yet in that light it looks like the inside of something.</p>
 

@@ -2,14 +2,14 @@
 title: "Azelia Design Portfolio"
 description: "Gothic Victorian Fashion"
 pubDate: "2023-06-14"
-cover: "/photography/azelia/Fashion-1024x683.jpg"
+cover: "/photography/azelia/azelia-design-portfolio-2.jpg"
 tags: []
 legacy: true
 photoCount: 11
 ---
 
-<figure><img src="/photography/azelia/logo-Azelia-Design-1-1024x260.png" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure>
+<figure><img src="/photography/azelia/azelia-design-portfolio.png" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure>
 
 <h2>Gothic Victorian Fashion</h2>
 
-<div class="photos photos-masonry"><figure><img src="/photography/azelia/azelia-design.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/Fashion-1024x683.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/Fashion-9-1024x683.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/waist-design-683x1024.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/Fashion-14.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/01-both-1024x666.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/clown-2-bridge-565x1024.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/clown-2-bridge2-683x1024.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/clown-balloon-head-693x1024.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/clown-grass-683x1024.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure></div>
+<div class="photos photos-masonry"><figure><img src="/photography/azelia/azelia-design-portfolio.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/azelia-design-portfolio-2.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/azelia-design-portfolio-3.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/azelia-design-portfolio-4.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/azelia-design-portfolio-5.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/azelia-design-portfolio-6.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/azelia-design-portfolio-7.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/azelia-design-portfolio-8.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/azelia-design-portfolio-9.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure><figure><img src="/photography/azelia/azelia-design-portfolio-10.jpg" alt="Azelia Design Portfolio" loading="lazy" decoding="async"></figure></div>

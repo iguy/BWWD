@@ -2,8 +2,8 @@
 title: "Two Up Photography"
 description: "Two Up: pairs of my photographs stacked together by my Pixel phone's charging-stand slideshow. Chance pairings that work as one image, captured as screenshots."
 pubDate: "2022-10-27"
-cover: "/photography/two-up-photography/two-up-photography-01.png"
-coverSet: ["/photography/two-up-photography/two-up-photography-01.png", "/photography/two-up-photography/two-up-photography-02.png", "/photography/two-up-photography/two-up-photography-03.png"]
+cover: "/photography/two-up-photography/two-up-photography-3.png"
+coverSet: ["/photography/two-up-photography/two-up-photography-3.png", "/photography/two-up-photography/two-up-photography-5.png", "/photography/two-up-photography/two-up-photography-6.png"]
 tags: []
 legacy: true
 photoCount: 7
@@ -17,4 +17,4 @@ photoCount: 7
 
 <p>It's the same thing I look for with a camera, two things lining up for a moment. Only this time I didn't make the alignment. I just had to be watching when it happened.</p>
 
-<div class="screens"><figure><img src="/photography/two-up-photography/two-up-photography-04.png" alt="Two Up Photography" loading="lazy" decoding="async"></figure><figure><img src="/photography/two-up-photography/two-up-photography-05.png" alt="Two Up Photography" loading="lazy" decoding="async"></figure><figure><img src="/photography/two-up-photography/two-up-photography-01.png" alt="Two Up Photography" loading="lazy" decoding="async"></figure><figure><img src="/photography/two-up-photography/two-up-photography-06.png" alt="Two Up Photography" loading="lazy" decoding="async"></figure><figure><img src="/photography/two-up-photography/two-up-photography-02.png" alt="Two Up Photography" loading="lazy" decoding="async"></figure><figure><img src="/photography/two-up-photography/two-up-photography-03.png" alt="Two Up Photography" loading="lazy" decoding="async"></figure><figure><img src="/photography/two-up-photography/two-up-photography-07.png" alt="Two Up Photography" loading="lazy" decoding="async"></figure></div>
+<div class="screens"><figure><img src="/photography/two-up-photography/two-up-photography.png" alt="Two Up Photography" loading="lazy" decoding="async"></figure><figure><img src="/photography/two-up-photography/two-up-photography-2.png" alt="Two Up Photography" loading="lazy" decoding="async"></figure><figure><img src="/photography/two-up-photography/two-up-photography-3.png" alt="Two Up Photography" loading="lazy" decoding="async"></figure><figure><img src="/photography/two-up-photography/two-up-photography-4.png" alt="Two Up Photography" loading="lazy" decoding="async"></figure><figure><img src="/photography/two-up-photography/two-up-photography-5.png" alt="Two Up Photography" loading="lazy" decoding="async"></figure><figure><img src="/photography/two-up-photography/two-up-photography-6.png" alt="Two Up Photography" loading="lazy" decoding="async"></figure><figure><img src="/photography/two-up-photography/two-up-photography-7.png" alt="Two Up Photography" loading="lazy" decoding="async"></figure></div>
