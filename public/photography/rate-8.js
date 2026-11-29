@@ -25,27 +25,35 @@
   .rate-signup button { padding: .55rem .9rem; border: 0; background: #c8813a; color: #1a1714; font: 600 .9rem/1 var(--font-body, Georgia, serif); cursor: pointer; }
   .rate-signup .close { position: absolute; top: 6px; right: 8px; background: none; color: #a8987f; font-size: 1.1rem; padding: 4px; }
   .rate-signup .err { color: #e8a08a; font-size: .85rem; margin: .5rem 0 0; }
-  .vf { max-width: var(--wide, 1180px); margin: 2.5rem auto 3rem; }
-  .vf-item { margin: 0 0 3.5rem; break-inside: avoid; opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
+  .vf { max-width: var(--wide, 1180px); margin: 3rem auto 2rem; }
+  .vf-row { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 2rem; align-items: start; margin: 0 0 6rem; }
+  .vf-item { margin: 0; min-width: 0; opacity: 0; transform: translateY(18px); transition: opacity .8s ease, transform .8s ease; }
   .vf-item.in { opacity: 1; transform: none; }
   .vf-item a.vf-img { display: block; }
-  .vf-item img { display: block; width: 100%; height: auto; background: rgba(255,255,255,.03); }
-  .vf-item a.vf-img:hover img { opacity: .92; }
-  .vf-cap { display: grid; grid-template-columns: auto 1fr; gap: 0 1.1rem; align-items: start; margin-top: 1rem; }
-  .vf-rank { font-family: var(--font-display, Georgia, serif); font-size: 2.6rem; line-height: .9; color: var(--brass, #c8813a); font-variant-numeric: lining-nums; }
+  .vf-item img { display: block; width: auto; max-width: 100%; height: auto; max-height: 82vh; margin: 0 auto; background: rgba(255,255,255,.03); transition: opacity .2s; }
+  .vf-item a.vf-img:hover img { opacity: .9; }
   .vf-cap, .vf-cap p { text-transform: none; letter-spacing: normal; }
-  .vf-desc { margin: 0; font-family: var(--font-display, Georgia, serif); font-size: 1.15rem; line-height: 1.35; color: var(--ink, #efe6d6); }
-  .vf-cap .vf-meta { margin: .45rem 0 0; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft, #a8987f); }
+  .vf-cap { display: grid; grid-template-columns: auto 1fr; gap: 0 1rem; align-items: start; margin-top: 1rem; }
+  .vf-rank { font-family: var(--font-display, Georgia, serif); font-size: 2.4rem; line-height: .9; color: var(--brass, #c8813a); font-variant-numeric: lining-nums; }
+  .vf-desc { margin: 0; font-family: var(--font-display, Georgia, serif); font-size: 1.1rem; line-height: 1.35; color: var(--ink, #efe6d6); }
+  .vf-cap .vf-meta { margin: .45rem 0 0; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft, #a8987f); }
   .vf-meta a { color: var(--brass, #c8813a); text-decoration: none; }
   .vf-meta a:hover { text-decoration: underline; }
-  .vf-lead { margin-bottom: 4.5rem; }
-  .vf-lead .vf-rank { font-size: 4rem; }
-  .vf-lead .vf-desc { font-size: clamp(1.3rem, 2.4vw, 1.75rem); }
-  .vf-lead img { max-height: 88vh; width: auto; max-width: 100%; margin: 0 auto; }
-  .vf-rest { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.5rem; align-items: start; }
-  .vf-col { min-width: 0; }
-  .vf-col:nth-child(2) { padding-top: 5rem; }
-  @media (max-width: 760px) { .vf-rest { display: flex; flex-direction: column; } .vf-col { display: contents; } .vf-lead .vf-rank { font-size: 3rem; } }
+  /* side layouts: photo and caption share a row */
+  .vf-side { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 2rem; }
+  .vf-side .vf-cap { margin: 0; grid-template-columns: 1fr; align-self: end; }
+  .vf-side.mid .vf-cap { align-self: center; }
+  .vf-side .vf-rank { font-size: clamp(3.5rem, 7vw, 6rem); margin-bottom: .6rem; }
+  .vf-side .vf-desc { font-size: clamp(1.2rem, 2vw, 1.6rem); }
+  .vf-hero .vf-rank { font-size: clamp(4.5rem, 10vw, 8rem); }
+  .vf-hero .vf-desc { font-size: clamp(1.4rem, 2.6vw, 2rem); }
+  .vf-center .vf-cap { max-width: 34rem; margin-left: auto; margin-right: auto; }
+  @media (max-width: 800px) {
+    .vf-row, .vf-side { display: block; margin-bottom: 0; }
+    .vf-item { margin: 0 0 3.5rem !important; }
+    .vf-side .vf-cap { margin-top: 1rem; grid-template-columns: auto 1fr; }
+    .vf-side .vf-rank, .vf-hero .vf-rank { font-size: 3rem; margin: 0; }
+  }
   `;
   const api = (path, body) =>
     fetch('/api/' + path, body ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body), credentials: 'same-origin' } : { credentials: 'same-origin' })
@@ -129,6 +137,15 @@
   }
 
   const esc = (s) => String(s || '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  // Load each photo first so the layout can give landscape and portrait frames the right slots.
+  const ratioOf = (src) => new Promise((res) => {
+    const im = new Image(); let done = false;
+    const end = (r) => { if (!done) { done = true; res(r); } };
+    im.onload = () => end(im.naturalWidth / im.naturalHeight || 1.5);
+    im.onerror = () => end(1.5);
+    setTimeout(() => end(1.5), 6000);
+    im.src = src;
+  });
 
   async function favourites(el) {
     const [r, titles] = await Promise.all([
@@ -140,18 +157,69 @@
       el.innerHTML = '<p class="viewer-favs-empty">Nothing here yet. Rate photos across the site and the most-loved land here.</p>';
       return;
     }
-    const item = (p, i) => {
-      const n = String(i + 1).padStart(2, '0');
+    const photos = r.photos.map((p, i) => ({ ...p, n: String(i + 1).padStart(2, '0') }));
+    await Promise.all(photos.map(async (p) => { p.r = await ratioOf(p.src); }));
+    const tall = (p) => p.r < 0.95;
+
+    const img = (p, eager) => `<a class="vf-img" href="${esc(p.page)}"><img src="${esc(p.src)}" alt="${esc(p.alt)}" ${eager ? '' : 'loading="lazy"'} decoding="async"></a>`;
+    const cap = (p, style) => {
       const story = titles[p.page] || 'the full story';
-      return `<figure class="vf-item${i === 0 ? ' vf-lead' : ''}" style="order:${i}">
-        <a class="vf-img" href="${esc(p.page)}"><img src="${esc(p.src)}" alt="${esc(p.alt)}" loading="${i < 3 ? 'eager' : 'lazy'}" decoding="async"></a>
-        <figcaption class="vf-cap"><span class="vf-rank">${n}</span><div>
-          <p class="vf-desc">${esc(p.alt)}</p>
-          <p class="vf-meta">${p.avg} ★ · ${p.votes} rating${p.votes === 1 ? '' : 's'} · From <a href="${esc(p.page)}">${esc(story)}</a></p>
-        </div></figcaption></figure>`;
+      return `<figcaption class="vf-cap"${style ? ` style="${style}"` : ''}><span class="vf-rank">${p.n}</span><div>
+        <p class="vf-desc">${esc(p.alt)}</p>
+        <p class="vf-meta">${p.avg} ★ · ${p.votes} rating${p.votes === 1 ? '' : 's'} · From <a href="${esc(p.page)}">${esc(story)}</a></p></div></figcaption>`;
     };
-    const [lead, ...rest] = r.photos;
-    el.innerHTML = `<div class="vf">${item(lead, 0)}${rest.length ? `<div class="vf-rest"><div class="vf-col">${rest.map((p, i) => i % 2 ? '' : item(p, i + 1)).join('')}</div><div class="vf-col">${rest.map((p, i) => i % 2 ? item(p, i + 1) : '').join('')}</div></div>` : ''}</div>`;
+    // A figure in a given column span, with its caption below.
+    const block = (p, col, extra = '', eager = false) =>
+      `<figure class="vf-item" style="grid-column:${col};${extra}">${img(p, eager)}${cap(p)}</figure>`;
+    // A figure that shares its row with a large side caption.
+    const side = (p, imgCol, capCol, cls = '', eager = false) =>
+      `<figure class="vf-item vf-side ${cls}"><div style="grid-column:${imgCol};grid-row:1">${img(p, eager)}</div>${cap(p, `grid-column:${capCol};grid-row:1`)}</figure>`;
+
+    const rows = [];
+    const queue = photos.slice();
+    // Opening: the top-rated photo, big, number to the side.
+    const first = queue.shift();
+    rows.push(tall(first)
+      ? side(first, '3 / 9', '9 / 13', 'vf-hero mid', true)
+      : side(first, '1 / 10', '10 / 13', 'vf-hero', true));
+
+    const templates = [
+      // offset pair: one large, one smaller dropped lower
+      () => {
+        const a = queue.shift(), b = queue.shift();
+        if (!b) return single(a);
+        const big = tall(a) && !tall(b) ? [b, a] : [a, b];
+        const [x, y] = big;
+        const xCol = tall(x) ? '1 / 6' : '1 / 8', yCol = tall(y) ? '9 / 13' : '8 / 13';
+        return `<div class="vf-row">${block(x, xCol)}${block(y, yCol, 'margin-top:7rem')}</div>`;
+      },
+      // feature with the caption on the left
+      () => {
+        const a = queue.shift();
+        return `<div class="vf-row">${tall(a) ? side(a, '6 / 11', '2 / 6', 'mid') : side(a, '5 / 13', '1 / 5')}</div>`;
+      },
+      // trio, staggered
+      () => {
+        const set = [queue.shift(), queue.shift(), queue.shift()].filter(Boolean);
+        if (set.length < 3) return set.length === 2 ? pair(set) : single(set[0]);
+        const offs = ['0', '4rem', '1.5rem'];
+        return `<div class="vf-row">${set.map((p, i) => block(p, `${i * 4 + 1} / span 4`, `margin-top:${offs[i]}`)).join('')}</div>`;
+      },
+      // centred single
+      () => single(queue.shift()),
+      // feature with the caption on the right
+      () => {
+        const a = queue.shift();
+        return `<div class="vf-row">${tall(a) ? side(a, '2 / 7', '7 / 11', 'mid') : side(a, '1 / 9', '9 / 13')}</div>`;
+      },
+    ];
+    const single = (p) => `<div class="vf-row vf-center">${block(p, tall(p) ? '4 / 10' : '2 / 12')}</div>`;
+    const pair = (set) => `<div class="vf-row">${block(set[0], '1 / 7')}${block(set[1], '7 / 13', 'margin-top:4rem')}</div>`;
+
+    let k = 0;
+    while (queue.length) rows.push(templates[k++ % templates.length]());
+
+    el.innerHTML = `<div class="vf">${rows.join('')}</div>`;
     const items = el.querySelectorAll('.vf-item');
     if ('IntersectionObserver' in window) {
       const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
