@@ -4,8 +4,13 @@ description: "Minimalist photography by Gary Crossey: single lines of colour, fo
 pubDate: "2026-11-28"
 cover: "/photography/minimalist/gary-crossey-single-dark-diagonal-line-across-bright-minimalist.jpg"
 tags: ["Minimalist"]
-photoCount: 21
+photoCount: 32
 ---
+
+<style>
+  .story figure.pat-strip img { aspect-ratio: 4 / 1; object-fit: cover; width: 100%; height: auto; }
+  .story figure.pat-strip { --ar: 4 !important; }
+</style>
 
 <p class="lede">One thing, and a lot of room around it.</p>
 
@@ -38,3 +43,21 @@ photoCount: 21
 <div class="photos photos-2"><figure style="--ar:1.5000;"><img src="/photography/minimalist/gary-crossey-sun-water-boats-silhouette-minimalist.jpg" width="1620" height="1080" alt="Sun on the water, boats in silhouette" loading="lazy" decoding="async"><figcaption>Harbour light</figcaption></figure><figure style="--ar:1.7769;"><img src="/photography/minimalist/gary-crossey-lone-tree-half-hidden-fog-minimalist.jpg" width="1800" height="1013" alt="A lone tree half hidden in fog" loading="lazy" decoding="async"><figcaption>One tree</figcaption></figure></div>
 
 <figure class="wide" style="--ar:1.3353;"><img src="/photography/minimalist/gary-crossey-streaks-red-blue-light-single-point-minimalist.jpg" width="450" height="337" alt="Streaks of red and blue light from a single point" loading="lazy" decoding="async"></figure>
+
+<h2>Colour fields</h2>
+
+<p>Close enough that the object disappears and only the colour is left.</p>
+
+<figure class="wide" style="--ar:1.3353;"><img src="/photography/minimalist/gary-crossey-orange-black-diagonal-colour-field-minimalist.jpg" width="450" height="337" alt="Bright orange field cut by a sharp diagonal into black" loading="lazy" decoding="async"><figcaption>Orange and black</figcaption></figure>
+
+<div class="photos photos-2"><figure style="--ar:1.3363;"><img src="/photography/minimalist/gary-crossey-red-glass-rings-spiral-highlight-minimalist.jpg" width="600" height="449" alt="Red glass rings spiralling around a bright highlight" loading="lazy" decoding="async"><figcaption>Red rings</figcaption></figure><figure style="--ar:1.3357;"><img src="/photography/minimalist/gary-crossey-red-glass-sphere-silver-rings-minimalist.jpg" width="768" height="575" alt="A red glass sphere at the centre of silver rings" loading="lazy" decoding="async"><figcaption>Red centre</figcaption></figure></div>
+
+<div class="photos photos-2"><figure style="--ar:1.3438;"><img src="/photography/minimalist/gary-crossey-red-orange-purple-light-stripes-minimalist.jpg" width="860" height="640" alt="Vertical stripes of red, orange, purple and blue light" loading="lazy" decoding="async"><figcaption>Stripes</figcaption></figure><figure style="--ar:1.4931;"><img src="/photography/minimalist/gary-crossey-red-violet-light-lines-black-minimalist.jpg" width="860" height="576" alt="Thin red and violet light lines on black" loading="lazy" decoding="async"><figcaption>Lines on black</figcaption></figure></div>
+
+<figure class="wide pat-strip" style="--ar:1.3353;"><img src="/photography/minimalist/gary-crossey-textured-orange-colour-field-minimalist.jpg" width="450" height="337" alt="A field of textured orange" loading="lazy" decoding="async"><figcaption>Orange</figcaption></figure>
+
+<div class="photos photos-2"><figure style="--ar:1.4931;"><img src="/photography/minimalist/gary-crossey-soft-red-field-dark-diagonal-minimalist.jpg" width="860" height="576" alt="Soft red field crossed by a dark diagonal" loading="lazy" decoding="async"><figcaption>Red diagonal</figcaption></figure><figure style="--ar:1.7500;"><img src="/photography/minimalist/gary-crossey-deep-red-glow-rising-minimalist.jpg" width="700" height="400" alt="Deep red with a faint glow rising from below" loading="lazy" decoding="async"><figcaption>Red glow</figcaption></figure></div>
+
+<div class="photos photos-2"><figure style="--ar:1.3353;"><img src="/photography/minimalist/gary-crossey-orange-glass-curve-highlight-minimalist.jpg" width="450" height="337" alt="Orange glass curving around a hot highlight" loading="lazy" decoding="async"><figcaption>Orange glass</figcaption></figure><figure style="--ar:1.7769;"><img src="/photography/minimalist/gary-crossey-peacock-tail-feathers-fanned-grey-minimalist.jpg" width="1800" height="1013" alt="Peacock tail feathers fanned out in grey and white" loading="lazy" decoding="async"><figcaption>Fan</figcaption></figure></div>
+
+<figure class="wide" style="--ar:1.7769;"><img src="/photography/minimalist/gary-crossey-golden-light-bare-trees-minimalist.jpg" width="1800" height="1013" alt="Golden light through a line of bare trees" loading="lazy" decoding="async"><figcaption>Gold</figcaption></figure>
