@@ -437,6 +437,7 @@ status: "pulled"
 <p>In the end, their modern story would still be about choosing between personal happiness and societal expectations, about the courage to be true to oneself, and about love that defies conventional norms. The fundamental questions about fate, choice, and the power of love would remain just as relevant in today's context as they were in ancient Greece.</p>
 </div>
 </details>
+<p>For another story told through an unexpected witness, read my <a href="/deep-dive-of-the-wax-child-by-olga-ravns/">guide to The Wax Child by Olga Ravn</a> and listen to the podcast episode.</p>
 <p class="soa-toc-back"><a href="#outline">Back to the outline ↑</a></p>
 </section>
 
