@@ -3,7 +3,9 @@ import Layout from '../layouts/Layout.astro';
 import { sortedStories, storyPath, absolute } from '../lib/stories';
 
 const stories = await sortedStories();
-const [lead, ...rest] = stories;
+// Best of (the viewer-ranked gallery) is always the lead card; everything else follows in order.
+const lead = stories.find((s) => s.id === 'best-of') ?? stories[0];
+const rest = stories.filter((s) => s !== lead);
 const totalPhotos = stories.reduce((n, s) => n + s.data.photoCount, 0);
 const years = stories.map((s) => s.data.pubDate.slice(0, 4)).sort();
 const yearSpan = `${years[0]}–${years[years.length - 1]}`;
