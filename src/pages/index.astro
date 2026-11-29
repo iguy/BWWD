@@ -64,10 +64,25 @@ const mail = 'mailto:garycrossey@irishguy.us?subject=Photography';
     </div>
   </section>
 
+  <!-- Best of card shows the current top-rated photo -->
+  <script is:inline>
+    (function () {
+      var img = document.querySelector('img[data-live-top]');
+      if (!img) return;
+      fetch('/api/top?n=1').then(function (r) { return r.json(); }).then(function (d) {
+        var p = d && d.photos && d.photos[0];
+        if (!p) return;
+        var pre = new Image();
+        pre.onload = function () { img.src = p.src; img.alt = p.alt || img.alt; img.style.objectPosition = 'center'; };
+        pre.src = p.src;
+      }).catch(function () {});
+    })();
+  </script>
+
   <!-- 2. The work -->
   <main id="work">
     <a class="lead" href={storyPath(lead)}>
-      <img src={lead.data.cover} alt={lead.data.title} style={lead.data.coverPosition ? `object-position: ${lead.data.coverPosition}` : undefined} />
+      <img src={lead.data.cover} alt={lead.data.title} style={lead.data.coverPosition ? `object-position: ${lead.data.coverPosition}` : undefined} data-live-top={lead.id === 'best-of' ? '' : undefined} />
       <div class="lead-text">
         <p class="card-meta">Latest · {lead.data.pubDate.slice(0, 4)} · {lead.data.photoCount ? `${lead.data.photoCount} photos` : 'Ranked by viewers'}</p>
         <h2>{lead.data.title}</h2>
