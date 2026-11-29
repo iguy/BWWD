@@ -30,7 +30,7 @@ photoCount: 12
 
 <p>Each caption links to the full story the photograph comes from.</p>
 
-<h2>Viewers’ favourites</h2>
+<h2 id="viewers-favourites">Viewers’ favourites</h2>
 
 <p>Chosen by you. Rate any photo on the site with the stars beneath it, and the most-loved land here.</p>
 

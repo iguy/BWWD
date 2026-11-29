@@ -7,12 +7,16 @@
 (function () {
   const css = `
   .rate { display: flex; align-items: center; gap: 2px; margin-top: .45rem; }
-  .rate button { background: none; border: 0; padding: 2px 1px; font-size: 1.05rem; line-height: 1; cursor: pointer; color: var(--ink-soft, #888); opacity: .45; transition: opacity .15s, color .15s, transform .15s; }
+  .rate button { background: none; border: 0; padding: 4px 2px; font-size: 1.3rem; line-height: 1; cursor: pointer; color: var(--ink-soft, #888); opacity: .45; transition: opacity .15s, color .15s, transform .15s; }
   .rate:hover button, .rate.has button { opacity: .8; }
   .rate button.on { color: var(--brass, #c8813a); opacity: 1; }
   .rate button:hover { transform: scale(1.15); }
   .rate button:focus-visible { outline: 2px solid var(--brass, #c8813a); outline-offset: 2px; }
-  .rate .rate-note { margin-left: .5rem; font-size: .72rem; letter-spacing: .06em; color: var(--ink-soft, #888); }
+  .rate .rate-note { margin-left: .6rem; font-size: .8rem; letter-spacing: .04em; color: var(--brass, #c8813a); }
+  .rate.just button.on { animation: rate-pop .35s ease; }
+  @keyframes rate-pop { 50% { transform: scale(1.35); } }
+  .rate-help { max-width: 680px; margin: 2.5rem auto 0; padding: 14px 16px; border-left: 3px solid var(--brass, #c8813a); font-size: .95rem; }
+  .rate-help p { margin: 0; }
   .rate-signup { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50; width: min(440px, calc(100vw - 32px));
     background: #1a1714; color: #efe6d6; border-bottom: 3px solid #c8813a; padding: 18px 18px 16px; box-shadow: 0 20px 50px -20px rgba(0,0,0,.8);
     font-family: var(--font-body, Georgia, serif); }
@@ -81,9 +85,12 @@
       b.setAttribute('aria-label', `${i} star${i > 1 ? 's' : ''}`);
       b.onclick = async () => {
         paint(i); bar.classList.add('has');
+        bar.classList.remove('just'); void bar.offsetWidth; bar.classList.add('just');
+        note.textContent = 'Saving…';
         const r = await api('vote', { src: img.getAttribute('src'), page: location.pathname, alt: img.alt, stars: i }).catch(() => null);
-        if (!r || !r.ok) return;
+        if (!r || !r.ok) { note.textContent = 'Not saved, try again'; return; }
         state = r.state;
+        note.textContent = `Thanks, you gave it ${i}`;
         if (state === 'none' && !promptShown) { promptShown = true; signup(); }
       };
       b.onmouseenter = () => paint(i);
@@ -91,7 +98,7 @@
     }
     bar.onmouseleave = () => paint(Number(bar.dataset.v || current || 0));
     bar.appendChild(note);
-    if (current) { paint(current); bar.dataset.v = current; }
+    if (current) { paint(current); bar.dataset.v = current; note.textContent = `Your rating: ${current}`; }
     const cap = fig.querySelector('figcaption');
     fig.insertBefore(bar, cap || null);
     bar.querySelectorAll('button').forEach((b, i) => b.addEventListener('click', () => (bar.dataset.v = i + 1)));
@@ -120,6 +127,7 @@
     try { me = await api('me'); } catch { me = null; }
     if (!me || !me.ok) { favs.forEach((f) => f.remove()); return; }   // API not set up: show nothing
     addStyle();
+    document.querySelectorAll('.rate-help').forEach((h) => { if (imgs.length) h.hidden = false; });
     state = me.state;
     imgs.forEach((img) => widget(img, me.ratings[stableId(img.getAttribute('src'))]));
     favs.forEach(favourites);
