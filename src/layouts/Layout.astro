@@ -135,7 +135,6 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
         <a href="https://betterworldwithdesign.com/category/technology-trends-tips/">Technology</a>
         <a class={Astro.url.pathname.startsWith('/book') ? undefined : 'is-section'} href="/" aria-current={Astro.url.pathname === '/' ? 'page' : undefined}>Photography</a>
         <a href="https://podcast.betterworldwithdesign.com/">Podcast</a>
-        <a class="nav-book" href="/book/">Book a session</a>
       </nav>
     </header>
     <slot name="masthead" />
