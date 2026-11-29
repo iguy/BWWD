@@ -20,7 +20,7 @@ const group = story.data.group;
 const siblings = group
   ? (await getCollection('photography', (s) => s.data.group === group && s.id !== story.id)).sort((a, b) => b.data.pubDate.localeCompare(a.data.pubDate))
   : [];
-const groupLabel = group === 'cities' ? 'Other cities' : 'More in this series';
+const groupLabel = group === 'cities' ? 'Other cities' : group === 'rugby' ? 'More rugby' : 'More in this series';
 const cover = absolute(story.data.cover);
 const dateLabel = new Date(pubDate + 'T12:00:00').toLocaleDateString('en-US', {
   month: 'long', day: 'numeric', year: 'numeric',

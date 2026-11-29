@@ -4,6 +4,7 @@ description: "Asheville Rugby at home on September 26, 2026: tackles, lineouts, 
 pubDate: "2026-09-26"
 cover: "/photography/asheville-rugby-september-2026/asheville-rugby-09.jpg"
 tags: ["Asheville", "Rugby"]
+group: "rugby"
 photoCount: 17
 ---
 

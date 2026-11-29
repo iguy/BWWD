@@ -4,6 +4,7 @@ description: "Asheville Rugby Football Club at evening training ahead of the Bee
 pubDate: "2023-06-02"
 cover: "/photography/asheville-rugby/asheville-rugby-05.jpg"
 tags: []
+group: "rugby"
 legacy: true
 photoCount: 18
 ---

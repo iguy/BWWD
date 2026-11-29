@@ -4,6 +4,7 @@ description: "Asheville Rugby at home against the Columbia Rhinos on September 1
 pubDate: "2026-09-19"
 cover: "/photography/asheville-rugby-september-19-2026/asheville-rugby-14.jpg"
 tags: ["Asheville", "Rugby"]
+group: "rugby"
 photoCount: 16
 ---
 

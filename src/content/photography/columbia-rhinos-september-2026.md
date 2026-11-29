@@ -4,6 +4,7 @@ description: "The Columbia Rhinos visiting Asheville on September 19, 2026, phot
 pubDate: "2026-09-19"
 cover: "/photography/columbia-rhinos-september-2026/columbia-rhinos-03.jpg"
 tags: ["Rugby", "Columbia Rhinos"]
+group: "rugby"
 photoCount: 16
 ---
 

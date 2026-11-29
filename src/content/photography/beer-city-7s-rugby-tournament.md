@@ -4,6 +4,7 @@ description: "Beer City 7s rugby tournament in Asheville, NC, July 2023: women's
 pubDate: "2023-07-16"
 cover: "/photography/beer-city-7s/beer-city-7s-30.jpg"
 tags: []
+group: "rugby"
 legacy: true
 photoCount: 38
 ---
