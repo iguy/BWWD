@@ -49,7 +49,7 @@ photoCount: 36
 
 <div class="photos photos-2"><figure style="--ar:1.5000;"><img src="/photography/patterns/patterns-f1a26777.jpg" width="1620" height="1080" alt="A Gothic tower reflected and broken up in a glass grid" loading="lazy" decoding="async"><figcaption>Reflection, Chicago Loop</figcaption></figure><figure style="--ar:0.6667;"><img src="/photography/patterns/patterns-1f48aa90.jpg" width="1080" height="1620" alt="A facade of curved balconies warped in reflection" loading="lazy" decoding="async"><figcaption>Marina City, reflected</figcaption></figure></div>
 
-<figure class="wide" style="--ar:1.5000;"><img src="/photography/patterns/patterns-32aa2442.jpg" width="1620" height="1080" alt="Curved glass panels repeating across a tower" loading="lazy" decoding="async"><figcaption>Glass tower, Chicago</figcaption></figure>
+<figure class="wide" style="--ar:1.5000;"><img src="/photography/patterns/patterns-624e7976.jpg" width="1620" height="1080" alt="Curved glass panels repeating across a tower" loading="lazy" decoding="async"><figcaption>Glass tower, Chicago</figcaption></figure>
 
 <h2>Steel</h2>
 
@@ -63,7 +63,7 @@ photoCount: 36
 
 <h2>Ornament</h2>
 
-<div class="photos photos-3"><figure style="--ar:0.6667;"><img src="/photography/patterns/patterns-852fbd9d.jpg" width="1080" height="1620" alt="Brass grille of repeating arches" loading="lazy" decoding="async"><figcaption>Brass grille</figcaption></figure><figure style="--ar:0.6667;"><img src="/photography/patterns/patterns-7a010152.jpg" width="1080" height="1620" alt="Ornate metal doors lit in violet" loading="lazy" decoding="async"><figcaption>Palmer House peacock doors</figcaption></figure><figure style="--ar:0.6667;"><img src="/photography/patterns/patterns-7f7abd97.jpg" width="1080" height="1620" alt="A facade of repeating window frames" loading="lazy" decoding="async"><figcaption>Facade, the Loop</figcaption></figure></div>
+<div class="photos photos-3"><figure style="--ar:0.6667;"><img src="/photography/patterns/patterns-852fbd9d.jpg" width="1080" height="1620" alt="Brass grille of repeating arches" loading="lazy" decoding="async"><figcaption>Brass grille</figcaption></figure><figure style="--ar:0.6667;"><img src="/photography/patterns/patterns-7a010152.jpg" width="1080" height="1620" alt="Ornate metal doors lit in violet" loading="lazy" decoding="async"><figcaption>Palmer House peacock doors</figcaption></figure><figure style="--ar:0.6597;"><img src="/photography/patterns/patterns-3d745a43.jpg" width="1047" height="1587" alt="A facade of repeating window frames" loading="lazy" decoding="async"><figcaption>Facade, the Loop</figcaption></figure></div>
 
 <figure class="wide" style="--ar:1.5000;"><img src="/photography/patterns/patterns-24612c5e.jpg" width="1620" height="1080" alt="Mosaic ceiling of swirling vines in green and gold" loading="lazy" decoding="async"><figcaption>Mosaic ceiling, Chicago Cultural Center</figcaption></figure>
 
