@@ -34,7 +34,7 @@ photoCount: 15
 
 <figure style="--ar:1.778"><img src="/photography/animals/cat-and-two-birds-1024x576.jpg" alt="Cat and two hens silhouetted on a rail at sunrise, mountains behind" loading="lazy" decoding="async"><figcaption>Cat and two hens, sunrise</figcaption></figure>
 
-<div class="photos photos-2"><figure style="--ar:1.778"><img src="/photography/animals/chicken-1024x576.jpg" alt="Rooster on a fence post above a snowy mountain valley" loading="lazy" decoding="async"><figcaption>Rooster in the snow</figcaption></figure><figure style="--ar:1.473"><img src="/photography/animals/peacock-1024x695.jpg" alt="Peafowl perched on a post above green trees and mist" loading="lazy" decoding="async"><figcaption>Peafowl on the post</figcaption></figure></div>
+<div class="photos photos-2"><figure style="--ar:1.778"><img src="/photography/animals/chicken-1024x576.jpg" alt="Chicken on a fence post above a snowy mountain valley" loading="lazy" decoding="async"><figcaption>Rooster in the snow</figcaption></figure><figure style="--ar:1.473"><img src="/photography/animals/peacock-1024x695.jpg" alt="Peafowl perched on a post above green trees and mist" loading="lazy" decoding="async"><figcaption>Peafowl on the post</figcaption></figure></div>
 
 <figure style="--ar:1.5"><img src="/photography/animals/peacok-tail-feathers-photo-by-Gary-Crossey-1024x683.jpg" alt="Peacock displaying, seen from behind, with grey tail feathers propping up the fan" loading="lazy" decoding="async"><figcaption>The view nobody photographs</figcaption></figure>
 
