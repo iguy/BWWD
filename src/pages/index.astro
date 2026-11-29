@@ -69,7 +69,7 @@ const mail = 'mailto:garycrossey@irishguy.us?subject=Photography';
     <a class="lead" href={storyPath(lead)}>
       <img src={lead.data.cover} alt={lead.data.title} style={lead.data.coverPosition ? `object-position: ${lead.data.coverPosition}` : undefined} />
       <div class="lead-text">
-        <p class="card-meta">Latest · {lead.data.pubDate.slice(0, 4)} · {lead.data.photoCount} photos</p>
+        <p class="card-meta">Latest · {lead.data.pubDate.slice(0, 4)} · {lead.data.photoCount ? `${lead.data.photoCount} photos` : 'Ranked by viewers'}</p>
         <h2>{lead.data.title}</h2>
         <p>{lead.data.description}</p>
         <span class="more">View the series →</span>
@@ -91,7 +91,7 @@ const mail = 'mailto:garycrossey@irishguy.us?subject=Photography';
             ) : (
               <div class="frame"><img src={s.data.cover} alt={s.data.title} loading="lazy" decoding="async" style={s.data.coverPosition ? `object-position: ${s.data.coverPosition}` : undefined} /></div>
             )}
-            <p class="card-meta">{s.data.pubDate.slice(0, 4)} · {s.data.photoCount} {s.data.photoCount === 1 ? 'photo' : 'photos'}</p>
+            <p class="card-meta">{s.data.pubDate.slice(0, 4)} · {s.data.photoCount ? `${s.data.photoCount} ${s.data.photoCount === 1 ? 'photo' : 'photos'}` : 'Ranked by viewers'}</p>
             <h3>{s.data.title}</h3>
             <p class="card-desc">{s.data.description}</p>
           </a>

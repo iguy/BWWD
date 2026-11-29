@@ -42,7 +42,7 @@ const jsonLd = {
   <header class="story-head" slot="masthead">
     <a class="back" href="/">← Photography</a>
     <h1>{title}</h1>
-    <p class="meta">Gary Crossey · {dateLabel} · {photoCount} {photoCount === 1 ? 'photograph' : 'photographs'}</p>
+    <p class="meta">Gary Crossey · {photoCount ? `${dateLabel} · ${photoCount} ${photoCount === 1 ? 'photograph' : 'photographs'}` : 'Ranked by viewers'}</p>
   </header>
 
   {immersive && (
