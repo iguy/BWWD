@@ -13,6 +13,7 @@
   .rate button:hover { transform: scale(1.15); }
   .rate button:focus-visible { outline: 2px solid var(--brass, #c8813a); outline-offset: 2px; }
   .rate .rate-note { margin-left: .6rem; font-size: .8rem; letter-spacing: .04em; color: var(--brass, #c8813a); }
+  .rate .rate-tally { margin-left: auto; padding-left: .8rem; font-size: .78rem; letter-spacing: .04em; color: var(--ink-soft, #888); white-space: nowrap; }
   .rate.just button.on { animation: rate-pop .35s ease; }
   @keyframes rate-pop { 50% { transform: scale(1.35); } }
   .rate-help { max-width: 680px; margin: 2.5rem auto 0; padding: 14px 16px; border-left: 3px solid var(--brass, #c8813a); font-size: .95rem; }
@@ -38,6 +39,9 @@
 
   const stableId = (src) => src;
   let state = 'none';
+  let stats = {};
+  const tally = (id) => { const s = stats[id]; return s ? `${s.avg} ★ · ${s.votes} rating${s.votes === 1 ? '' : 's'}` : 'Not rated yet'; };
+  const refreshStats = () => api('stats?page=' + encodeURIComponent(location.pathname)).then((r) => { if (r && r.photos) stats = r.photos; }).catch(() => {});
   let promptShown = false;
 
   function addStyle() { const s = document.createElement('style'); s.textContent = css; document.head.appendChild(s); }
@@ -77,6 +81,10 @@
     bar.setAttribute('aria-label', 'Rate this photo');
     const note = document.createElement('span');
     note.className = 'rate-note';
+    const id = stableId(img.getAttribute('src'));
+    const tal = document.createElement('span');
+    tal.className = 'rate-tally';
+    tal.textContent = tally(id);
     const paint = (n) => bar.querySelectorAll('button').forEach((b, i) => b.classList.toggle('on', i < n));
     for (let i = 1; i <= 5; i++) {
       const b = document.createElement('button');
@@ -91,6 +99,7 @@
         if (!r || !r.ok) { note.textContent = 'Not saved, try again'; return; }
         state = r.state;
         note.textContent = `Thanks, you gave it ${i}`;
+        await refreshStats(); tal.textContent = tally(id);
         if (state === 'none' && !promptShown) { promptShown = true; signup(); }
       };
       b.onmouseenter = () => paint(i);
@@ -98,6 +107,7 @@
     }
     bar.onmouseleave = () => paint(Number(bar.dataset.v || current || 0));
     bar.appendChild(note);
+    bar.appendChild(tal);
     if (current) { paint(current); bar.dataset.v = current; note.textContent = `Your rating: ${current}`; }
     const cap = fig.querySelector('figcaption');
     fig.insertBefore(bar, cap || null);
@@ -129,6 +139,7 @@
     addStyle();
     document.querySelectorAll('.rate-help').forEach((h) => { if (imgs.length) h.hidden = false; });
     state = me.state;
+    if (imgs.length) await refreshStats();
     imgs.forEach((img) => widget(img, me.ratings[stableId(img.getAttribute('src'))]));
     favs.forEach(favourites);
   }
