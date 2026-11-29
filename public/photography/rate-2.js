@@ -1,5 +1,5 @@
 /*
-  Photo ratings: 5 stars under every story photo, a one-time email sign-up on the first vote,
+  Photo ratings: 5 stars under every story photo, an optional email sign-up after the first vote,
   and the "Viewers' favourites" gallery (any element with class "viewer-favs").
   Talks to /api/me, /api/vote, /api/subscribe and /api/top (Cloudflare Pages Functions).
   If the API isn't reachable, nothing is shown.
@@ -43,10 +43,10 @@
     const box = document.createElement('div');
     box.className = 'rate-signup';
     box.setAttribute('role', 'dialog');
-    box.setAttribute('aria-label', 'Confirm your vote');
+    box.setAttribute('aria-label', 'Get new photos by email');
     box.innerHTML = `<button class="close" type="button" aria-label="Close">✕</button>
-      <p>Thanks for rating. Add your email to make it count. One confirmation email, then every vote counts.</p>
-      <form><input type="email" required autocomplete="email" placeholder="you@example.com" aria-label="Email address"><button type="submit">Count my votes</button></form>
+      <p>Thanks, your vote counts. Want an email when new photos go up?</p>
+      <form><input type="email" required autocomplete="email" placeholder="you@example.com" aria-label="Email address"><button type="submit">Sign me up</button></form>
       <p class="err" hidden></p>`;
     document.body.appendChild(box);
     const input = box.querySelector('input');
@@ -59,11 +59,8 @@
       const r = await api('subscribe', { email: input.value, page: location.pathname }).catch(() => ({ ok: false, error: 'Something went wrong. Try again.' }));
       if (!r.ok) { err.textContent = r.error || 'Something went wrong. Try again.'; err.hidden = false; return; }
       state = r.state;
-      box.innerHTML = r.state === 'confirmed'
-        ? '<p>You’re confirmed. Your votes count.</p>'
-        : '<p>Check your inbox and click the confirmation link. Your votes count as soon as you do.</p>';
-      setTimeout(() => box.remove(), 6000);
-      document.querySelectorAll('.rate-note').forEach((n) => (n.textContent = state === 'confirmed' ? '' : 'pending'));
+      box.innerHTML = '<p>Thanks. You’re on the list.</p>';
+      setTimeout(() => box.remove(), 4000);
     };
   }
 
@@ -87,7 +84,6 @@
         const r = await api('vote', { src: img.getAttribute('src'), page: location.pathname, alt: img.alt, stars: i }).catch(() => null);
         if (!r || !r.ok) return;
         state = r.state;
-        note.textContent = state === 'confirmed' ? '' : 'pending';
         if (state === 'none' && !promptShown) { promptShown = true; signup(); }
       };
       b.onmouseenter = () => paint(i);
@@ -95,7 +91,7 @@
     }
     bar.onmouseleave = () => paint(Number(bar.dataset.v || current || 0));
     bar.appendChild(note);
-    if (current) { paint(current); bar.dataset.v = current; if (state !== 'confirmed') note.textContent = 'pending'; }
+    if (current) { paint(current); bar.dataset.v = current; }
     const cap = fig.querySelector('figcaption');
     fig.insertBefore(bar, cap || null);
     bar.querySelectorAll('button').forEach((b, i) => b.addEventListener('click', () => (bar.dataset.v = i + 1)));

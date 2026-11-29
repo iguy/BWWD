@@ -1,5 +1,5 @@
 // POST /api/vote {src, page, alt, stars}
-// One rating per photo per browser (re-rating replaces it). Votes only count once the voter's email is confirmed.
+// One rating per photo per browser (re-rating replaces it). Every vote counts straight away.
 import { json, device, stateOf, photoId } from '../../lib/votes.js';
 
 export async function onRequestPost(context) {
@@ -18,5 +18,5 @@ export async function onRequestPost(context) {
   ).bind(photo, d.id, stars, body.src, page, String(body.alt || '').slice(0, 200), Date.now()).run();
 
   const state = stateOf(d.row);
-  return json({ ok: true, state, counted: state === 'confirmed', photo }, 200, d.setCookie ? { 'set-cookie': d.setCookie } : {});
+  return json({ ok: true, state, counted: true, photo }, 200, d.setCookie ? { 'set-cookie': d.setCookie } : {});
 }

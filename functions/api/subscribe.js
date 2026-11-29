@@ -1,6 +1,6 @@
-// POST /api/subscribe {email}
-// Links this browser to an email and adds it to the Kit form. Kit's double opt-in email does the confirming.
-import { json, device, validEmail, kitIsActive, confirmVoter } from '../../lib/votes.js';
+// POST /api/subscribe {email, page}
+// Optional: saves the visitor's email (for new-photo updates) and links it to this browser. No confirmation email.
+import { json, device, validEmail } from '../../lib/votes.js';
 
 export async function onRequestPost(context) {
   const { request, env } = context;
@@ -18,21 +18,5 @@ export async function onRequestPost(context) {
     env.DB.prepare('INSERT OR IGNORE INTO voters (email, created) VALUES (?, ?)').bind(email, Date.now()),
     env.DB.prepare('UPDATE devices SET voter_email = ?, signups_today = ?, signup_day = ? WHERE id = ?').bind(email, count + 1, today, d.id),
   ]);
-
-  // Test mode (local only): confirm immediately.
-  if (env.VOTE_TEST_MODE === '1') { await confirmVoter(env, email); return json({ ok: true, state: 'confirmed' }); }
-
-  // Already a confirmed Kit subscriber? Count their votes straight away.
-  if (await kitIsActive(env, email)) { await confirmVoter(env, email); return json({ ok: true, state: 'confirmed' }); }
-
-  const headers = { 'X-Kit-Api-Key': env.KIT_API_KEY, 'content-type': 'application/json', accept: 'application/json' };
-  const created = await fetch('https://api.kit.com/v4/subscribers', {
-    method: 'POST', headers, body: JSON.stringify({ email_address: email, state: 'inactive' }),
-  });
-  if (!created.ok && created.status !== 422) return json({ error: 'Could not sign you up right now. Please try again.' }, 502);
-  const added = await fetch(`https://api.kit.com/v4/forms/${env.KIT_FORM_ID}/subscribers`, {
-    method: 'POST', headers, body: JSON.stringify({ email_address: email, referrer: 'https://photography.betterworldwithdesign.com' + (body.page || '/') }),
-  });
-  if (!added.ok) return json({ error: 'Could not sign you up right now. Please try again.' }, 502);
-  return json({ ok: true, state: 'pending' });
+  return json({ ok: true, state: 'signed-up' }, 200, d.setCookie ? { 'set-cookie': d.setCookie } : {});
 }
