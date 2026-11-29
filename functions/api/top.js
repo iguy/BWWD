@@ -1,7 +1,7 @@
 // GET /api/top?n=12 -> highest-rated photos (one vote per browser per photo).
 import { json } from '../../lib/votes.js';
 
-const MIN_VOTES = 3;   // a photo needs this many ratings to be featured
+const MIN_VOTES = 1;   // a photo needs this many ratings to be featured (raise later as votes grow)
 const PRIOR = 3.5;     // pulls low-vote averages toward the middle so 1 five-star vote can't top the list
 
 export async function onRequestGet({ request, env }) {
