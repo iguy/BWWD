@@ -92,8 +92,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
     }
     /* Masthead: dark band holding the nav and (optionally) the page title */
     /* Header matches the main site: ink bar, geometric mark, lowercase name, uppercase tracked nav */
-    .masthead { background: #2a2622; color: #ece4d3; border-bottom: 4px solid #c8813a; }
-    .masthead .site-header { border-bottom: 1px solid #2b2b2b; padding-top: 1rem; padding-bottom: 1rem; align-items: center; }
+    .masthead { background: #2a2622; color: #ece4d3; border-bottom: 4px solid #c8813a; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    .masthead .site-header { max-width: 1240px; border-bottom: 1px solid #2b2b2b; padding: 1rem 16px; align-items: center; min-height: 63px; }
     .brand { display: flex; align-items: center; gap: 0.7rem; font-family: 'Jost', 'Futura', 'Century Gothic', sans-serif; font-weight: 700; font-size: 1.05rem; letter-spacing: 0.01em; text-transform: lowercase; color: #ece4d3; text-decoration: none; }
     .brand:hover { color: #c79d4f; }
     .mark { display: inline-flex; align-items: flex-end; gap: 3px; height: 22px; }
@@ -131,8 +131,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
       <nav class="site-nav" aria-label="Main">
         <a href="https://betterworldwithdesign.com/category/art-design-insights/">Art &amp; Design</a>
         <a href="https://betterworldwithdesign.com/category/book-reviews-reading-lists/">Books</a>
-        <a href="https://betterworldwithdesign.com/category/music-discovery-reviews/">Music</a>
         <a href="https://betterworldwithdesign.com/category/technology-trends-tips/">Technology</a>
+        <a href="https://betterworldwithdesign.com/category/music-discovery-reviews/">Music</a>
         <a class={Astro.url.pathname.startsWith('/book') ? undefined : 'is-section'} href="/" aria-current={Astro.url.pathname === '/' ? 'page' : undefined}>Photography</a>
         <a href="https://podcast.betterworldwithdesign.com/">Podcast</a>
       </nav>
