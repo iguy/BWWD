@@ -44,8 +44,26 @@
 /gear-review/ https://photography.betterworldwithdesign.com/ 301
 /montaigne-chapter-xxx-of-cannibals/ /montaigne-chapter-30-of-cannibals/ 301
 /aeo-decoded/ https://aeodecoded.ai/ 301
-/episode-4-entity-optimization-becoming-a-subject-authority/ https://aeodecoded.ai/ 301
-/episode-10-future-proofing-your-aeo-strategy-advanced-techniques-for-sustainable-success/ https://aeodecoded.ai/ 301
+# Old AEO Decoded episode posts, now on aeodecoded.ai
+/episode-1/ https://aeodecoded.ai/episodes/1-1-from-seo-to-aeo-why-your-content-needs-to-speak-ai/ 301
+/episode-1-from-seo-to-aeo/ https://aeodecoded.ai/episodes/1-1-from-seo-to-aeo-why-your-content-needs-to-speak-ai/ 301
+/episode-3/ https://aeodecoded.ai/episodes/1-3-structured-data-making-your-content-ai-friendly/ 301
+/episode-3-structured-data-making-your-content-ai-friendly/ https://aeodecoded.ai/episodes/1-3-structured-data-making-your-content-ai-friendly/ 301
+/episode-4-entity-optimization-becoming-a-subject-authority/ https://aeodecoded.ai/episodes/1-4-entity-optimization-becoming-a-subject-authority/ 301
+/episode-5-context-and-intent-understanding-what-users-really-want/ https://aeodecoded.ai/episodes/1-5-context-and-intent-understanding-what-users-really-want/ 301
+/episode-6/ https://aeodecoded.ai/episodes/1-6-conversation-design-creating-content-for-dialogue-not-ju/ 301
+/episode-6-conversation-design-creating-content-for-dialogue-not-just-display/ https://aeodecoded.ai/episodes/1-6-conversation-design-creating-content-for-dialogue-not-ju/ 301
+/episode-7-conversation-design-creating-content-for-dialogue-not-just-display/ https://aeodecoded.ai/episodes/1-6-conversation-design-creating-content-for-dialogue-not-ju/ 301
+/episode-10-future-proofing-your-aeo-strategy-advanced-techniques-for-sustainable-success/ https://aeodecoded.ai/episodes/1-10-future-proofing-your-aeo-strategy-advanced-techniques-f/ 301
+/answer-engine-optimization-aeo-why-it-matters-in-2026/ https://aeodecoded.ai/ 301
+/answer-engine-optimization-aeo-why-it-matters-in-2026-2/ https://aeodecoded.ai/ 301
+
+# Old WordPress pages with no new home
+/category/book-reviews/ /category/book-reviews-reading-lists/ 301
+/category/reflections/ /sitemap/ 301
+/coming-soon-maybe/ / 301
+/post / 301
+/post-json / 301
 /category/tech-reviews-ai-tools/ /category/technology-trends-tips/#ai 301
 /category/:cat/page/* /category/:cat/ 301
 /category/deflaut/ /sitemap/ 301
