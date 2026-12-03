@@ -1,11 +1,11 @@
 ---
-title: "Lighting Map"
+title: "Real-Time Lightning Map: Track Live Strikes Near You"
 slug: "lighting-map"
 oldUrl: "https://betterworldwithdesign.com/lighting-map/"
 oldPath: "/lighting-map/"
 pubDate: "2022-08-05"
-updated: "2023-02-25"
-description: "LightningMaps.org: Real Time Lightning Map"
+updated: "2026-12-03"
+description: "Open the live lightning map from LightningMaps.org and watch strikes as they happen, anywhere in the world."
 cover: "./images/lighting-map/wordmaps.png"
 coverAlt: ""
 categories: ["Tech Reviews and AI Tools"]
@@ -14,15 +14,11 @@ wpId: 542
 status: "pulled"
 ---
 
-<h2 class="has-large-font-size wp-block-heading"><a href="http://lightningmaps.org/">LightningMaps.org</a>: <br>Real Time Lightning Map</h2>
+<p class="wp-block-paragraph"><strong><a href="https://www.lightningmaps.org/" target="_blank" rel="noopener">Open the live lightning map →</a></strong></p>
 
+<p class="wp-block-paragraph">The map is <a href="https://www.lightningmaps.org/" target="_blank" rel="noopener">LightningMaps.org</a>. It shows lightning strikes in real time, worldwide, as they're detected. Zoom in to your area to watch a storm move.</p>
 
-
-<!--more-->
-
-
-
-<figure class="wp-block-image size-large"><a href="https://lmaps.org/#-75.04;36.8;5"><img loading="lazy" decoding="async" width="1024" height="576" src="./images/lighting-map/real-time-lighting-map.png" alt="Real Time Lighting" class="wp-image-543" /></a></figure>
+<figure class="wp-block-image size-large"><a href="https://lmaps.org/#-75.04;36.8;5"><img loading="lazy" decoding="async" width="1024" height="576" src="./images/lighting-map/real-time-lighting-map.png" alt="Screenshot of the LightningMaps.org real-time lightning map" class="wp-image-543" /></a></figure>
 
 
 
@@ -48,6 +44,6 @@ status: "pulled"
 
 <div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
 <div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow">
-<p class="wp-block-paragraph">Link to <a href="https://lmaps.org/#-75.04;36.8;5" target="_blank" rel="noreferrer noopener">Real Time Lighting Map</a>.</p>
+<p class="wp-block-paragraph">Open the <a href="https://www.lightningmaps.org/" target="_blank" rel="noopener">real-time lightning map</a>.</p>
 </div>
 </div>
