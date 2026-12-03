@@ -13,9 +13,9 @@ const articles = await getArticles();
 const chapterOf = (t: string) => { const m = t.match(/chapter\s*(\d+)/i); return m ? +m[1] : 99; };
 const mQuotes = montaigneData.quotes as Record<string, { q: string; mark: string }>;
 const essays = articles.filter((a) => a.data.tags.includes('Montaigne') || /montaigne/i.test(a.data.title))
-  .sort((a, b) => chapterOf(a.data.title) - chapterOf(b.data.title))
-  .map((a) => ({ n: chapterOf(a.data.title), href: `/${a.data.slug}/`, q: mQuotes[a.data.slug]?.q || '', mark: mQuotes[a.data.slug]?.mark || '',
-    t: a.data.title.replace(/^Montaigne\s*[–-]\s*chapter\s*\d+\s*[–—-]+\s*/i, '').replace(/^Chapter\s*\d+\s*[–-]\s*/i, '').replace(/\s*\(&?\s*Podcast\)/i, '').replace(/\b([A-Z]{2,})\b/g, (w) => w[0] + w.slice(1).toLowerCase()) }))
+  .sort((a, b) => chapterOf(a.data.listTitle ?? a.data.title) - chapterOf(b.data.listTitle ?? b.data.title))
+  .map((a) => ({ n: chapterOf(a.data.listTitle ?? a.data.title), href: `/${a.data.slug}/`, q: mQuotes[a.data.slug]?.q || '', mark: mQuotes[a.data.slug]?.mark || '',
+    t: (a.data.listTitle ?? a.data.title).replace(/^Montaigne\s*[–-]\s*chapter\s*\d+\s*[–—-]+\s*/i, '').replace(/^Chapter\s*\d+\s*[–-]\s*/i, '').replace(/\s*\(&?\s*Podcast\)/i, '').replace(/\b([A-Z]{2,})\b/g, (w) => w[0] + w.slice(1).toLowerCase()) }))
   .filter((e) => e.n < 99 && e.q);
 const markUp = (q: string, mark: string) => (mark ? q.replace(mark, `<mark>${mark}</mark>`) : q);
 const bySection = (folder: string) => articles.filter((a) => a.section.folder === folder);

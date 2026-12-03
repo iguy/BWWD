@@ -48,7 +48,7 @@ const picks = isThanks ? (await getArticles()).filter((a) => PICKS.includes(a.da
 const isMontaigne = slug === 'montaigne-essays';
 const montaigne = isMontaigne
   ? await Promise.all((await getArticles()).filter((a) => a.data.tags.includes('Montaigne') || /montaigne/i.test(a.data.title))
-      .sort((a, b) => chapterOf(a.data.title) - chapterOf(b.data.title))
+      .sort((a, b) => chapterOf(a.data.listTitle ?? a.data.title) - chapterOf(b.data.listTitle ?? b.data.title))
       .map(async (a) => ({ a, img: await cardImage(a) })))
   : [];
 // Montaigne intro: the page's own words, before the old slider
@@ -168,14 +168,14 @@ const subjectOf = (t: string) => t.replace(/^Montaigne\s*[–-]\s*chapter\s*\d+\
 
     <ol class="mtg-essays">
       {montaigne.map(({ a }, i) => {
-        const ch = chapterOf(a.data.title);
+        const ch = chapterOf(a.data.listTitle ?? a.data.title);
         const qt = quotes[a.data.slug];
         return (
           <li class={`mtg-essay mtg-essay--${['blue', 'red', 'yellow', 'ink'][i % 4]}${i % 2 ? ' alt' : ''}`}>
             <span class="mtg-ch" aria-hidden="true">{ch < 99 ? ch : ''}</span>
             <div class="mtg-essay__text" data-reveal={i % 2 ? 'right' : 'left'}>
               <p class="mtg-essay__label">Book I · Chapter {ch}</p>
-              <h3><a href={`/${a.data.slug}/`}>{subjectOf(a.data.title)}</a></h3>
+              <h3><a href={`/${a.data.slug}/`}>{subjectOf(a.data.listTitle ?? a.data.title)}</a></h3>
               {qt && <blockquote class="mtg-quote" set:html={markUp(qt.q, qt.mark)} />}
               <a class="mtg-go" href={`/${a.data.slug}/`}>Read the essay →</a>
             </div>

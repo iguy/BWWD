@@ -36,7 +36,7 @@ function lines(t: string): string[] {
 }
 const full = (t: string) => (t.length > 50 ? t.slice(0, 48).replace(/\s+\S*$/, '') + '…' : t);
 const books = items.map(({ a, img }, i) => {
-  const sp = spine(a.data.title);
+  const sp = spine(a.data.listTitle ?? a.data.title);
   if (a.data.book) sp.main = full(a.data.book);
   if (a.data.author) sp.sub = a.data.author;
   const ls = lines(sp.main);

@@ -6,7 +6,7 @@ const { current } = Astro.props;
 const chapterOf = (t: string) => { const m = t.match(/chapter\s*(\d+)/i); return m ? +m[1] : 99; };
 const essays = (await getArticles())
   .filter((a) => a.data.tags.includes('Montaigne') || /^Montaigne\s*[–-]/i.test(a.data.title))
-  .sort((a, b) => chapterOf(a.data.title) - chapterOf(b.data.title));
+  .sort((a, b) => chapterOf(a.data.listTitle ?? a.data.title) - chapterOf(b.data.listTitle ?? b.data.title));
 const idx = essays.findIndex((a) => a.data.slug === current);
 const next = essays[idx + 1];
 ---
@@ -14,11 +14,11 @@ const next = essays[idx + 1];
   <div class="series__text">
     <p class="series__label">The Montaigne Project · {essays.length} essays</p>
     <a class="series__title" href="/montaigne-essays/">Read the series <b>→</b></a>
-    {next && <a class="series__next" href={`/${next.data.slug}/`}>Next: Chapter {chapterOf(next.data.title)}</a>}
+    {next && <a class="series__next" href={`/${next.data.slug}/`}>Next: Chapter {chapterOf(next.data.listTitle ?? next.data.title)}</a>}
   </div>
   <ol class="series__chips">
     {essays.map((a) => (
-      <li><a class={a.data.slug === current ? 'is-here' : undefined} href={`/${a.data.slug}/`} aria-current={a.data.slug === current ? 'page' : undefined} title={a.data.title}>{chapterOf(a.data.title)}</a></li>
+      <li><a class={a.data.slug === current ? 'is-here' : undefined} href={`/${a.data.slug}/`} aria-current={a.data.slug === current ? 'page' : undefined} title={a.data.title}>{chapterOf(a.data.listTitle ?? a.data.title)}</a></li>
     ))}
   </ol>
 </aside>

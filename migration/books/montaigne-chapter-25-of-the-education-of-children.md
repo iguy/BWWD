@@ -1,12 +1,13 @@
 ---
-title: "Montaigne – Chapter 25 – Of the Education of Children"
+title: "Montaigne, Of the Education of Children: Summary & Key Ideas"
+listTitle: "Montaigne – Chapter 25 – Of the Education of Children"
 book: "Of the Education of Children"
 author: "Montaigne"
 slug: "montaigne-chapter-25-of-the-education-of-children"
 oldUrl: "https://betterworldwithdesign.com/montaigne-chapter-25-of-the-education-of-children/"
 oldPath: "/montaigne-chapter-25-of-the-education-of-children/"
 pubDate: "2025-03-23"
-updated: "2025-06-21"
+updated: "2026-12-03"
 description: "Introduction and Foundational Concepts What is Montaigne’s theory of education? Montaigne’s educational theory centered on developing judgment and practical wisdom rather than mere accumulation of facts. His core principles emphasized individualized instruction tailored to each student’s capacities "
 cover: "./images/montaigne-chapter-25-of-the-education-of-children/montaigne-two-faces.png"
 coverAlt: "Montaigne's Two Faces"
@@ -15,6 +16,20 @@ tags: ["Book Review","Montaigne","Philosophy"]
 wpId: 5062
 status: "pulled"
 ---
+
+<h2 class="wp-block-heading" id="summary">Of the Education of Children: summary</h2>
+<p class="wp-block-paragraph"><em>Of the Education of Children</em> is Book I, Chapter 25 of Montaigne's <em>Essays</em> (Chapter 26 in some editions). He wrote it as a letter to Diane de Foix, Countess of Gurson, who was expecting a child, giving his advice on how a boy should be brought up and taught.</p>
+<p class="wp-block-paragraph"><strong>The short version:</strong> teach children to think and judge for themselves, not to memorise. Here are the essay's key ideas.</p>
+<ol class="wp-block-list">
+<li><strong>A well-made head, not a full one.</strong> The goal is judgment, not stored facts. Montaigne wants a tutor with a well-made head rather than a well-filled one.</li>
+<li><strong>Make the pupil think.</strong> The tutor should let the child speak, test ideas and choose for himself, not just repeat lessons. Knowing something by heart, Montaigne says, is not the same as knowing it.</li>
+<li><strong>Digest what you read.</strong> Like bees turning flowers into honey, the pupil should turn borrowed ideas into his own judgment.</li>
+<li><strong>Learn from the world.</strong> Travel, conversation and people of every kind are the real schoolbook. The world itself is the mirror a child should study.</li>
+<li><strong>Philosophy is for children too.</strong> Philosophy should be cheerful, practical and taught early, because it teaches how to live.</li>
+<li><strong>Train the body and keep it gentle.</strong> He wants children toughened by exercise and hardship but taught with kindness, not beatings.</li>
+<li><strong>Prove it by living it.</strong> A pupil shows what he has learned by how he acts, not by what he can recite.</li>
+</ol>
+<p class="wp-block-paragraph">He ends with his own schooling. As a small child he was taught Latin by a tutor who spoke no French, so Latin was effectively his first language, and he was woken each morning by music.</p>
 
 <h2 class="wp-block-heading">Introduction and Foundational Concepts</h2>
 
@@ -590,4 +605,4 @@ status: "pulled"
 
 
 
-<h2 class="wp-block-heading"></h2>
+
