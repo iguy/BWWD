@@ -1,12 +1,12 @@
 ---
-title: "Foundation by Isaac Asimov"
+title: "Foundation Characters: Complete Character List & Guide"
 book: "Foundation"
 author: "Isaac Asimov"
 slug: "foundation-by-isaac-asimov"
 oldUrl: "https://betterworldwithdesign.com/foundation-by-isaac-asimov/"
 oldPath: "/foundation-by-isaac-asimov/"
 pubDate: "2023-03-16"
-updated: "2023-09-24"
+updated: "2026-12-03"
 description: "View Post Foundation Foundation by Isaac Asimov is a rich and complex science fiction novel that explores the concept of psychohistory, nature of power, knowledge, civilization, and the fall of empires. Set in a future universe where the Galactic Empire is in decline and a new dark age is predicted "
 cover: "./images/foundation-by-isaac-asimov/irishguy_global_design_-1.png"
 coverAlt: ""
@@ -16,7 +16,7 @@ wpId: 2883
 status: "pulled"
 ---
 
-<p class="wp-block-paragraph"><a href="https://betterworldwithdesign.com/foundation-by-isaac-asimov/">View Post</a></p>
+
 
 
 
@@ -24,7 +24,51 @@ status: "pulled"
 
 
 
-<h2 class="wp-block-heading">Foundation&nbsp;</h2>
+<h2 class="wp-block-heading" id="characters">Foundation characters: who's who</h2>
+<p class="wp-block-paragraph">Foundation is five linked stories set decades apart, so most characters appear in only one. Here they are by section, in the order they appear. Hari Seldon is the only one who spans the whole book, through his recorded messages.</p>
+<h3 class="wp-block-heading">The Psychohistorians</h3>
+<ul class="wp-block-list">
+<li><strong>Hari Seldon:</strong> Mathematician who invented psychohistory. He predicts the Empire's fall and sets up the Foundation to shorten the dark age that follows.</li>
+<li><strong>Gaal Dornick:</strong> Young mathematician who arrives on Trantor to work with Seldon. The section is told through his eyes.</li>
+<li><strong>Linge Chen:</strong> Chief Commissioner of Public Safety, the real power behind the throne. He puts Seldon on trial and agrees to exile the project to Terminus.</li>
+<li><strong>Lors Avakim:</strong> The lawyer Seldon assigns to Gaal during the trial.</li>
+</ul>
+<h3 class="wp-block-heading">The Encyclopedists</h3>
+<ul class="wp-block-list">
+<li><strong>Salvor Hardin:</strong> First mayor of Terminus. He sees that the Encyclopedia is a cover story and that the Foundation is in danger from the outer kingdoms.</li>
+<li><strong>Lewis Pirenne:</strong> Chairman of the Board of Trustees of the Encyclopedia. He clings to the Encyclopedia and the Empire's protection.</li>
+<li><strong>Lord Dorwin:</strong> The Emperor's chancellor, who visits Terminus. Hardin analyses his speeches and shows they promise nothing.</li>
+<li><strong>Anselm haut Rodric:</strong> Envoy from Anacreon, the nearby kingdom that wants to take over Terminus.</li>
+<li><strong>Yohan Lee:</strong> Hardin's right-hand man and fellow plotter.</li>
+</ul>
+<h3 class="wp-block-heading">The Mayors</h3>
+<ul class="wp-block-list">
+<li><strong>Salvor Hardin:</strong> Still mayor, 30 years on. He has made the Foundation's science into a religion that the outer kingdoms depend on.</li>
+<li><strong>Sef Sermak:</strong> Young city councillor who leads the Action Party against Hardin's caution.</li>
+<li><strong>Lewis Bort:</strong> Sermak's ally in the Action Party.</li>
+<li><strong>Wienis:</strong> Prince Regent of Anacreon, who plans to attack the Foundation.</li>
+<li><strong>Lepold I:</strong> Young king of Anacreon and Wienis's nephew.</li>
+<li><strong>Poly Verisof:</strong> The Foundation's high priest on Anacreon.</li>
+<li><strong>Theo Aporat:</strong> Priest aboard Wienis's flagship, whose refusal to serve turns the crew against Wienis.</li>
+</ul>
+<h3 class="wp-block-heading">The Traders</h3>
+<ul class="wp-block-list">
+<li><strong>Limmar Ponyets:</strong> A trader sent to free a Foundation agent held on the planet Askone.</li>
+<li><strong>Eskel Gorov:</strong> Foundation agent imprisoned on Askone for trying to sell nuclear goods.</li>
+<li><strong>Pherl:</strong> Askonian councillor. Ponyets wins him over with a machine that makes gold, then uses a recording of the deal as leverage.</li>
+<li><strong>The Grand Master:</strong> Ruler of Askone, whose people reject the Foundation's technology.</li>
+</ul>
+<h3 class="wp-block-heading">The Merchant Princes</h3>
+<ul class="wp-block-list">
+<li><strong>Hober Mallow:</strong> Master trader from Smyrno. He goes to Korell to find out why Foundation ships are disappearing, and ends up as mayor.</li>
+<li><strong>Jorane Sutt:</strong> The mayor's secretary. He tries to ruin Mallow and loses.</li>
+<li><strong>Publis Manlio:</strong> Foreign secretary and head of the Foundation's church, allied with Sutt.</li>
+<li><strong>Jaim Twer:</strong> Sutt's man, placed on Mallow's ship.</li>
+<li><strong>Asper Argo:</strong> The Commdor (ruler) of Korell. Mallow makes Korell depend on Foundation trade goods.</li>
+<li><strong>Onum Barr:</strong> Old patrician of Siwenna who tells Mallow how the Empire is decaying.</li>
+</ul>
+
+<h2 class="wp-block-heading">About the book</h2>
 
 
 
@@ -233,286 +277,6 @@ status: "pulled"
 
 
 <p class="wp-block-paragraph">Asimov shows that the rise of the Merchant Princes is a natural consequence of the Foundation's focus on trade and consumerism. While the Foundation was originally created to preserve knowledge and ensure its survival, it has become too focused on trade and power. The Merchant Princes are a reflection of this shift in priorities and represent a threat to the stability of the Foundation.</p>
-
-
-
-<h3 class="wp-block-heading">Characters and their roles</h3>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image size-full"><a href="./images/foundation-by-isaac-asimov/irishguy_the_man_hari_seldon_beautifully_unreal_engine_editoria_b383dcdf-fd9e-4c05-b668-f09788275638.png"><img loading="lazy" decoding="async" width="766" height="766" src="./images/foundation-by-isaac-asimov/irishguy_the_man_hari_seldon_beautifully_unreal_engine_editoria_b383dcdf-fd9e-4c05-b668-f09788275638.png" alt="" class="wp-image-2914" /></a><figcaption class="wp-element-caption">Digital Ai Art by Gary Crossey</figcaption></figure>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<h4 class="wp-block-heading">Hari Seldon</h4>
-
-
-
-<p class="wp-block-paragraph">Hari Seldon is a mathematician who has developed a new field of study called psychohistory, which is the science of predicting the behavior of large groups of people using mathematical equations. Seldon believes that he can use psychohistory to predict the fall of the Galactic Empire and the rise of a new dark age that will last for 30,000 years. He creates a plan called the Foundation, which is designed to shorten the dark age to only 1,000 years. Throughout the novel, Seldon appears as a hologram to offer guidance to the characters.</p>
-</div>
-</div>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image size-full"><a href="./images/foundation-by-isaac-asimov/irishguy_the_man_gaal_dornick_is_a_young_mathematician_beautifu_65da7ab2-ea72-4709-bd28-d4e890c4c1af.png"><img loading="lazy" decoding="async" width="766" height="766" src="./images/foundation-by-isaac-asimov/irishguy_the_man_gaal_dornick_is_a_young_mathematician_beautifu_65da7ab2-ea72-4709-bd28-d4e890c4c1af.png" alt="" class="wp-image-2911" /></a><figcaption class="wp-element-caption">Digital Ai Art by Gary Crossey</figcaption></figure>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<h4 class="wp-block-heading">Gaal Dornick</h4>
-
-
-
-<p class="wp-block-paragraph">Gaal Dornick is a young mathematician who has come to Trantor to work with Seldon. He is one of the main characters in the first section, The Psychohistorians.</p>
-</div>
-</div>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image aligncenter size-full"><a href="./images/foundation-by-isaac-asimov/irishguy_the_emperor_beautifully_unreal_engine_editorial_photog_615818ea-048b-423a-bd52-a48b664a3e2a.png"><img loading="lazy" decoding="async" width="766" height="766" src="./images/foundation-by-isaac-asimov/irishguy_the_emperor_beautifully_unreal_engine_editorial_photog_615818ea-048b-423a-bd52-a48b664a3e2a.png" alt="" class="wp-image-2908" /></a><figcaption class="wp-element-caption">Digital Ai Art by Gary Crossey</figcaption></figure>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<h4 class="wp-block-heading">The Emperor</h4>
-
-
-
-<p class="wp-block-paragraph">The Emperor is skeptical of Seldon's predictions and is introduced in the first section, The Psychohistorians.</p>
-</div>
-</div>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image size-full"><a href="./images/foundation-by-isaac-asimov/grid_0-5.webp"><img loading="lazy" decoding="async" width="766" height="766" src="./images/foundation-by-isaac-asimov/grid_0-5.webp" alt="" class="wp-image-2913" /></a><figcaption class="wp-element-caption">Digital Ai Art by Gary Crossey</figcaption></figure>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<h4 class="wp-block-heading">Salvor Hardin</h4>
-
-
-
-<p class="wp-block-paragraph">Salvor Hardin is the mayor of Terminus in the second section, The Encyclopedists. He realizes that he cannot defeat the powerful neighboring kingdom of Anacreon militarily, so he uses a clever strategy to defeat them without violence.</p>
-</div>
-</div>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image size-full"><a href="./images/foundation-by-isaac-asimov/irishguy_yugo_amaryl_yugo_amaryl_is_a_member_of_the_board_of_tr_027a2e46-1c70-4b69-a60e-bb8946ce36bc.png"><img loading="lazy" decoding="async" width="766" height="766" src="./images/foundation-by-isaac-asimov/irishguy_yugo_amaryl_yugo_amaryl_is_a_member_of_the_board_of_tr_027a2e46-1c70-4b69-a60e-bb8946ce36bc.png" alt="" class="wp-image-2912" /></a><figcaption class="wp-element-caption">Digital Ai Art by Gary Crossey</figcaption></figure>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<h4 class="wp-block-heading">Yugo Amaryl</h4>
-
-
-
-<p class="wp-block-paragraph">Yugo Amaryl is a member of the Board of Trustees in the second seciton, The Encyclopedists.</p>
-</div>
-</div>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image size-full"><a href="./images/foundation-by-isaac-asimov/irishguy_hober_mallow_new_mayor_of_terminus_beautifully_unreal__91b90e86-01db-407c-aa48-ba672614e497.png"><img loading="lazy" decoding="async" width="766" height="766" src="./images/foundation-by-isaac-asimov/irishguy_hober_mallow_new_mayor_of_terminus_beautifully_unreal__91b90e86-01db-407c-aa48-ba672614e497.png" alt="" class="wp-image-2915" /></a><figcaption class="wp-element-caption">Digital Ai Art by Gary Crossey</figcaption></figure>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<h4 class="wp-block-heading">Hober Mallow</h4>
-
-
-
-<p class="wp-block-paragraph">Hober Mallow is the new mayor of Terminus in the third section, The Mayors. He is a trader who realizes that the Foundation needs to become more self-sufficient if it is going to survive. He begins trading with neighboring planets and brings in new technology that helps Terminus become more prosperous.</p>
-</div>
-</div>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image size-full"><a href="./images/foundation-by-isaac-asimov/irishguy_a_mathematician_and_psychologist_nvents_psychohistory__b2e4dea9-e297-4c8e-8607-a864572b1a8f.png"><img loading="lazy" decoding="async" width="766" height="766" src="./images/foundation-by-isaac-asimov/irishguy_a_mathematician_and_psychologist_nvents_psychohistory__b2e4dea9-e297-4c8e-8607-a864572b1a8f.png" alt="" class="wp-image-2944" /></a><figcaption class="wp-element-caption">Digital Ai Art by Gary Crossey</figcaption></figure>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<h4 class="wp-block-heading">Jorane Sutt</h4>
-
-
-
-<p class="wp-block-paragraph">Jorane Sutt is a member of the Board of Trustees in the third section, The Mayors. He is skeptical of Mallow's trading and believes that it will lead to the downfall of the Foundation.</p>
-</div>
-</div>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image size-full"><a href="./images/foundation-by-isaac-asimov/irishguy_lathan_devers_trader_from_korell_beautifully_unreal_en_73123dab-0f06-4d98-8ae0-c25806fe9cc4.png"><img loading="lazy" decoding="async" width="766" height="766" src="./images/foundation-by-isaac-asimov/irishguy_lathan_devers_trader_from_korell_beautifully_unreal_en_73123dab-0f06-4d98-8ae0-c25806fe9cc4.png" alt="" class="wp-image-2916" /></a><figcaption class="wp-element-caption">Digital Ai Art by Gary Crossey</figcaption></figure>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<h4 class="wp-block-heading">Lathan Devers</h4>
-
-
-
-<p class="wp-block-paragraph">Lathan Devers is a trader from Korell in the fourth section, The Traders. Initially, he is hostile to Mallow, but the two eventually become allies. Together, they are able to defeat a group of conspirators who are trying to overthrow Mallow.</p>
-</div>
-</div>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image size-full"><a href="./images/foundation-by-isaac-asimov/irishguy_dorwin_is_a_character_in_the_encyclopedists_section_wh_38e5f906-ada1-4682-9374-83e9334e17b1.png"><img loading="lazy" decoding="async" width="766" height="766" src="./images/foundation-by-isaac-asimov/irishguy_dorwin_is_a_character_in_the_encyclopedists_section_wh_38e5f906-ada1-4682-9374-83e9334e17b1.png" alt="" class="wp-image-2920" /></a><figcaption class="wp-element-caption">Digital Ai Art by Gary Crossey</figcaption></figure>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<h4 class="wp-block-heading">Sermak</h4>
-
-
-
-<p class="wp-block-paragraph">Sermak is a character in The Mayors section who is a member of the Foundation's government. He is initially hostile to Hober Mallow's trading and eventually leads a rebellion against him.</p>
-</div>
-</div>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image size-full"><a href="./images/foundation-by-isaac-asimov/irishguy_lewis_bort_member_of_sermaks_faction._he_is_seen_havin_e47f9860-09b8-4946-8e65-4ed51286da62.png"><img loading="lazy" decoding="async" width="766" height="766" src="./images/foundation-by-isaac-asimov/irishguy_lewis_bort_member_of_sermaks_faction._he_is_seen_havin_e47f9860-09b8-4946-8e65-4ed51286da62.png" alt="" class="wp-image-2923" /></a><figcaption class="wp-element-caption">Digital Ai Art by Gary Crossey</figcaption></figure>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<h4 class="wp-block-heading">Lewis Bort</h4>
-
-
-
-<p class="wp-block-paragraph">Lewis Bort is a character in The Mayors section who is a member of Sermak's faction. He is seen having an animated conversation with Sermak, indicating that a rebellion is brewing.</p>
-</div>
-</div>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image size-full"><a href="./images/foundation-by-isaac-asimov/grid_0-8.webp"><img loading="lazy" decoding="async" width="766" height="766" src="./images/foundation-by-isaac-asimov/grid_0-8.webp" alt="" class="wp-image-2922" /></a><figcaption class="wp-element-caption">Digital Ai Art by Gary Crossey</figcaption></figure>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<h4 class="wp-block-heading">Commodor</h4>
-
-
-
-<p class="wp-block-paragraph">Commdor is a character in The Traders section who is the ruler of the planet, Kalgan. He is initially hostile to Hober Mallow, but Mallow is able to win him over by providing him with advanced technology. Commdor becomes an ally of the Foundation and helps to defeat the Merchant Princes.</p>
-</div>
-</div>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image size-full"><a href="./images/foundation-by-isaac-asimov/irishguy_askone_is_a_planet_beautifully_unreal_engine_editorial_0d6f7b62-be8a-4712-b88d-85a673e29751.png"><img loading="lazy" decoding="async" width="766" height="766" src="./images/foundation-by-isaac-asimov/irishguy_askone_is_a_planet_beautifully_unreal_engine_editorial_0d6f7b62-be8a-4712-b88d-85a673e29751.png" alt="" class="wp-image-2918" /></a><figcaption class="wp-element-caption">Digital Ai Art by Gary Crossey</figcaption></figure>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<h4 class="wp-block-heading">Askone</h4>
-
-
-
-<p class="wp-block-paragraph">Askone is a planet that is mentioned in The Traders section. The people of Askone are described as being primitive and superstitious, and they are easily swayed by the Foundation's technology. Hober Mallow visits Askone and sells them a nuclear device by convincing the Grandmaster that it has mystical powers.</p>
-</div>
-</div>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="766" height="766" src="./images/foundation-by-isaac-asimov/irishguy_beautifully_unreal_engine_editorial_photography_photog_8d864158-1810-45dd-9f6f-16411cbbeac7.png" alt="" class="wp-image-2919" /><figcaption class="wp-element-caption">Digital Ai Art by Gary Crossey</figcaption></figure>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<h4 class="wp-block-heading">Dorwin</h4>
-
-
-
-<p class="wp-block-paragraph">Dorwin is a character in The Encyclopedists section who is the representative of the neighboring planet, Anacreon. He comes to Terminus to demand tribute from the Foundation, but Salvor Hardin outmaneuvers him by recording their conversation and using the recording to blackmail him.</p>
-</div>
-</div>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="766" height="766" src="./images/foundation-by-isaac-asimov/grid_0-7.webp" alt="" class="wp-image-2921" /><figcaption class="wp-element-caption">Digital Ai Art by Gary Crossey</figcaption></figure>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<h4 class="wp-block-heading">Math</h4>
-
-
-
-<p class="wp-block-paragraph">Psychohistory, the field of study developed by Hari Seldon, is a fictional concept in the book. While the author does not provide a detailed explanation of the math used in the book, it is clear that psychohistory is based on the idea of using statistical analysis to predict the behavior of large groups of people.</p>
-</div>
-</div>
-
-
-
-<h3 class="wp-block-heading">Impact of characters on the story</h3>
-
-
-
-<div class="wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex">
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:66.66%">
-<p class="wp-block-paragraph">Each of the characters listed above plays a significant role in the story and the development of the Foundation. For example, Salvor Hardin is instrumental in defeating Anacreon without violence, which helps to establish the Foundation's independence. Hober Mallow helps to make the Foundation more self-sufficient and prosperous, which is essential for its survival. Jorane Sutt's skepticism of Mallow's trading ultimately leads to his downfall, which solidifies Mallow's position as mayor.</p>
-
-
-
-<p class="wp-block-paragraph">The Encyclopedists were responsible for creating the Encyclopedia Galactica, which is a massive project designed to collect and preserve all of the knowledge in the galaxy. The project is led by a group of scholars who are tasked with collecting and organizing information on all aspects of galactic history, science, and culture. The Encyclopedists are essential to the Foundation's mission of preserving knowledge and ensuring that it is not lost during the dark ages that are predicted to follow the fall of the Galactic Empire. They are also responsible for training new generations of scholars and scientists who will continue to build on their work and expand humanity's understanding of the universe.</p>
-</div>
-
-
-
-<div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:33.33%">
-<div class="wp-block-cover alignfull" style="min-height:800px;aspect-ratio:unset;"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img loading="lazy" decoding="async" width="766" height="766" class="wp-block-cover__image-background wp-image-2947" alt="" src="./images/foundation-by-isaac-asimov/irishguy_a_mathematician_and_psychologist_nvents_psychohistory__f3b4d0d2-14b5-4c3b-a94d-caa8f89dbb47.png" style="object-position:59% 40%" data-object-fit="cover" data-object-position="59% 40%" /><div class="wp-block-cover__inner-container is-layout-flow wp-block-cover-is-layout-flow">
-<p class="has-text-align-center has-large-font-size wp-block-paragraph"></p>
-</div></div>
-</div>
-</div>
 
 
 
