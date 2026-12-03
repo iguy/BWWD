@@ -62,8 +62,8 @@ status: "pulled"
 <ul class="wp-block-list">
 <li><strong>Hober Mallow:</strong> Master trader from Smyrno. He goes to Korell to find out why Foundation ships are disappearing, and ends up as mayor.</li>
 <li><strong>Jorane Sutt:</strong> The mayor's secretary. He tries to ruin Mallow and loses.</li>
-<li><strong>Publis Manlio:</strong> Foreign secretary and head of the Foundation's church, allied with Sutt.</li>
-<li><strong>Jaim Twer:</strong> Sutt's man, placed on Mallow's ship.</li>
+<li><strong>Publis Manlio:</strong> The Foundation's foreign secretary, who works with Sutt against Mallow.</li>
+<li><strong>Jaim Twer:</strong> Trader who sails with Mallow to Korell and turns out to be Sutt's agent.</li>
 <li><strong>Asper Argo:</strong> The Commdor (ruler) of Korell. Mallow makes Korell depend on Foundation trade goods.</li>
 <li><strong>Onum Barr:</strong> Old patrician of Siwenna who tells Mallow how the Empire is decaying.</li>
 </ul>
@@ -96,7 +96,7 @@ status: "pulled"
 
 
 
-<p class="wp-block-paragraph">The events of Foundation take place over a period of several hundred years. The timeline is divided into five parts, each of which covers a different period of time. The Psychohistorians covers the earliest period, while The Traders covers the latest.</p>
+<p class="wp-block-paragraph">The events of Foundation take place over a period of several hundred years. The timeline is divided into five parts, each of which covers a different period of time. The Psychohistorians covers the earliest period, while The Merchant Princes covers the latest.</p>
 
 
 
@@ -156,11 +156,11 @@ status: "pulled"
 
 
 
-<p class="wp-block-paragraph">Psychohistorians also introduces us to several other characters, including Gaal Dornick, a young mathematician who has come to Trantor to work with Seldon, and the Emperor, who is skeptical of Seldon's predictions. We also learn about the Hari Seldon hologram, which is a virtual representation of Seldon that appears throughout the book to offer guidance to the characters.</p>
+<p class="wp-block-paragraph">The section also introduces Gaal Dornick, a young mathematician who has come to Trantor to work with Seldon, and Linge Chen, the Chief Commissioner of Public Safety, who puts Seldon on trial. Seldon also leaves recorded messages in a vault on Terminus. They play at each crisis in the later sections, telling the Foundation whether it has chosen correctly.</p>
 
 
 
-<p class="wp-block-paragraph">Asimov raises important questions about the nature of power and the role of individuals and groups in shaping the course of history. The characters in the novel each play a significant role in the story and the development of the Foundation. For example, Salvor Hardin is instrumental in defeating Anacreon without violence, which helps to establish the Foundation's independence. Hober Mallow helps to make the Foundation more self-sufficient and prosperous, which is essential for its survival. Jorane Sutt's skepticism of Mallow's trading ultimately leads to his downfall, which solidifies Mallow's position as mayor.</p>
+<p class="wp-block-paragraph">Asimov raises important questions about the nature of power and the role of individuals and groups in shaping the course of history. The characters in the novel each play a significant role in the story and the development of the Foundation. For example, Salvor Hardin is instrumental in defeating Anacreon without violence, which helps to establish the Foundation's independence. Hober Mallow helps to make the Foundation more self-sufficient and prosperous, which is essential for its survival. Jorane Sutt's attempt to ruin Mallow ends in Sutt's own arrest, and Mallow becomes mayor.</p>
 
 
 
@@ -168,7 +168,7 @@ status: "pulled"
 
 
 
-<p class="wp-block-paragraph">As the story progresses, the characters continue to shape the Foundation and its future. Gaal Dornick, the young mathematician, provides the reader with a sense of wonder and excitement as he explores the galaxy and discovers new worlds. Hari Seldon's hologram acts as a guiding force throughout the novel, offering advice and direction to the characters as they navigate the challenges of building a new society. Salvor Hardin, Hober Mallow, and Jorane Sutt each represent different approaches to leadership and the exercise of power. Asimov skillfully weaves these characters together to create a complex and multifaceted exploration of power, knowledge, and civilization.</p>
+<p class="wp-block-paragraph">As the story progresses, the characters continue to shape the Foundation and its future. Gaal Dornick gives the reader a newcomer's view of Trantor and Seldon's project. Seldon's recorded messages act as a guiding force throughout the novel, confirming at each crisis whether the Foundation has chosen correctly. Salvor Hardin, Hober Mallow, and Jorane Sutt each represent different approaches to leadership and the exercise of power. Asimov skillfully weaves these characters together to create a complex and multifaceted exploration of power, knowledge, and civilization.</p>
 
 
 
@@ -184,7 +184,7 @@ status: "pulled"
 
 
 
-<p class="wp-block-paragraph">In this section, we see the creation of the Encyclopedia Galactica, which is a massive project designed to collect and preserve all of the knowledge in the galaxy. The Encyclopedia is being compiled on the planet Terminus, which is the first location of the Foundation. The section introduces us to a new set of characters, including Salvor Hardin, the mayor of Terminus, and Yugo Amaryl, a member of the Board of Trustees.</p>
+<p class="wp-block-paragraph">In this section, we see the creation of the Encyclopedia Galactica, which is a massive project designed to collect and preserve all of the knowledge in the galaxy. The Encyclopedia is being compiled on the planet Terminus, which is the first location of the Foundation. The section introduces a new set of characters, including Salvor Hardin, the mayor of Terminus, and Lewis Pirenne, chairman of the Encyclopedia's Board of Trustees.</p>
 
 
 
@@ -204,19 +204,19 @@ status: "pulled"
 
 
 
-<p class="wp-block-paragraph">In The Mayors, Asimov explores the importance of ideology through the character of Hardin. Hardin develops a solid political structure through the trade of nuclear power and realizes that the masses see the Foundation's ability to create nuclear power as mystical. He uses this to his advantage by setting up a religion that controls the masses and puts the Foundation in a powerful position. This shows the strength of the Seldon Plan, which predicts the behavior of mass groups and makes them easier to control. However, Asimov foreshadows potential problems with Hardin's approach by showing a rebellion forming within his own government.</p>
+<p class="wp-block-paragraph">In The Mayors, Asimov explores the importance of ideology through the character of Hardin. Hardin develops a solid political structure by supplying nuclear power to the surrounding kingdoms and realizes that the masses see the Foundation's ability to create nuclear power as mystical. He uses this to his advantage by setting up a religion that controls the masses and puts the Foundation in a powerful position. This shows the strength of the Seldon Plan, which predicts the behavior of mass groups and makes them easier to control. However, Asimov foreshadows potential problems with Hardin's approach by showing a rebellion forming within his own government.</p>
 
 
 
-<p class="wp-block-paragraph">In this section, we see the rise of a new mayor of Terminus, named Hober Mallow. Mallow is a trader who realizes that the Foundation needs to become more self-sufficient if it is going to survive. He begins trading with neighboring planets and brings in new technology that helps Terminus become more prosperous.</p>
+<p class="wp-block-paragraph">The threat comes from Anacreon. Prince Regent Wienis refits an old Imperial battle cruiser and attacks Terminus. Hardin has already arranged for the priests to call an interdict: the Foundation-trained priesthood shuts down the power on Anacreon, and on the flagship the priest Theo Aporat turns the crew against the attack. Wienis's plan collapses.</p>
 
 
 
-<p class="wp-block-paragraph">The section also introduces us to a new character named Jorane Sutt, who is a member of the Board of Trustees. Sutt is skeptical of Mallow's trading and believes that it will lead to the downfall of the Foundation. However, Mallow is able to outmaneuver Sutt and solidify his position as mayor.</p>
 
 
 
-<p class="wp-block-paragraph">While the reader may not see Sermak take over, there is a feeling that the Foundation needs a new change to take it through to its next phase. In fact, the section ends similarly to the previous section, with Asimov suggesting that Hardin is about to be overthrown by Sermak. Hardin spies Sermak having an animated conversation with his right-hand man Lewis Bort, indicating that a new change is on the horizon.</p>
+
+<p class="wp-block-paragraph">Inside the Foundation, Sef Sermak and Lewis Bort lead the Action Party, which wants Hardin out for being too cautious. Seldon's next recorded message confirms that Hardin chose correctly, and the Action Party's challenge falls apart.</p>
 
 
 
@@ -228,15 +228,15 @@ status: "pulled"
 
 
 
-<p class="wp-block-paragraph">During The Traders, we see the Foundation expand its trading operations to other planets. Mallow travels to the planet Korell, where he discovers that the people are rebelling against their ruler. Mallow realizes that he can use this rebellion to his advantage and takes control of the planet.</p>
+<p class="wp-block-paragraph">In The Traders, Limmar Ponyets, a Foundation trader, is sent to Askone to free Eskel Gorov, a Foundation agent imprisoned for trying to sell nuclear goods on a planet whose religion forbids them.</p>
 
 
 
-<p class="wp-block-paragraph">The section also introduces us to a new character named Lathan Devers, who is a trader from Korell. Devers is initially hostile to Mallow, but the two eventually become allies. Together, they are able to defeat a group of conspirators who are trying to overthrow Mallow.</p>
 
 
 
-<p class="wp-block-paragraph">In The Traders, Asimov explores the concept of expansion and the importance of trade in maintaining power. Hober Mallow, the new mayor of Terminus, expands the Foundation's trading operations to other planets and takes control of the planet Korell by using a rebellion to his advantage. He also forms an alliance with Lathan Devers, a trader from Korell, who initially was hostile to Mallow. Together, they are able to defeat a group of conspirators who are trying to overthrow Mallow.</p>
+
+<p class="wp-block-paragraph">In The Traders, Asimov explores the concept of expansion and the importance of trade in maintaining power. Where Hardin used religion, the traders use profit.</p>
 
 
 
@@ -244,11 +244,11 @@ status: "pulled"
 
 
 
-<p class="wp-block-paragraph">In the Traders section, Asimov presents the idea that the religion is losing its power and the Foundation now needs the traders to spread their message. As an example, Ponyets sells Askonce nuclear power by providing important people with what either they want or what they need to progress. The Grandmaster is only interested in gold, and Ponyet shows his salesman's instincts by claiming that if he buys the nuclear device, he can use the gold to develop the planet's religious shrines. Later on, Ponyet visits Pherl and sells him the machine by saying he can use it to buy himself into power.</p>
+<p class="wp-block-paragraph">Asimov presents the idea that the religion is losing its power and the Foundation now needs the traders to spread its influence. The Grand Master of Askone rejects the Foundation's technology, so Ponyets finds an ambitious councillor, Pherl, who wants to rule. Ponyets gives him a machine that turns iron into gold and secretly records him using it, which is forbidden on Askone. With that leverage, Ponyets gets Gorov freed, a cargo of tin, and Pherl's help in breaking down the taboo.</p>
 
 
 
-<p class="wp-block-paragraph">However, the traders do not possess the subtlety of the mayors or encyclopedists, and their straightforward approach shows the Foundation for what it is. Here the reader can see that the Foundation is not necessarily a force for good, but one that has a clear objective. They can control other planets because they have built their own planet and ideologies around a solid structure that has allowed and even encouraged change. From this respect, the Foundation would not have survived if the Traders came earlier because people would have seen through who they were. Ponyet can sell Pherl nuclear devices now because he has the structure of a powerful planet behind him.</p>
+<p class="wp-block-paragraph">However, the traders do not possess the subtlety of the mayors or encyclopedists, and their straightforward approach shows the Foundation for what it is. Here the reader can see that the Foundation is not necessarily a force for good, but one that has a clear objective. They can control other planets because they have built their own planet and ideologies around a solid structure that has allowed and even encouraged change. From this respect, the Foundation would not have survived if the Traders came earlier because people would have seen through who they were. Ponyets can sell Pherl Foundation technology now because he has the structure of a powerful planet behind him.</p>
 
 
 
@@ -260,15 +260,19 @@ status: "pulled"
 
 
 
+<p class="wp-block-paragraph">Ships from the Foundation are disappearing near the Republic of Korell. Jorane Sutt, the mayor's secretary, and Publis Manlio, the foreign secretary, send Master Trader Hober Mallow to investigate, hoping to be rid of a rival. On Korell, Mallow hands a Foundation missionary over to an angry mob, sells the Commdor Foundation gadgets, and finds that Korell is getting weapons from the remains of the Empire. On Siwenna, the old patrician Onum Barr shows him how far the Empire has decayed.</p>
+
+<p class="wp-block-paragraph">Back on Terminus, Mallow is put on trial for giving up the missionary. He proves the missionary was a Korellian secret policeman and Jaim Twer was Sutt's agent, and he is elected mayor. When Korell goes to war, Mallow doesn't fight. He waits until Korell, which now depends on Foundation goods, can't do without them.</p>
+
 <p class="wp-block-paragraph">The section focuses on the rise of a new group of powerful traders known as the Merchant Princes, who threaten the stability of the Foundation. Asimov raises questions about the nature of power and the importance of having a system of checks and balances to prevent corruption and abuse of power.</p>
 
 
 
-<p class="wp-block-paragraph">In this section, Asimov connects consumerism with individuality. Religion is now on the downslide and it is mentioned in this section that other planets are now wary of the Foundation because of what happened in the previous section with Askonce. In this environment, the Foundation requires a strong and highly independent trader like Mallow to come to the forefront.</p>
+<p class="wp-block-paragraph">In this section, Asimov connects consumerism with individuality. Religion is now on the downslide and it is mentioned in this section that other planets are now wary of the Foundation because of what happened in the previous section with Askone. In this environment, the Foundation requires a strong and highly independent trader like Mallow to come to the forefront.</p>
 
 
 
-<p class="wp-block-paragraph">Mallow is different from the major characters because he is not a native of the Foundation, but was born on Smyrno. Asimov expresses Mallow's difference by showing he is interested in nothing except how to advance himself both financially and politically. For example, he accepts Sutt's mission, even though he knows Sutt wants to get rid of him, because he is confident once he is there he can still sell Commdor his goods. Unlike in the previous section where Ponyet encouraged people to buy goods for the good of society, here they are no more than fashion accessories. However, the environment is right for Mallow to make a lot of money and he uses the money to buy his way into power.</p>
+<p class="wp-block-paragraph">Mallow is different from the major characters because he is not a native of the Foundation, but was born on Smyrno. Asimov expresses Mallow's difference by showing he is interested in nothing except how to advance himself both financially and politically. For example, he accepts Sutt's mission, even though he knows Sutt wants to get rid of him, because he is confident that once he is there he can still sell the Commdor his goods. Unlike in the previous section where Ponyets encouraged people to buy goods for the good of society, here they are no more than fashion accessories. However, the environment is right for Mallow to make a lot of money and he uses the money to buy his way into power.</p>
 
 
 
