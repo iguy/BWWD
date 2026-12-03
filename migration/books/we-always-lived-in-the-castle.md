@@ -104,7 +104,7 @@ status: "pulled"
 
 
 
-<p class="wp-block-paragraph">Merricat's reaction to Charles's arrival seems extreme as she goes outside and sleeps in the woods. Constance's reaction to Merricat's behavior is somewhat surprising since she cares for Uncle Julian so attentively, taking him in the house if she is afraid that he might get cold and cooking him whatever he wants to eat. It seems likely that she would care for her younger sister attentively as well. However, when Merricat flees to her secret hiding place in the woods, Constance allows her to stay outside all night, even though it is only April.</p>
+<p class="wp-block-paragraph">Merricat's reaction to Charles's arrival seems extreme as she runs off to the creek and spends the night there with her cat, Jonas. Constance's reaction to Merricat's behavior is somewhat surprising since she cares for Uncle Julian so attentively, taking him in the house if she is afraid that he might get cold and cooking him whatever he wants to eat. It seems likely that she would care for her younger sister attentively as well. However, when Merricat flees to the creek, Constance allows her to stay outside all night, even though it is only April.</p>
 
 
 
