@@ -1,12 +1,12 @@
 ---
-title: "We always lived in the castle"
+title: "We Have Always Lived in the Castle: Chapter Summaries & Analysis"
 book: "We Have Always Lived in the Castle"
 author: "Shirley Jackson"
 slug: "we-always-lived-in-the-castle"
 oldUrl: "https://betterworldwithdesign.com/we-always-lived-in-the-castle/"
 oldPath: "/we-always-lived-in-the-castle/"
 pubDate: "2023-04-05"
-updated: "2023-09-24"
+updated: "2026-12-03"
 description: "We Have Always Lived in the Castle by Shirley Jackson is a novel that tells the story of the Blackwood family, who live in a large mansion on the outskirts of a small village. The story is narrated by Mary Katherine, or “Merricat,” Blackwood, an eighteen-year-old girl who lives with her sister Const"
 cover: "./images/we-always-lived-in-the-castle/we-have-always-lived-in-the-castle.jpg"
 coverAlt: "We have always lived in the castle"
@@ -32,7 +32,24 @@ status: "pulled"
 
 
 
-<h2 class="wp-block-heading">Chapter 1 Analysis</h2>
+<h2 class="wp-block-heading" id="chapter-summaries">We Have Always Lived in the Castle chapter summaries</h2>
+<p class="wp-block-paragraph">The novel has ten chapters. Here is what happens in each, in one or two lines. Click a chapter for my full analysis.</p>
+<ol class="wp-block-list">
+<li><a href="#chapter-1"><strong>Chapter 1:</strong></a> Merricat Blackwood, 18, introduces herself and walks to the village for groceries and library books. The villagers stare, taunt her and chant a rhyme about the poisonings, and she hurries home to Constance and Uncle Julian.</li>
+<li><a href="#chapter-2"><strong>Chapter 2:</strong></a> Helen Clarke and Lucille Wright come to tea. Uncle Julian tells the story of the night six years ago when most of the family died of arsenic in the sugar, and of Constance's trial and acquittal.</li>
+<li><a href="#chapter-3"><strong>Chapter 3:</strong></a> Life at the house follows its usual routine, but Merricat reads omens everywhere and is sure a change is coming. She buries and nails up protective objects around the grounds.</li>
+<li><a href="#chapter-4"><strong>Chapter 4:</strong></a> Cousin Charles Blackwood arrives and Constance lets him in. Merricat runs to her hiding place in the woods and sleeps outside.</li>
+<li><a href="#chapter-5"><strong>Chapter 5:</strong></a> Charles settles into the father's room, asks where the money is kept and charms Constance. Merricat decides he is a ghost and must be driven out.</li>
+<li><a href="#chapter-6"><strong>Chapter 6:</strong></a> Charles grows bolder, prying into John Blackwood's possessions and clashing with Uncle Julian, who won't let him touch his papers.</li>
+<li><a href="#chapter-7"><strong>Chapter 7:</strong></a> Constance bakes spice cookies and Merricat says it is the last day. Tension with Charles reaches its peak.</li>
+<li><a href="#chapter-8"><strong>Chapter 8:</strong></a> A fight at dinner, then Charles's pipe starts a fire. The villagers come out, wreck the house once the fire is out, and Uncle Julian dies. The sisters flee to the woods.</li>
+<li><a href="#chapter-9"><strong>Chapter 9:</strong></a> The sisters return to the ruined house, salvage the kitchen and restore their routine. They ignore the Clarkes and Dr. Levy when they call.</li>
+<li><a href="#chapter-10"><strong>Chapter 10:</strong></a> The sisters shut themselves in what's left of the house. Villagers leave food on the doorstep as a kind of apology, Charles comes back and is ignored, and Merricat says they are happy.</li>
+</ol>
+
+<h2 class="wp-block-heading" id="chapter-analysis">Chapter-by-chapter analysis</h2>
+<h3 class="wp-block-heading" id="chapter-1">Chapter 1 summary: Merricat goes to the village</h3>
+<p class="wp-block-paragraph"><strong>What happens:</strong> Merricat Blackwood, 18, introduces herself and walks to the village for groceries and library books. The villagers stare, taunt her and chant a rhyme about the poisonings, and she hurries home to Constance and Uncle Julian.</p>
 
 
 
@@ -48,7 +65,8 @@ status: "pulled"
 
 
 
-<h2 class="wp-block-heading">Chapter 2 Analysis</h2>
+<h3 class="wp-block-heading" id="chapter-2">Chapter 2 summary: the poisoning story</h3>
+<p class="wp-block-paragraph"><strong>What happens:</strong> Helen Clarke and Lucille Wright come to tea. Uncle Julian tells the story of the night six years ago when most of the family died of arsenic in the sugar, and of Constance's trial and acquittal.</p>
 
 
 
@@ -60,7 +78,8 @@ status: "pulled"
 
 
 
-<h2 class="wp-block-heading">Chapter 3 Analysis</h2>
+<h3 class="wp-block-heading" id="chapter-3">Chapter 3 summary: Merricat senses a change</h3>
+<p class="wp-block-paragraph"><strong>What happens:</strong> Life at the house follows its usual routine, but Merricat reads omens everywhere and is sure a change is coming. She buries and nails up protective objects around the grounds.</p>
 
 
 
@@ -76,7 +95,8 @@ status: "pulled"
 
 
 
-<h2 class="wp-block-heading">Chapter 4 Analysis</h2>
+<h3 class="wp-block-heading" id="chapter-4">Chapter 4 summary: Cousin Charles arrives</h3>
+<p class="wp-block-paragraph"><strong>What happens:</strong> Cousin Charles Blackwood arrives and Constance lets him in. Merricat runs to her hiding place in the woods and sleeps outside.</p>
 
 
 
@@ -88,7 +108,8 @@ status: "pulled"
 
 
 
-<h2 class="wp-block-heading">Chapter 5 Analysis</h2>
+<h3 class="wp-block-heading" id="chapter-5">Chapter 5 summary: Charles moves in</h3>
+<p class="wp-block-paragraph"><strong>What happens:</strong> Charles settles into the father's room, asks where the money is kept and charms Constance. Merricat decides he is a ghost and must be driven out.</p>
 
 
 
@@ -106,7 +127,8 @@ status: "pulled"
 
 
 
-<h2 class="wp-block-heading">Chapter 6 Analysis</h2>
+<h3 class="wp-block-heading" id="chapter-6">Chapter 6 summary: Charles shows his greed</h3>
+<p class="wp-block-paragraph"><strong>What happens:</strong> Charles grows bolder, prying into John Blackwood's possessions and clashing with Uncle Julian, who won't let him touch his papers.</p>
 
 
 
@@ -118,7 +140,8 @@ status: "pulled"
 
 
 
-<h2 class="wp-block-heading">Chapter 7 Analysis</h2>
+<h3 class="wp-block-heading" id="chapter-7">Chapter 7 summary: the last day</h3>
+<p class="wp-block-paragraph"><strong>What happens:</strong> Constance bakes spice cookies and Merricat says it is the last day. Tension with Charles reaches its peak.</p>
 
 
 
@@ -126,7 +149,8 @@ status: "pulled"
 
 
 
-<h2 class="wp-block-heading">Chapter 8 Analysis</h2>
+<h3 class="wp-block-heading" id="chapter-8">Chapter 8 summary: the fire</h3>
+<p class="wp-block-paragraph"><strong>What happens:</strong> A fight at dinner, then Charles's pipe starts a fire. The villagers come out, wreck the house once the fire is out, and Uncle Julian dies. The sisters flee to the woods.</p>
 
 
 
@@ -146,7 +170,8 @@ status: "pulled"
 
 
 
-<h2 class="wp-block-heading">Chapter 9 Analysis</h2>
+<h3 class="wp-block-heading" id="chapter-9">Chapter 9 summary: the morning after</h3>
+<p class="wp-block-paragraph"><strong>What happens:</strong> The sisters return to the ruined house, salvage the kitchen and restore their routine. They ignore the Clarkes and Dr. Levy when they call.</p>
 
 
 
@@ -158,7 +183,8 @@ status: "pulled"
 
 
 
-<h2 class="wp-block-heading">Chapter 10 Analysis</h2>
+<h3 class="wp-block-heading" id="chapter-10">Chapter 10 summary: the new life</h3>
+<p class="wp-block-paragraph"><strong>What happens:</strong> The sisters shut themselves in what's left of the house. Villagers leave food on the doorstep as a kind of apology, Charles comes back and is ignored, and Merricat says they are happy.</p>
 
 
 
@@ -174,6 +200,7 @@ status: "pulled"
 
 
 
+<h2 class="wp-block-heading">Themes, style and characters</h2>
 <h3 class="wp-block-heading">Theme</h3>
 
 
