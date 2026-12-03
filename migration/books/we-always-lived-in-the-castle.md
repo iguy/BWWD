@@ -37,14 +37,14 @@ status: "pulled"
 <ol class="wp-block-list">
 <li><a href="#chapter-1"><strong>Chapter 1:</strong></a> Merricat Blackwood, 18, introduces herself and walks to the village for groceries and library books. The villagers stare, taunt her and chant a rhyme about the poisonings, and she hurries home to Constance and Uncle Julian.</li>
 <li><a href="#chapter-2"><strong>Chapter 2:</strong></a> Helen Clarke and Lucille Wright come to tea. Uncle Julian tells the story of the night six years ago when most of the family died of arsenic in the sugar, and of Constance's trial and acquittal.</li>
-<li><a href="#chapter-3"><strong>Chapter 3:</strong></a> Life at the house follows its usual routine, but Merricat reads omens everywhere and is sure a change is coming. She buries and nails up protective objects around the grounds.</li>
-<li><a href="#chapter-4"><strong>Chapter 4:</strong></a> Cousin Charles Blackwood arrives and Constance lets him in. Merricat runs to her hiding place in the woods and sleeps outside.</li>
-<li><a href="#chapter-5"><strong>Chapter 5:</strong></a> Charles settles into the father's room, asks where the money is kept and charms Constance. Merricat decides he is a ghost and must be driven out.</li>
-<li><a href="#chapter-6"><strong>Chapter 6:</strong></a> Charles grows bolder, prying into John Blackwood's possessions and clashing with Uncle Julian, who won't let him touch his papers.</li>
-<li><a href="#chapter-7"><strong>Chapter 7:</strong></a> Constance bakes spice cookies and Merricat says it is the last day. Tension with Charles reaches its peak.</li>
-<li><a href="#chapter-8"><strong>Chapter 8:</strong></a> A fight at dinner, then Charles's pipe starts a fire. The villagers come out, wreck the house once the fire is out, and Uncle Julian dies. The sisters flee to the woods.</li>
-<li><a href="#chapter-9"><strong>Chapter 9:</strong></a> The sisters return to the ruined house, salvage the kitchen and restore their routine. They ignore the Clarkes and Dr. Levy when they call.</li>
-<li><a href="#chapter-10"><strong>Chapter 10:</strong></a> The sisters shut themselves in what's left of the house. Villagers leave food on the doorstep as a kind of apology, Charles comes back and is ignored, and Merricat says they are happy.</li>
+<li><a href="#chapter-3"><strong>Chapter 3:</strong></a> Life at the house follows its usual routine, but Merricat is sure a change is coming. She checks her safeguards: objects buried around the grounds and a book nailed to a tree.</li>
+<li><a href="#chapter-4"><strong>Chapter 4:</strong></a> Merricat finds that the book nailed to the tree has fallen, a terrible omen. That afternoon Cousin Charles Blackwood arrives. Merricat runs off to the creek and stays out all night with her cat, Jonas.</li>
+<li><a href="#chapter-5"><strong>Chapter 5:</strong></a> Merricat insists Charles is a ghost, but he has slept in their father's room and is very real. He charms Constance and asks about the family's money. Merricat decides he must be driven out.</li>
+<li><a href="#chapter-6"><strong>Chapter 6:</strong></a> Merricat nails her father's gold watch chain to the tree in place of the book. Charles finds it, is furious about what it's worth, and warns Merricat. He takes over the shopping and frets about the money kept in the house.</li>
+<li><a href="#chapter-7"><strong>Chapter 7:</strong></a> Merricat picks Thursday as the day to get rid of Charles. She clears her father's things out of Charles's room and fills it with sticks and leaves. Charles is furious, and Merricat hides in the summer house, imagining her dead family praising her.</li>
+<li><a href="#chapter-8"><strong>Chapter 8:</strong></a> Charles confronts Merricat at dinner. She pushes his lit pipe into a wastebasket and the house catches fire. Once it's out, the villagers wreck the house, and they stop only when they hear Uncle Julian has died. The sisters flee to the woods.</li>
+<li><a href="#chapter-9"><strong>Chapter 9:</strong></a> An ambulance takes Uncle Julian away. The sisters return, salvage the kitchen and ignore everyone who calls at the door. Merricat admits she put the poison in the sugar, knowing Constance didn't take sugar, and they agree never to speak of it again.</li>
+<li><a href="#chapter-10"><strong>Chapter 10:</strong></a> The sisters settle into a new routine in what's left of the house. Villagers leave baskets of food and apology notes on the porch at night. Charles comes back with a photographer, hoping to sell a picture, and is ignored. Merricat says they are so happy.</li>
 </ol>
 
 <h2 class="wp-block-heading" id="chapter-analysis">Chapter-by-chapter analysis</h2>
@@ -79,7 +79,7 @@ status: "pulled"
 
 
 <h3 class="wp-block-heading" id="chapter-3">Chapter 3 summary: Merricat senses a change</h3>
-<p class="wp-block-paragraph"><strong>What happens:</strong> Life at the house follows its usual routine, but Merricat reads omens everywhere and is sure a change is coming. She buries and nails up protective objects around the grounds.</p>
+<p class="wp-block-paragraph"><strong>What happens:</strong> Life at the house follows its usual routine, but Merricat is sure a change is coming. She checks her safeguards: objects buried around the grounds and a book nailed to a tree.</p>
 
 
 
@@ -95,8 +95,8 @@ status: "pulled"
 
 
 
-<h3 class="wp-block-heading" id="chapter-4">Chapter 4 summary: Cousin Charles arrives</h3>
-<p class="wp-block-paragraph"><strong>What happens:</strong> Cousin Charles Blackwood arrives and Constance lets him in. Merricat runs to her hiding place in the woods and sleeps outside.</p>
+<h3 class="wp-block-heading" id="chapter-4">Chapter 4 summary: Charles arrives</h3>
+<p class="wp-block-paragraph"><strong>What happens:</strong> Merricat finds that the book nailed to the tree has fallen, a terrible omen. That afternoon Cousin Charles Blackwood arrives. Merricat runs off to the creek and stays out all night with her cat, Jonas.</p>
 
 
 
@@ -109,7 +109,7 @@ status: "pulled"
 
 
 <h3 class="wp-block-heading" id="chapter-5">Chapter 5 summary: Charles moves in</h3>
-<p class="wp-block-paragraph"><strong>What happens:</strong> Charles settles into the father's room, asks where the money is kept and charms Constance. Merricat decides he is a ghost and must be driven out.</p>
+<p class="wp-block-paragraph"><strong>What happens:</strong> Merricat insists Charles is a ghost, but he has slept in their father's room and is very real. He charms Constance and asks about the family's money. Merricat decides he must be driven out.</p>
 
 
 
@@ -127,8 +127,8 @@ status: "pulled"
 
 
 
-<h3 class="wp-block-heading" id="chapter-6">Chapter 6 summary: Charles shows his greed</h3>
-<p class="wp-block-paragraph"><strong>What happens:</strong> Charles grows bolder, prying into John Blackwood's possessions and clashing with Uncle Julian, who won't let him touch his papers.</p>
+<h3 class="wp-block-heading" id="chapter-6">Chapter 6 summary: the gold watch chain</h3>
+<p class="wp-block-paragraph"><strong>What happens:</strong> Merricat nails her father's gold watch chain to the tree in place of the book. Charles finds it, is furious about what it's worth, and warns Merricat. He takes over the shopping and frets about the money kept in the house.</p>
 
 
 
@@ -140,8 +140,8 @@ status: "pulled"
 
 
 
-<h3 class="wp-block-heading" id="chapter-7">Chapter 7 summary: the last day</h3>
-<p class="wp-block-paragraph"><strong>What happens:</strong> Constance bakes spice cookies and Merricat says it is the last day. Tension with Charles reaches its peak.</p>
+<h3 class="wp-block-heading" id="chapter-7">Chapter 7 summary: Merricat strikes back</h3>
+<p class="wp-block-paragraph"><strong>What happens:</strong> Merricat picks Thursday as the day to get rid of Charles. She clears her father's things out of Charles's room and fills it with sticks and leaves. Charles is furious, and Merricat hides in the summer house, imagining her dead family praising her.</p>
 
 
 
@@ -150,7 +150,7 @@ status: "pulled"
 
 
 <h3 class="wp-block-heading" id="chapter-8">Chapter 8 summary: the fire</h3>
-<p class="wp-block-paragraph"><strong>What happens:</strong> A fight at dinner, then Charles's pipe starts a fire. The villagers come out, wreck the house once the fire is out, and Uncle Julian dies. The sisters flee to the woods.</p>
+<p class="wp-block-paragraph"><strong>What happens:</strong> Charles confronts Merricat at dinner. She pushes his lit pipe into a wastebasket and the house catches fire. Once it's out, the villagers wreck the house, and they stop only when they hear Uncle Julian has died. The sisters flee to the woods.</p>
 
 
 
@@ -171,7 +171,7 @@ status: "pulled"
 
 
 <h3 class="wp-block-heading" id="chapter-9">Chapter 9 summary: the morning after</h3>
-<p class="wp-block-paragraph"><strong>What happens:</strong> The sisters return to the ruined house, salvage the kitchen and restore their routine. They ignore the Clarkes and Dr. Levy when they call.</p>
+<p class="wp-block-paragraph"><strong>What happens:</strong> An ambulance takes Uncle Julian away. The sisters return, salvage the kitchen and ignore everyone who calls at the door. Merricat admits she put the poison in the sugar, knowing Constance didn't take sugar, and they agree never to speak of it again.</p>
 
 
 
@@ -184,7 +184,7 @@ status: "pulled"
 
 
 <h3 class="wp-block-heading" id="chapter-10">Chapter 10 summary: the new life</h3>
-<p class="wp-block-paragraph"><strong>What happens:</strong> The sisters shut themselves in what's left of the house. Villagers leave food on the doorstep as a kind of apology, Charles comes back and is ignored, and Merricat says they are happy.</p>
+<p class="wp-block-paragraph"><strong>What happens:</strong> The sisters settle into a new routine in what's left of the house. Villagers leave baskets of food and apology notes on the porch at night. Charles comes back with a photographer, hoping to sell a picture, and is ignored. Merricat says they are so happy.</p>
 
 
 
