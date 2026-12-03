@@ -71,7 +71,7 @@ status: "pulled"
 
 
 
-<p class="wp-block-paragraph">Another significant quote that captures his educational philosophy is: "Children should be taught not the facts, but how to deal with facts." This emphasizes his focus on developing critical thinking skills over rote memorization.</p>
+<p class="wp-block-paragraph">Another line from the same essay that captures his educational philosophy is: "To know by heart only is not to know" (<em>savoir par cœur n'est pas savoir</em>). This emphasizes his focus on developing critical thinking skills over rote memorization.</p>
 
 
 
