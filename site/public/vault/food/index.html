@@ -19,8 +19,17 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hype
 h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
 a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.top .tr{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
-.ctbtn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:12px;background:#1d1b17;color:#fff;font:700 16px Archivo,sans-serif;text-decoration:none}
+.top .tr{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.top .tr h1{margin-right:6px}
+.ctbtn{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:12px;border:0;cursor:pointer;background:#1d1b17;color:#fff;font:600 14px Archivo,sans-serif;text-decoration:none}
+.lkp{margin:12px 0 4px;padding:14px 16px;border:1px solid var(--line,#e3dccd);border-radius:12px;background:var(--card,#fffdf8);max-width:720px}
+.lkp fieldset{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.lkp legend{font:700 13px Archivo,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px;opacity:.7}
+.lkp label{display:inline-flex;gap:6px;align-items:center;font-size:16px}
+.lkp input{width:18px;height:18px}
+#lkgo{min-height:40px;padding:8px 14px;border-radius:999px;border:0;background:var(--olive,#5e6b3a);color:#fff;font:600 14px Archivo,sans-serif;cursor:pointer}
+#lkr{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+#lkr li{display:flex;gap:10px;align-items:baseline}#lkr b{min-width:84px;font:700 13px Archivo,sans-serif;text-transform:uppercase;opacity:.7}#lkr a{color:inherit;font-weight:700}
 :root .ctbtn{background:light-dark(#1d1b17,#efe9dc);color:light-dark(#fff,#1d1b17)}
 h1,h2,h3,p,li{text-wrap:pretty}
 </style>
@@ -38,7 +47,10 @@ h1,h2,h3,p,li{text-wrap:pretty}
 .chip:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 </style>
 <header class="top">
-  <div class="tr"><h1>Food Reels recipe cards</h1><a class="ctbtn" href="#contents">Contents</a></div>
+  <div class="tr"><h1>Food Reels recipe cards</h1><a class="ctbtn" href="#contents">Contents</a><button class="ctbtn lucky" id="lk" type="button" aria-expanded="false" aria-controls="lkp">🎲 Feeling lucky</button></div>
+  <div id="lkp" class="lkp" hidden><fieldset><legend>Pick one of each</legend>
+  <label><input type="checkbox" value="breakfast" checked> Breakfast</label><label><input type="checkbox" value="lunch" checked> Lunch</label><label><input type="checkbox" value="dinner" checked> Dinner</label><label><input type="checkbox" value="snack" checked> Snack</label>
+  <button type="button" id="lkgo">Pick for me</button></fieldset><ul id="lkr"></ul></div>
   <p>Recipes and filming tricks from your LIFE · Food list. Every card starts with a coloured band and ends with a green <b>Done</b> band, so you always know where one stops and the next begins. Tap a recipe to open it, and tap a step to tick it off.</p>
 </header>
 <nav class="nav" aria-label="Sections"><div class="in" id="nav"></div></nav>
@@ -415,6 +427,11 @@ document.getElementById("tocgrid").innerHTML=`<div>${SEC.filter(x=>!["mains","br
 const q=document.getElementById("q");q.addEventListener("input",()=>{const w=norm(q.value).split(" ").filter(Boolean);let any=0;document.querySelectorAll("#tocgrid .grp").forEach(g=>{let n=0;g.querySelectorAll("li").forEach(li=>{const ok=w.every(x=>li.dataset.k.includes(x));li.classList.toggle("hide",!ok);if(ok)n++});g.classList.toggle("hide",!n);any+=n});document.getElementById("qnone").hidden=!!any});
 document.getElementById("nav").innerHTML=SEC.map(s=>`<a class="chip" data-id="${s.id}" href="#${s.id}" style="--c:${s.c}">${esc(s.name)} (${R.filter(r=>r.s===s.id).length})</a>`).join("");
 document.querySelector(".ctbtn").textContent="Contents ("+R.length+")";
+
+(function(){const M={breakfast:/\b(egg|eggs|oat|oats|oatmeal|pancake|waffle|muffin|granola|toast|breakfast|smoothie|yogurt|frittata|scone|bagel)\b/i,snack:/\b(bar|bars|cookie|cookies|bite|bites|dip|chips|snack|fudge|brownie|truffle|popcorn|crackers)\b/i};
+const meals=r=>{const t=(r.t+" "+(r.aka||"")),o=[];if(M.breakfast.test(t))o.push("breakfast");if(r.s==="sweets"||r.s==="drinks"||M.snack.test(t))o.push("snack");if(["salads","soups","sides","breads"].includes(r.s)||/sandwich|wrap|salad|soup/i.test(t))o.push("lunch");if(["mains","soups"].includes(r.s))o.push("dinner");return o};
+const btn=document.getElementById("lk"),p=document.getElementById("lkp");btn.onclick=()=>{p.hidden=!p.hidden;btn.setAttribute("aria-expanded",!p.hidden)};
+document.getElementById("lkgo").onclick=()=>{const want=[...p.querySelectorAll("input:checked")].map(i=>i.value),used=new Set();const out=want.map(m=>{const pool=R.filter(r=>meals(r).includes(m)&&!used.has(r.id));if(!pool.length)return `<li><b>${m}</b><span>Nothing tagged yet</span></li>`;const r=pool[Math.floor(Math.random()*pool.length)];used.add(r.id);return `<li><b>${m}</b><a href="#${r.id}">${esc(r.t)}</a></li>`});document.getElementById("lkr").innerHTML=out.join("")||"<li>Tick at least one box.</li>"};})();
 document.getElementById("main").innerHTML=SEC.map(s=>{
  const list=R.filter(r=>r.s===s.id);
  const i=SEC.indexOf(s),nx=SEC[(i+1)%SEC.length];
