@@ -35,6 +35,35 @@ h1,h2,h3,p,li{text-wrap:pretty}
 .photo img{display:block;width:100%;max-height:420px;object-fit:cover}.photo{position:relative}.photo button{position:absolute;right:10px;bottom:10px;font-size:12px;border-radius:8px;border:0;padding:4px 8px;background:#fffd;cursor:pointer}.dnu{margin-top:24px;padding:12px 16px;border:1px dashed var(--line);border-radius:12px}.dnu h3{margin:0 0 6px;font-size:16px}.dnu ul{margin:0;padding-left:18px}.dnu button{font-size:12px;margin-left:8px;cursor:pointer}</style>
 </head>
 <body>
+<!--vault-chrome:top--><div class="vtop" id="vtop" role="navigation" aria-label="Vaults"><style>
+.vtop{justify-self:stretch;position:relative;z-index:65;display:flex;align-items:center;gap:4px;min-height:38px;padding:4px max(2vw,12px);box-sizing:border-box;background:#1d1b17;color:#efe9dc;font:600 13px/1 Archivo,"Atkinson Hyperlegible",system-ui,sans-serif;white-space:nowrap;overflow-x:auto}
+.vtop a{display:inline-block;margin:0;background:transparent;box-shadow:none;font:600 13px/1 Archivo,"Atkinson Hyperlegible",system-ui,sans-serif;color:#efe9dc;text-decoration:none;padding:7px 11px;border-radius:999px}
+.vtop a:hover{background:#efe9dc1f}
+.vtop a.on{background:#efe9dc;color:#1d1b17}
+.vtop .vh{font:700 11px Archivo,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-right:4px}
+.vtop .vx{margin-left:auto;display:inline-flex;align-items:center;gap:6px;background:none;border:1px solid #efe9dc33;color:#efe9dc;font:600 12px Archivo,system-ui,sans-serif;padding:6px 12px;border-radius:999px;cursor:pointer}
+.vtop .vx:hover{border-color:#efe9dc;background:#efe9dc14}
+.vham{display:none;position:fixed;top:10px;right:10px;z-index:9999;width:42px;height:42px;border-radius:50%;border:0;background:#1d1b17;color:#efe9dc;font-size:18px;line-height:42px;text-align:center;cursor:pointer;box-shadow:0 2px 10px #0004}
+.vham:hover{background:#3a362e}
+html.vclosed .vtop{display:none}html.vclosed .vham{display:block}
+</style>
+<a class="vh" href="https://irishguydesign.studio/vault/">Vault</a>
+<a data-v="ai" href="https://irishguydesign.studio/vault/ai-tech/">AI &amp; Tech</a>
+<a data-v="tasks" href="https://irishguydesign.studio/vault/tasks/">Tasks</a>
+<a data-v="food" href="https://betterworldwithdesign.com/vault/food/">Food</a>
+<a data-v="other" href="https://betterworldwithdesign.com/vault/other/">Other reels</a>
+<button class="vx" type="button" aria-label="Hide the vault menu">Hide menu ✕</button></div>
+<button class="vham" type="button" aria-label="Show the vault menu" title="Vault menu">☰</button>
+<script>(()=>{const d=document.documentElement,K="vaultMenu",bar=document.getElementById("vtop");
+const set=(closed,save)=>{d.classList.toggle("vclosed",closed);d.style.setProperty("--vault-top",closed?"0px":bar.offsetHeight+"px");if(save)try{localStorage.setItem(K,closed?"closed":"open")}catch(e){}};
+let closed=false;try{closed=localStorage.getItem(K)==="closed"}catch(e){}set(closed,false);
+bar.querySelector(".vx").onclick=()=>set(true,true);document.querySelector(".vham").onclick=()=>set(false,true);
+const here=location.href;let best=null;bar.querySelectorAll("a[data-v]").forEach(a=>{if(here.startsWith(a.href)&&(!best||a.href.length>best.href.length))best=a});
+if(best){best.classList.add("on");best.setAttribute("aria-current","page")}})();</script><!--/vault-chrome:top-->
+
+
+
+
 <style>
 .top{padding:clamp(24px,4vw,48px) max(5vw,16px) 12px;max-width:1440px;margin:auto}
 .top h1{font-size:clamp(34px,6vw,52px);font-weight:900}
@@ -484,24 +513,27 @@ main.addEventListener("click",e=>{
 main.addEventListener("keydown",e=>{const li=e.target.closest(".how li");if(li&&(e.key==="Enter"||e.key===" ")){e.preventDefault();tog(li)}});
 }
 </script>
-<footer class="vf"><style>
-.vf{margin:56px 0 0;padding:28px max(3vw,16px) 36px;background:#1d1b17;color:#efe9dc;font:15px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
+<!--vault-chrome:foot--><footer class="vf"><style>
+.vf{justify-self:stretch;margin:56px 0 0;padding:28px max(3vw,16px) 36px;background:#1d1b17;color:#efe9dc;font:15px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif}
 .vf .in{max-width:1440px;margin:auto;display:grid;gap:22px;grid-template-columns:1fr auto;align-items:end}
 .vf h4{margin:0 0 10px;font:700 12px Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.6}
 .vf .vl{display:flex;flex-wrap:wrap;gap:10px}
-.vf .vl a{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid #efe9dc33;color:#efe9dc;text-decoration:none;font:600 14px Archivo,sans-serif;transition:background .15s,border-color .15s}
+.vf a{margin:0;box-shadow:none}
+.vf .vl a{display:inline-flex;background:transparent;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:1px solid #efe9dc33;color:#efe9dc;text-decoration:none;font:600 14px Archivo,sans-serif;transition:background .15s,border-color .15s}
 .vf .vl a:hover{border-color:#efe9dc;background:#efe9dc14}
 .vf .vl a.on{background:#efe9dc;color:#1d1b17;border-color:#efe9dc}
 .vf .sites{display:flex;flex-wrap:wrap;gap:18px;justify-content:flex-end}
-.vf .sites a{color:#efe9dc;opacity:.75;text-decoration:none;border-bottom:1px solid #efe9dc44}
+.vf .sites a{display:inline;padding:0;border-radius:0;background:none;font:400 15px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;color:#efe9dc;opacity:.75;text-decoration:none;border-bottom:1px solid #efe9dc44}
 .vf .sites a:hover{opacity:1}
 .vf small{grid-column:1/-1;opacity:.45;font-size:12px}
 @media(max-width:720px){.vf .in{grid-template-columns:1fr}.vf .sites{justify-content:flex-start}}
 </style><div class="in"><div><h4>Vaults</h4><nav class="vl">
 <a href="https://irishguydesign.studio/vault/ai-tech/" data-v="ai">AI &amp; Tech</a>
-<a href="https://betterworldwithdesign.com/vault/food/" class="on" aria-current="page" data-v="food">Food</a>
+<a href="https://irishguydesign.studio/vault/tasks/" data-v="tasks">Tasks</a>
+<a href="https://betterworldwithdesign.com/vault/food/" data-v="food">Food</a>
 <a href="https://betterworldwithdesign.com/vault/other/" data-v="other">Other reels</a></nav></div>
 <nav class="sites" aria-label="Sites"><a href="https://betterworldwithdesign.com/">Better World With Design</a><a href="https://irishguydesign.studio/">Irishguy Design Studio</a><a href="https://aeodecoded.ai/">AEO Decoded</a></nav>
-<small>Private vault · not indexed</small></div></footer>
+<small>Private vault · not indexed</small></div>
+<script>(()=>{const here=location.href;let best=null;document.querySelectorAll(".vf .vl a").forEach(a=>{if(here.startsWith(a.href)&&(!best||a.href.length>best.href.length))best=a});if(best){best.classList.add("on");best.setAttribute("aria-current","page")}})();</script></footer><!--/vault-chrome:foot-->
 </body>
 </html>
