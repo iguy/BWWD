@@ -413,7 +413,8 @@ document.getElementById("tochead").textContent="Contents ("+R.length+")";
 const grpHtml=s=>`<div class="grp" style="--c:${s.c}"><h3><a href="#${s.id}"><span style="font-weight:400;color:var(--soft)">${s.code}</span> · ${esc(s.name)} (${R.filter(r=>r.s===s.id).length}) →</a></h3><ul>${R.filter(r=>r.s===s.id).map(r=>`<li data-k="${esc(norm([r.t,r.by,r.no,r.aka||"",...r.ing.flat(),r.u&&TX[r.u]?TX[r.u].v:""].join(" ")))}"><a href="#${r.id}"><b>${r.no}</b>${esc(r.t)}</a></li>`).join("")}</ul></div>`;
 document.getElementById("tocgrid").innerHTML=`<div>${SEC.filter(x=>!["mains","breads","sweets","drinks"].includes(x.id)).map(grpHtml).join("")}</div><div>${["mains","breads","sweets","drinks"].map(id=>grpHtml(SEC.find(x=>x.id===id))).join("")}</div>`;
 const q=document.getElementById("q");q.addEventListener("input",()=>{const w=norm(q.value).split(" ").filter(Boolean);let any=0;document.querySelectorAll("#tocgrid .grp").forEach(g=>{let n=0;g.querySelectorAll("li").forEach(li=>{const ok=w.every(x=>li.dataset.k.includes(x));li.classList.toggle("hide",!ok);if(ok)n++});g.classList.toggle("hide",!n);any+=n});document.getElementById("qnone").hidden=!!any});
-document.getElementById("nav").innerHTML=SEC.map(s=>`<a class="chip" data-id="${s.id}" href="#${s.id}" style="--c:${s.c}">${esc(s.name)}</a>`).join("");
+document.getElementById("nav").innerHTML=SEC.map(s=>`<a class="chip" data-id="${s.id}" href="#${s.id}" style="--c:${s.c}">${esc(s.name)} (${R.filter(r=>r.s===s.id).length})</a>`).join("");
+document.querySelector(".ctbtn").textContent="Contents ("+R.length+")";
 document.getElementById("main").innerHTML=SEC.map(s=>{
  const list=R.filter(r=>r.s===s.id);
  const i=SEC.indexOf(s),nx=SEC[(i+1)%SEC.length];
