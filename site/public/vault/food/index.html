@@ -19,28 +19,32 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hype
 h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
 a{color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.top .tr{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.ctbtn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:12px;background:#1d1b17;color:#fff;font:700 16px Archivo,sans-serif;text-decoration:none}
+:root .ctbtn{background:light-dark(#1d1b17,#efe9dc);color:light-dark(#fff,#1d1b17)}
+h1,h2,h3,p,li{text-wrap:pretty}
 </style>
 </head>
 <body>
 <style>
-.top{padding:clamp(24px,4vw,48px) max(5vw,16px) 12px;max-width:1240px;margin:auto}
+.top{padding:clamp(24px,4vw,48px) max(5vw,16px) 12px;max-width:1440px;margin:auto}
 .top h1{font-size:clamp(34px,6vw,52px);font-weight:900}
 .top p{margin:.4em 0 0;color:var(--soft);max-width:60ch}
 .nav{background:var(--bg)}
-.nav .in{max-width:1240px;margin:auto;padding:8px max(5vw,16px) 4px;display:flex;flex-wrap:wrap;gap:8px}
+.nav .in{max-width:1440px;margin:auto;padding:8px max(5vw,16px) 4px;display:flex;flex-wrap:wrap;gap:8px}
 .chip{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:12px;border:2px solid transparent;background:var(--c,var(--ink));color:#fff;font:600 14px Archivo,sans-serif;text-decoration:none;transition:background .15s,border-color .15s}
 .chip:hover{filter:brightness(1.08)}
 .chip.on{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--c,var(--ink))}
 .chip:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 </style>
 <header class="top">
-  <h1>Food Reels recipe cards</h1>
+  <div class="tr"><h1>Food Reels recipe cards</h1><a class="ctbtn" href="#contents">Contents</a></div>
   <p>Recipes and filming tricks from your LIFE · Food list. Every card starts with a coloured band and ends with a green <b>Done</b> band, so you always know where one stops and the next begins. Tap a recipe to open it, and tap a step to tick it off.</p>
 </header>
 <nav class="nav" aria-label="Sections"><div class="in" id="nav"></div></nav>
 
 <style>
-main{max-width:1240px;margin:auto;padding:0 max(5vw,16px) 64px}
+main{max-width:1440px;margin:auto;padding:0 max(5vw,16px) 64px}
 .sec{margin-top:44px}
 .sec>h2{font-size:clamp(26px,4vw,34px);font-weight:900;display:flex;align-items:center;gap:12px;margin-bottom:18px}
 .sec>h2 i{width:22px;height:22px;border-radius:50%;flex:none}
@@ -84,7 +88,7 @@ main{max-width:1240px;margin:auto;padding:0 max(5vw,16px) 64px}
 @media(max-width:760px){.body{grid-template-columns:minmax(0,1fr)}.ing{border-right:0;border-bottom:1px solid var(--line)}}
 </style>
 <style>
-.toc{max-width:1240px;margin:24px auto 0;padding:0 max(5vw,16px);scroll-margin-top:80px}
+.toc{max-width:1440px;margin:24px auto 0;padding:0 max(5vw,16px);scroll-margin-top:80px}
 .toc h2{font-size:clamp(26px,4vw,34px);font-weight:900;margin-bottom:16px}
 .toc .list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 20px;align-items:start}
 .toc h3{font-size:17px;font-weight:900;margin:14px 0 4px;break-after:avoid}
@@ -120,8 +124,7 @@ const SEC=[
  {id:"sides",name:"Sides and sauces",code:"SD",c:"#9b7b3a"},
  {id:"breads",name:"Breads and batters",code:"B",c:"var(--ochre)"},
  {id:"sweets",name:"Sweets",code:"SW",c:"var(--slate)"},
- {id:"drinks",name:"Drinks",code:"D",c:"#5d7f7a"},
- {id:"shooting",name:"Shooting techniques",code:"SH",c:"#3d3a33"}
+ {id:"drinks",name:"Drinks",code:"D",c:"#5d7f7a"}
 ];
 const R=[
 {s:"salads",id:"dan-dan-edamame",t:"Dan dan edamame bean salad",by:"Mishka Murphy",u:"C95HVYzu2VS",meta:"Meal prep · keeps all week",
@@ -400,14 +403,6 @@ const R=[
  ing:[["Version 1: oat apple cake","1 cup oats","3 eggs","100 ml water","2 apples","Lemon juice","1 tbsp honey","60 g raisins","1 tsp baking powder"],["Version 2: oat banana bake","100 g oats","200 ml milk","2 eggs","Pinch of salt, 1 tbsp vanilla","2 bananas, 1 apple","Cranberries, 30 g walnuts"]],
  how:["Mix the oats, eggs, liquid and fruit for the version you're making.","Add the baking powder or flavourings.","Pour into an oiled tin.","Bake version 1 for 50 min at 180°C, version 2 for 40 min. Cool completely before slicing."],
  tips:["The video has 4 versions; a fourth bakes 35 min at 180°C with cinnamon, apple, banana and cranberries.","The description gives ingredients only, so these steps are general."]},
-{s:"shooting",id:"transition",aka:"Food transition",t:"One-shot product transition",by:"Eden Hazan",u:"C6L1SAbLWKe",meta:"iPhone only, about 37 seconds to shoot",
- ing:[["You need","4 similar items","A phone or tripod","One helper"]],
- how:["Set the phone on the table, upright, facing along it.","Switch to video at 2x or 3x zoom and hit record.","Push the first item toward the camera along a set line and stop at the same mark.","Hold still while your helper swaps in the next item in exactly the same spot.","Push all 4 items the same way: same line, same speed.","In editing, cut between the pushes so each item seems to turn into the next."],
- tips:[]},
-{s:"shooting",id:"overhead",aka:"Food placement",t:"Overhead shared-plates shot",by:"The Hospitalidad, Kelowna",u:"C3imGEGvuOG",meta:"Filmed by @_jadenreid · no talking, steps are from watching it",
- ing:[["You need","4–5 dishes","2–3 glasses of wine and a bottle","A dark wooden table","Warm, low light","A few pairs of hands"]],
- how:["Mount the camera straight overhead, framed vertically.","Spread the plates with space between them. Glasses near the corners, bottle near the middle.","Keep the camera still and record.","Hands reach in from the edges: set down or slide a plate, lift a glass, reach for a bite.","Keep the movement slow and from all sides so the table feels shared."],
- tips:[]}
 ];
 SEC.forEach(x=>R.filter(r=>r.s===x.id).forEach((r,i)=>r.no=x.code+(i+1)));
 const norm=t=>String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\s+/g," ");
@@ -418,7 +413,7 @@ document.getElementById("tochead").textContent="Contents ("+R.length+")";
 const grpHtml=s=>`<div class="grp" style="--c:${s.c}"><h3><a href="#${s.id}"><span style="font-weight:400;color:var(--soft)">${s.code}</span> · ${esc(s.name)} (${R.filter(r=>r.s===s.id).length}) →</a></h3><ul>${R.filter(r=>r.s===s.id).map(r=>`<li data-k="${esc(norm([r.t,r.by,r.no,r.aka||"",...r.ing.flat(),r.u&&TX[r.u]?TX[r.u].v:""].join(" ")))}"><a href="#${r.id}"><b>${r.no}</b>${esc(r.t)}</a></li>`).join("")}</ul></div>`;
 document.getElementById("tocgrid").innerHTML=`<div>${SEC.filter(x=>!["mains","breads","sweets","drinks"].includes(x.id)).map(grpHtml).join("")}</div><div>${["mains","breads","sweets","drinks"].map(id=>grpHtml(SEC.find(x=>x.id===id))).join("")}</div>`;
 const q=document.getElementById("q");q.addEventListener("input",()=>{const w=norm(q.value).split(" ").filter(Boolean);let any=0;document.querySelectorAll("#tocgrid .grp").forEach(g=>{let n=0;g.querySelectorAll("li").forEach(li=>{const ok=w.every(x=>li.dataset.k.includes(x));li.classList.toggle("hide",!ok);if(ok)n++});g.classList.toggle("hide",!n);any+=n});document.getElementById("qnone").hidden=!!any});
-document.getElementById("nav").innerHTML=`<a class="chip" data-id="contents" href="#contents" style="--c:#3d3a33">Contents</a>`+SEC.map(s=>`<a class="chip" data-id="${s.id}" href="#${s.id}" style="--c:${s.c}">${esc(s.name)}</a>`).join("");
+document.getElementById("nav").innerHTML=SEC.map(s=>`<a class="chip" data-id="${s.id}" href="#${s.id}" style="--c:${s.c}">${esc(s.name)}</a>`).join("");
 document.getElementById("main").innerHTML=SEC.map(s=>{
  const list=R.filter(r=>r.s===s.id);
  const i=SEC.indexOf(s),nx=SEC[(i+1)%SEC.length];
