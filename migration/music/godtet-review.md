@@ -1,12 +1,12 @@
 ---
-title: "GODTET Review in Progress: Sydney's Genre-Free Jazz Band, Track by Track"
+title: "How to Listen to GODTET: Every Album Tested Track by Track for Key, Tempo and Flow"
 listTitle: "GODTET"
 slug: "godtet-review"
 oldUrl: "https://betterworldwithdesign.com/godtet-review/"
 oldPath: "/godtet-review/"
 pubDate: "2026-12-05"
 updated: "2026-12-05"
-description: "GODTET is on my playlist right now: every album, from the 2017 debut to the 2025 record with the Sydney Symphony Orchestra, sorted by key like a DJ set. Here's the listening map while I write the full review."
+description: "I tested all five GODTET records track by track: the albums in their own order first, then a Sort by Tune report on key, tempo and energy, then cut down to the best way to listen."
 cover: "./images/godtet-review/gary-crossey-summer-winter-forest-sun-pair-cover-godtet-review.jpg"
 coverAlt: "Two forest suns side by side: a summer sunburst through green leaves and a winter sun through foggy bare trees. Photography by Gary Crossey"
 categories: ["Music Discovery & Reviews"]
@@ -48,6 +48,20 @@ status: "new"
 <p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
 
+<h2>The test</h2>
+<p>This is the point of the post. What's the best way to listen to this band? I'm not guessing. I'm using tools to work out why I like what I like, and why I don't like what I don't.</p>
+<ol class="gt-steps">
+  <li><b>Play the albums as released.</b> All five records in the band's own order, track to track. That's the baseline.</li>
+  <li><b>Run the Sort by Tune report.</b> Key, tempo and energy for every track, so I can see where the flow holds and where it breaks.</li>
+  <li><b>Cut by what can be measured.</b> Keep, Later or Cut, then check the tags behind my choices.</li>
+</ol>
+<div class="gt-verdict">
+  <div><span>Albums as released</span><b>9/41</b><em>smooth key changes</em></div>
+  <div><span>Sort by Tune, by key</span><b>31/41</b><em>smooth key changes</em></div>
+  <div><span>Best key path</span><b>39/41</b><em>smooth key changes</em></div>
+  <p>Played as released, only 22% of GODTET's track changes sit well together by key. Sorted by key, it's 95%. The albums are built to be played on their own, not as one long set, and that's what I'm testing.</p>
+</div>
+
 <h2>Where I've landed so far</h2>
 <div class="gt-sofar">
 <div><b>The blend</b><p>Blown Bamboo Pipes is the one that got me. That sound is so solid I'm not picking the instruments out one by one, and that's the point I'm slowly getting to. A lot of bands have one player hitting it a bit harder than the rest. Here they're a unit.</p></div>
@@ -56,15 +70,35 @@ status: "new"
 </div>
 <p>Openings are their strength. Endings are where they lose me: tracks that stop dead mid-beat, or ones I don't feel I should have to sit through to the end. The full album-by-album review comes once I've finished cutting.</p>
 
+<h2>The Sort by Tune report</h2>
+<p>Every track I could get data for (42 of 43; Maxlushcarlotta had dropped off before I ran it), measured by <a href="https://www.sortbytune.com/">Sort by Tune</a>.</p>
+<h3>Album by album, as released</h3>
+<div class="gt-table"><table>
+<thead><tr><th>Record</th><th>Year</th><th>Tracks</th><th>Smooth key changes</th><th>Tempo range</th><th>Avg energy</th><th>Minor keys</th><th>Keep / Cut</th></tr></thead>
+<tbody><tr><th><em>Godtet</em></th><td>2017</td><td>11</td><td>3/10</td><td>65–166</td><td>47%</td><td>55%</td><td>4 / 4</td></tr><tr><th><em>II</em></th><td>2018</td><td>9</td><td>0/8</td><td>79–150</td><td>58%</td><td>56%</td><td>0 / 2</td></tr><tr><th><em>III</em></th><td>2020</td><td>8</td><td>1/7</td><td>87–141</td><td>42%</td><td>38%</td><td>2 / 1</td></tr><tr><th><em>Suite</em></th><td>2020</td><td>7</td><td>3/6</td><td>76–171</td><td>22%</td><td>86%</td><td>2 / 2</td></tr><tr><th>+ Sydney Symphony Orchestra</th><td>2025</td><td>7</td><td>1/6</td><td>69–161</td><td>30%</td><td>71%</td><td>3 / 2</td></tr></tbody></table></div>
+<h3>Same tracks, different orders</h3>
+<div class="gt-table"><table>
+<thead><tr><th>Order</th><th>Smooth key changes</th><th>Avg tempo jump</th><th>Avg energy jump</th></tr></thead>
+<tbody><tr><th>Albums as released</th><td>9/41</td><td>30 bpm</td><td>20 pts</td></tr><tr><th>Sort by Tune, by key</th><td>31/41</td><td>29 bpm</td><td>17 pts</td></tr><tr><th>Best key path</th><td>39/41</td><td>19 bpm</td><td>22 pts</td></tr><tr><th>Slowest to fastest</th><td>8/41</td><td>3 bpm</td><td>24 pts</td></tr><tr><th>My keeps only, best key path</th><td>9/12</td><td>15 bpm</td><td>19 pts</td></tr></tbody></table></div>
+<p>Sorting by tempo makes the speed change almost nothing between tracks, but the keys clash nearly every time. Sorting by key keeps the keys together and still evens out the tempo. Key wins.</p>
+
+<h2>What the tags say about my taste</h2>
+<div class="gt-tags">
+  <div class="gt-tags__keep"><span>My 11 keeps</span><b>104 bpm</b><em>average tempo</em><b>37%</b><em>average energy</em><b>55%</b><em>in minor keys</em></div>
+  <div class="gt-tags__cut"><span>My 10 cuts</span><b>112 bpm</b><em>average tempo</em><b>49%</b><em>average energy</em><b>70%</b><em>in minor keys</em></div>
+</div>
+<p>So far the numbers back up my ears. I keep the calmer tracks: lower energy, a little slower, and more of them in major keys. The tracks I cut run hotter and darker. That's a pattern I can test against the next 19 tracks.</p>
+
 <h2>The key path</h2>
-<p>This whole page is me using tools to work out why I like what I like, and why I don't like what I don't. Key is one of those tools. Every track on the playlist sits on the Camelot wheel below, and the line follows the playing order.</p>
+<p>This whole page is me using tools to work out why I like what I like, and why I don't like what I don't. Key is one of those tools. Every track sits on the Camelot wheel below, and the line follows the playing order. It starts on the albums as released.</p>
 <p><b>Blue lines</b> are smooth changes: the next track is in a key that sits well with the last one. <b>Red dashed lines</b> are key jumps, where the change clashes and you feel it, even if you can't say why. The goal for the final mix is simple: get the red lines down to as close to zero as I can.</p>
 <div class="gt-wheel" data-gt-wheel>
-  <div class="gt-wheel__modes" role="tablist" aria-label="Order the playlist by">
-    <button type="button" data-mode="playlist" aria-pressed="true">My order</button>
+  <div class="gt-wheel__modes" role="tablist" aria-label="Order the tracks by">
+    <button type="button" data-mode="lp" aria-pressed="true">Albums as released</button>
+    <button type="button" data-mode="sbt" aria-pressed="false">Sort by Tune</button>
     <button type="button" data-mode="key" aria-pressed="false">Best key path</button>
     <button type="button" data-mode="tempo" aria-pressed="false">By tempo</button>
-    <button type="button" data-mode="album" aria-pressed="false">Album by album</button>
+    <button type="button" data-mode="final" aria-pressed="false">My keeps</button>
   </div>
   <div class="gt-wheel__stage">
     <div class="gt-wheel__disc"></div>
@@ -85,40 +119,50 @@ status: "new"
 <a class="gt-sbt__go" href="https://www.sortbytune.com/app/playlist/1odRZmkTcqoTLkwRCKvhJd">Open my playlist in Sort by Tune →</a>
 </div>
 <details class="gt-tracks">
-<summary>All 32 tracks, in my order</summary>
+<summary>All 42 tracks, album by album</summary>
 <ul class="gt-keys">
-  <li class="is-pick" data-cam="1B" data-bpm="69"><code>1B</code><b>Cantus (Live)</b><em>+SSO · B · 69 bpm</em><s class="k-start">start</s></li>
-  <li class="is-pick" data-cam="1A" data-bpm="106"><code>1A</code><b>Struck Bamboo Pipes No.2</b><em>Suite · A♭m · 106 bpm</em><s class="k-ok">smooth</s></li>
-  <li class="is-pick" data-cam="12A" data-bpm="92"><code>12A</code><b>Blown Bamboo Pipes</b><em>II · D♭m · 92 bpm</em><s class="k-ok">smooth</s></li>
-  <li class="is-pick" data-cam="12A" data-bpm="82"><code>12A</code><b>Deluge</b><em>Godtet · D♭m · 82 bpm</em><s class="k-ok">smooth</s></li>
-  <li class="is-pick" data-cam="3B" data-bpm="93"><code>3B</code><b>Enumerating</b><em>II · D♭ · 93 bpm</em><s class="k-jump">key jump</s></li>
-  <li class="is-pick" data-cam="3B" data-bpm="89"><code>3B</code><b>Moon</b><em>III · D♭ · 89 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="4B" data-bpm="95"><code>4B</code><b>Hi</b><em>Godtet · A♭ · 95 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="10B" data-bpm="85"><code>10B</code><b>Mens Choir</b><em>Suite · D · 85 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="4B" data-bpm="99"><code>4B</code><b>Godtet</b><em>Godtet · A♭ · 99 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="5B" data-bpm="105"><code>5B</code><b>Oubladi</b><em>II · E♭ · 105 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="5A" data-bpm="112"><code>5A</code><b>The Fall Line (Live)</b><em>+SSO · Cm · 112 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="10A" data-bpm="120"><code>10A</code><b>Arp</b><em>Godtet · Bm · 120 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="10A" data-bpm="90"><code>10A</code><b>Neon</b><em>III · Bm · 90 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="12A" data-bpm="80"><code>12A</code><b>Dub Angels (Live)</b><em>+SSO · D♭m · 80 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="1A" data-bpm="88"><code>1A</code><b>Caribbean</b><em>Suite · G#m · 88 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="5A" data-bpm="122"><code>5A</code><b>Take Off</b><em>Godtet · Cm · 122 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="3A" data-bpm="118"><code>3A</code><b>Bliss Angels (Live)</b><em>+SSO · B♭m · 118 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="4A" data-bpm="79"><code>4A</code><b>Christ Gat God</b><em>II · Fm · 79 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="3B" data-bpm="150"><code>3B</code><b>Magnibro</b><em>II · D♭ · 150 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="9B" data-bpm="90"><code>9B</code><b>Intro</b><em>III · G · 90 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="8B" data-bpm="93"><code>8B</code><b>Struck Bamboo Pipes</b><em>II · C · 93 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="8B" data-bpm="86"><code>8B</code><b>New Sun (Live)</b><em>+SSO · C · 86 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="8B" data-bpm="87"><code>8B</code><b>Sun</b><em>III · C · 87 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="8A" data-bpm="116"><code>8A</code><b>Love Story</b><em>III · Am · 116 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="8A" data-bpm="117"><code>8A</code><b>Morocco</b><em>Suite · Am · 117 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="7A" data-bpm="115"><code>7A</code><b>Max Lush</b><em>II · Dm · 115 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="7B" data-bpm="129"><code>7B</code><b>Doof</b><em>III · F · 129 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="6B" data-bpm="116"><code>6B</code><b>Ensueño</b><em>Godtet · B♭ · 116 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="6A" data-bpm="141"><code>6A</code><b>Film</b><em>III · Gm · 141 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="7A" data-bpm="73"><code>7A</code><b>Jani Bangs!</b><em>Godtet · Dm · 73 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="6A" data-bpm="171"><code>6A</code><b>Womens Choir</b><em>Suite · Gm · 171 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="7A" data-bpm="65"><code>7A</code><b>Hahahhahah</b><em>Godtet · Dm · 65 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="10A" data-bpm="120" data-energy="52" data-sbt="15" data-verdict="keep"><code>10A</code><b>Arp</b><em>Godtet · Bm · 120 bpm · 52% energy</em><s>Keep</s></li>
+  <li data-cam="3B" data-bpm="166" data-energy="86" data-sbt="26" data-verdict="cut"><code>3B</code><b>Hekkaz</b><em>Godtet · D♭ · 166 bpm · 86% energy</em><s>Cut</s></li>
+  <li data-cam="6B" data-bpm="116" data-energy="33" data-sbt="37" data-verdict="keep"><code>6B</code><b>Ensueño</b><em>Godtet · B♭ · 116 bpm · 33% energy</em><s>Keep</s></li>
+  <li data-cam="4B" data-bpm="95" data-energy="23" data-sbt="9" data-verdict="todo"><code>4B</code><b>Hi</b><em>Godtet · A♭ · 95 bpm · 23% energy</em><s>To listen</s></li>
+  <li data-cam="1A" data-bpm="80" data-energy="45" data-sbt="4" data-verdict="cut"><code>1A</code><b>Comedy</b><em>Godtet · A♭m · 80 bpm · 45% energy</em><s>Cut</s></li>
+  <li data-cam="12A" data-bpm="82" data-energy="36" data-sbt="3" data-verdict="maybe"><code>12A</code><b>Deluge</b><em>Godtet · D♭m · 82 bpm · 36% energy</em><s>Later</s></li>
+  <li data-cam="5A" data-bpm="122" data-energy="75" data-sbt="23" data-verdict="keep"><code>5A</code><b>Take Off</b><em>Godtet · Cm · 122 bpm · 75% energy</em><s>Keep</s></li>
+  <li data-cam="7A" data-bpm="73" data-energy="17" data-sbt="39" data-verdict="todo"><code>7A</code><b>Jani Bangs!</b><em>Godtet · Dm · 73 bpm · 17% energy</em><s>To listen</s></li>
+  <li data-cam="7A" data-bpm="65" data-energy="17" data-sbt="41" data-verdict="todo"><code>7A</code><b>Hahahhahah</b><em>Godtet · Dm · 65 bpm · 17% energy</em><s>To listen</s></li>
+  <li data-cam="3B" data-bpm="71" data-energy="72" data-sbt="27" data-verdict="cut"><code>3B</code><b>Magnibro</b><em>Godtet · D♭ · 71 bpm · 72% energy</em><s>Cut</s></li>
+  <li data-cam="4B" data-bpm="99" data-energy="56" data-sbt="11" data-verdict="keep"><code>4B</code><b>Godtet</b><em>Godtet · A♭ · 99 bpm · 56% energy</em><s>Keep</s></li>
+  <li data-cam="7A" data-bpm="115" data-energy="67" data-sbt="35" data-verdict="todo"><code>7A</code><b>Max Lush</b><em>II · Dm · 115 bpm · 67% energy</em><s>To listen</s></li>
+  <li data-cam="12A" data-bpm="92" data-energy="33" data-sbt="2" data-verdict="todo"><code>12A</code><b>Blown Bamboo Pipes</b><em>II · D♭m · 92 bpm · 33% energy</em><s>To listen</s></li>
+  <li data-cam="3B" data-bpm="93" data-energy="39" data-sbt="6" data-verdict="todo"><code>3B</code><b>Enumerating</b><em>II · D♭ · 93 bpm · 39% energy</em><s>To listen</s></li>
+  <li data-cam="1A" data-bpm="128" data-energy="40" data-sbt="14" data-verdict="cut"><code>1A</code><b>Alice</b><em>II · G#m · 128 bpm · 40% energy</em><s>Cut</s></li>
+  <li data-cam="5B" data-bpm="105" data-energy="66" data-sbt="12" data-verdict="todo"><code>5B</code><b>Oubladi</b><em>II · E♭ · 105 bpm · 66% energy</em><s>To listen</s></li>
+  <li data-cam="10A" data-bpm="120" data-energy="73" data-sbt="16" data-verdict="cut"><code>10A</code><b>Zawinul</b><em>II · Bm · 120 bpm · 73% energy</em><s>Cut</s></li>
+  <li data-cam="4A" data-bpm="79" data-energy="75" data-sbt="25" data-verdict="todo"><code>4A</code><b>Christ Gat God</b><em>II · Fm · 79 bpm · 75% energy</em><s>To listen</s></li>
+  <li data-cam="3B" data-bpm="150" data-energy="67" data-sbt="28" data-verdict="todo"><code>3B</code><b>Magnibro</b><em>II · D♭ · 150 bpm · 67% energy</em><s>To listen</s></li>
+  <li data-cam="8B" data-bpm="93" data-energy="65" data-sbt="30" data-verdict="todo"><code>8B</code><b>Struck Bamboo Pipes</b><em>II · C · 93 bpm · 65% energy</em><s>To listen</s></li>
+  <li data-cam="9B" data-bpm="90" data-energy="63" data-sbt="29" data-verdict="todo"><code>9B</code><b>Intro</b><em>III · G · 90 bpm · 63% energy</em><s>To listen</s></li>
+  <li data-cam="10A" data-bpm="90" data-energy="61" data-sbt="18" data-verdict="maybe"><code>10A</code><b>Neon</b><em>III · Bm · 90 bpm · 61% energy</em><s>Later</s></li>
+  <li data-cam="8B" data-bpm="87" data-energy="21" data-sbt="32" data-verdict="todo"><code>8B</code><b>Sun</b><em>III · C · 87 bpm · 21% energy</em><s>To listen</s></li>
+  <li data-cam="3B" data-bpm="90" data-energy="50" data-sbt="8" data-verdict="cut"><code>3B</code><b>Cactus Dance</b><em>III · D♭ · 90 bpm · 50% energy</em><s>Cut</s></li>
+  <li data-cam="3B" data-bpm="89" data-energy="48" data-sbt="7" data-verdict="keep"><code>3B</code><b>Moon</b><em>III · D♭ · 89 bpm · 48% energy</em><s>Keep</s></li>
+  <li data-cam="6A" data-bpm="141" data-energy="19" data-sbt="38" data-verdict="keep"><code>6A</code><b>Film</b><em>III · Gm · 141 bpm · 19% energy</em><s>Keep</s></li>
+  <li data-cam="7B" data-bpm="129" data-energy="47" data-sbt="36" data-verdict="todo"><code>7B</code><b>Doof</b><em>III · F · 129 bpm · 47% energy</em><s>To listen</s></li>
+  <li data-cam="8A" data-bpm="116" data-energy="24" data-sbt="33" data-verdict="todo"><code>8A</code><b>Love Story</b><em>III · Am · 116 bpm · 24% energy</em><s>To listen</s></li>
+  <li data-cam="10B" data-bpm="85" data-energy="9" data-sbt="10" data-verdict="keep"><code>10B</code><b>Mens Choir</b><em>Suite · D · 85 bpm · 9% energy</em><s>Keep</s></li>
+  <li data-cam="1A" data-bpm="106" data-energy="31" data-sbt="1" data-verdict="keep"><code>1A</code><b>Struck Bamboo Pipes No.2</b><em>Suite · A♭m · 106 bpm · 31% energy</em><s>Keep</s></li>
+  <li data-cam="1A" data-bpm="148" data-energy="27" data-sbt="20" data-verdict="cut"><code>1A</code><b>Dub Horn</b><em>Suite · G#m · 148 bpm · 27% energy</em><s>Cut</s></li>
+  <li data-cam="1A" data-bpm="88" data-energy="19" data-sbt="21" data-verdict="todo"><code>1A</code><b>Caribbean</b><em>Suite · G#m · 88 bpm · 19% energy</em><s>To listen</s></li>
+  <li data-cam="8A" data-bpm="117" data-energy="44" data-sbt="34" data-verdict="todo"><code>8A</code><b>Morocco</b><em>Suite · Am · 117 bpm · 44% energy</em><s>To listen</s></li>
+  <li data-cam="6A" data-bpm="171" data-energy="17" data-sbt="40" data-verdict="todo"><code>6A</code><b>Womens Choir</b><em>Suite · Gm · 171 bpm · 17% energy</em><s>To listen</s></li>
+  <li data-cam="5A" data-bpm="76" data-energy="8" data-sbt="22" data-verdict="cut"><code>5A</code><b>Mouth Harp</b><em>Suite · Cm · 76 bpm · 8% energy</em><s>Cut</s></li>
+  <li data-cam="8B" data-bpm="86" data-energy="26" data-sbt="31" data-verdict="todo"><code>8B</code><b>New Sun (Live)</b><em>+SSO · C · 86 bpm · 26% energy</em><s>To listen</s></li>
+  <li data-cam="10A" data-bpm="161" data-energy="57" data-sbt="17" data-verdict="cut"><code>10A</code><b>Stepper (Live)</b><em>+SSO · Bm · 161 bpm · 57% energy</em><s>Cut</s></li>
+  <li data-cam="5A" data-bpm="112" data-energy="46" data-sbt="13" data-verdict="keep"><code>5A</code><b>The Fall Line (Live)</b><em>+SSO · Cm · 112 bpm · 46% energy</em><s>Keep</s></li>
+  <li data-cam="12A" data-bpm="80" data-energy="10" data-sbt="19" data-verdict="keep"><code>12A</code><b>Dub Angels (Live)</b><em>+SSO · D♭m · 80 bpm · 10% energy</em><s>Keep</s></li>
+  <li data-cam="1B" data-bpm="69" data-energy="28" data-sbt="0" data-verdict="keep"><code>1B</code><b>Cantus (Live)</b><em>+SSO · B · 69 bpm · 28% energy</em><s>Keep</s></li>
+  <li data-cam="3A" data-bpm="118" data-energy="6" data-sbt="24" data-verdict="todo"><code>3A</code><b>Bliss Angels (Live)</b><em>+SSO · B♭m · 118 bpm · 6% energy</em><s>To listen</s></li>
+  <li data-cam="3A" data-bpm="83" data-energy="35" data-sbt="5" data-verdict="cut"><code>3A</code><b>Always Bright (Live)</b><em>+SSO · B♭m · 83 bpm · 35% energy</em><s>Cut</s></li>
 </ul>
 </details>
 
@@ -278,6 +322,30 @@ status: "new"
 </div>
 
 <style>
+.gt-steps { list-style: none; counter-reset: st; margin: 1.2rem 0 1.6rem; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; }
+.article .gt-steps > li { counter-increment: st; position: relative; margin: 0; padding: 2.6rem 1.1rem 1.1rem !important; border-radius: 18px; background: #ddd2bd; font-size: .95rem; line-height: 1.45; }
+.article .gt-steps > li::before { content: counter(st) !important; position: absolute; left: 1.1rem; top: .8rem; width: 1.5rem; height: 1.5rem; display: grid; place-items: center; border-radius: 50%; background: #2a2622; color: #ece4d3; font-weight: 800; font-size: .8rem; }
+.gt-steps b { display: block; margin-bottom: .25rem; }
+.gt-verdict { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; margin: 0 0 2.6rem; padding: 1.4rem; border-radius: 22px; background: linear-gradient(90deg, #e3c99f, #c9d3d6); }
+.gt-verdict div { text-align: center; }
+.gt-verdict span { display: block; font-size: .66rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #5a534a; }
+.gt-verdict b { display: block; font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; letter-spacing: -.04em; line-height: 1.05; }
+.gt-verdict em { font-style: normal; font-size: .8rem; color: #5a534a; }
+.gt-verdict p { grid-column: 1 / -1; margin: .4rem auto 0; max-width: 62ch; text-align: center; }
+.gt-table { overflow-x: auto; margin: .8rem 0 1.6rem; }
+.gt-table table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.gt-table th, .gt-table td { padding: .6rem .7rem; text-align: left; border-bottom: 1px solid #cfc4ad; white-space: nowrap; }
+.gt-table thead th { font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; color: #5a534a; border-bottom: 2px solid #2a2622; }
+.gt-table tbody th { font-weight: 800; }
+.gt-tags { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0 1.2rem; }
+.gt-tags > div { padding: 1.2rem 1.4rem; border-radius: 22px; display: grid; grid-template-columns: auto 1fr; gap: .2rem .8rem; align-items: baseline; }
+.gt-tags span { grid-column: 1 / -1; font-size: .7rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; margin-bottom: .4rem; }
+.gt-tags b { font-size: 1.8rem; font-weight: 800; letter-spacing: -.03em; }
+.gt-tags em { font-style: normal; font-size: .85rem; }
+.gt-tags__keep { background: #e3c99f; } .gt-tags__cut { background: #c9d3d6; }
+.gt-keys s { text-decoration: none; }
+@media (max-width: 900px) { .gt-steps, .gt-verdict, .gt-tags { grid-template-columns: 1fr; } }
+
 .gt-wheel__card { position: absolute; z-index: 3; width: 240px; transform: translate(-50%, 14px); padding: .8rem .95rem; border-radius: 16px; background: #2a2622; color: #ece4d3; box-shadow: 0 10px 26px -10px rgba(42,38,34,.6); font-size: .82rem; line-height: 1.35; }
 .gt-wheel__card.is-up { transform: translate(-50%, calc(-100% - 14px)); }
 .gt-wheel__card b { display: block; font-size: 1rem; }
@@ -544,14 +612,16 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 
 (() => {
   const box = document.querySelector('[data-gt-wheel]'); if (!box) return;
-  const tracks = [...document.querySelectorAll('.gt-keys li[data-cam]')].map((li, i) => ({ i, cam: li.dataset.cam, n: parseInt(li.dataset.cam, 10), l: li.dataset.cam.slice(-1), bpm: Number(li.dataset.bpm), name: li.querySelector('b').textContent, meta: li.querySelector('em').textContent, album: li.querySelector('em').textContent.split(' · ')[0] }));
+  const tracks = [...document.querySelectorAll('.gt-keys li[data-cam]')].map((li, i) => ({ i, cam: li.dataset.cam, n: parseInt(li.dataset.cam, 10), l: li.dataset.cam.slice(-1), bpm: Number(li.dataset.bpm), name: li.querySelector('b').textContent, meta: li.querySelector('em').textContent, album: li.querySelector('em').textContent.split(' · ')[0], energy: Number(li.dataset.energy), sbt: Number(li.dataset.sbt), verdict: li.dataset.verdict }));
   const dist = (a, b) => { if (a.cam === b.cam) return 0; const d = Math.min((a.n - b.n + 12) % 12, (b.n - a.n + 12) % 12); if (d === 0) return 1; if (d === 1 && a.l === b.l) return 1; return 2 + d; };
   const smooth = (a, b) => dist(a, b) <= 1;
+  const greedy = (list) => { const start = list.find((t) => t.name === 'Cantus (Live)') || list[0]; const left = list.filter((t) => t !== start), out = [start]; while (left.length) { const cur = out[out.length - 1]; left.sort((a, b) => dist(cur, a) - dist(cur, b) || Math.abs(cur.bpm - a.bpm) - Math.abs(cur.bpm - b.bpm)); out.push(left.shift()); } return out; };
   const orders = {
-    playlist: () => tracks.slice(),
+    lp: () => tracks.slice(),
+    sbt: () => tracks.slice().sort((a, b) => a.sbt - b.sbt),
     tempo: () => tracks.slice().sort((a, b) => a.bpm - b.bpm),
-    album: () => { const rank = ['Godtet', 'II', 'III', 'Suite', '+SSO']; return tracks.slice().sort((a, b) => rank.indexOf(a.album) - rank.indexOf(b.album) || a.i - b.i); },
-    key: () => { const left = tracks.slice(1), out = [tracks[0]]; while (left.length) { const cur = out[out.length - 1]; left.sort((a, b) => dist(cur, a) - dist(cur, b) || Math.abs(cur.bpm - a.bpm) - Math.abs(cur.bpm - b.bpm)); out.push(left.shift()); } return out; },
+    key: () => greedy(tracks.slice()),
+    final: () => greedy(tracks.filter((t) => t.verdict === 'keep' || t.verdict === 'maybe')),
   };
   const NS = 'http://www.w3.org/2000/svg';
   const el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
@@ -608,19 +678,20 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
       const cx = mx + (50 - mx) * pull, cy = my + (50 - my) * pull;
       const pe = el('path', { d: `M${a.x},${a.y} Q${cx},${cy} ${b.x},${b.y}`, fill: 'none', stroke: good ? '#44596f' : '#a9503d', 'stroke-width': good ? .9 : .6, 'stroke-dasharray': good ? '' : '1.4 1.2', opacity: good ? .85 : .7 });
       path.append(pe); segs.push({ a, b, good, el: pe });
-      if (mode === 'playlist' && a.name === 'Hi' && b.name === 'Mens Choir') tag(b, 'CLASH: HI 4B → 10B', 11, 'clash');
+      if (mode === 'sbt' && a.name === 'Hi' && b.name === 'Mens Choir') tag(b, 'CLASH: HI 4B → 10B', 11, 'clash');
     }
     o[0].dot.setAttribute('r', 2.8);
     tracks.forEach((t) => { if (t !== o[0]) t.dot.setAttribute('r', 1.9); });
     score.textContent = ok + '/' + (o.length - 1);
     const left = o.length - 1 - ok; const lf = box.querySelector('.gt-wheel__left'); if (lf) lf.textContent = left ? left + ' red to fix' : 'no clashes';
-    const why = { playlist: 'My order right now, straight from Sort by Tune. Mostly blue, but those red jumps are what the final mix has to fix.', key: 'The best key path: start on Cantus and always take the safest next step. Almost no red. This is the order the final mix is heading for.', tempo: 'Slowest to fastest. It feels logical, but look at the red: matching speed throws the keys all over the wheel.', album: 'Album by album, the way the band released them. Good records, but as one long listen the keys jump about.' };
+    const why = { lp: 'The five records in the band\'s own order. Lots of red: the albums aren\'t built to flow into each other, and often not track to track either.', sbt: 'Sort by Tune\'s key sort. Most of the red is gone in one click.', key: 'The best key path: start on Cantus and always take the safest next step. Almost no red. This is where the final mix is heading.', tempo: 'Slowest to fastest. The speed barely changes, but look at the red: matching tempo throws the keys all over the wheel.', final: 'Only the tracks I keep (and the Laters), on the best key path. This is the playlist taking shape.' };
+    const jb = Math.round(o.slice(1).reduce((n, t, k) => n + Math.abs(t.bpm - o[k].bpm), 0) / (o.length - 1)), je = Math.round(o.slice(1).reduce((n, t, k) => n + Math.abs(t.energy - o[k].energy), 0) / (o.length - 1));
     let whyEl = box.querySelector('.gt-wheel__why'); if (!whyEl) { whyEl = document.createElement('p'); whyEl.className = 'gt-wheel__why'; box.append(whyEl); }
-    whyEl.textContent = why[mode];
+    whyEl.textContent = why[mode] + ' Average jump: ' + jb + ' bpm, ' + je + ' energy points.';
     now.textContent = 'Starts with ' + o[0].name;
   };
   box.querySelectorAll('[data-mode]').forEach((b) => b.addEventListener('click', () => { box.querySelectorAll('[data-mode]').forEach((x) => x.setAttribute('aria-pressed', x === b)); draw(b.dataset.mode); }));
-  draw('playlist');
+  draw('lp');
   // Camelot pills next to every track name, two-way with the wheel
   const pill = (t) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'gt-pill'; b.textContent = t.cam; b.title = 'Show ' + t.name + ' on the wheel'; b.addEventListener('click', () => select(t, true)); return b; };
   document.querySelectorAll('.gt-log > li').forEach((li) => { const b = li.querySelector('b'); const t = b && byName[b.textContent.trim()]; if (t) b.before(pill(t)); });
