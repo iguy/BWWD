@@ -23,14 +23,25 @@ wpId: 900001
 status: "new"
 ---
 
+<section class="gt-intro">
+<div class="gt-intro__text">
 <div class="gt-status"><span>Review in progress</span> Listening now · full review and rating coming soon</div>
-
+<p class="gt-intro__lede">A Sydney band you can't file under one genre. I'm playing every GODTET album, scoring every track, and cutting it down to the ones that matter.</p>
+<ul class="gt-facts">
+  <li><span>Sound</span>Jazz, beats, dub, ambient, orchestral</li>
+  <li><span>From</span>Sydney, Australia</li>
+  <li><span>On the playlist</span>Five records, 2017 to 2025</li>
+  <li><span>Start with</span>"Godtet", my 9.8</li>
+</ul>
 <p>GODTET is on my playlist right now. I've loaded every album, from the self-titled debut in 2017 through <em>II</em>, <em>III</em>, <em>Suite</em> and this year's record with the Sydney Symphony Orchestra, and sorted it by key with Sort by Tune, the way I'd build a DJ set. Once the selection is final I may try Spotify's Mix for the transitions. I'm working my way through before I write the full review. This band has sat on my to-do list since 2024. Time to listen properly.</p>
-
+</div>
+<div class="gt-intro__listen">
 <div class="gt-player is-short" id="listen">
 <iframe loading="lazy" style="border-radius:16px" src="https://open.spotify.com/embed/playlist/1odRZmkTcqoTLkwRCKvhJd?utm_source=generator&theme=0" width="100%" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="GODTET Review playlist on Spotify, sequenced by key and tempo"></iframe>
 <button type="button" class="gt-player__toggle" data-gt-player aria-expanded="false">Show the full playlist</button>
 </div>
+</div>
+</section>
 
 <div class="gt-answer">
 <p class="gt-answer__q">What kind of music is GODTET?</p>
@@ -142,6 +153,8 @@ status: "new"
   <img src="./images/godtet-review/gary-crossey-winter-sun-through-foggy-bare-trees-godtet-review.jpg" alt="Winter sun glowing through fog and bare trees in a misty forest morning. Photography by Gary Crossey" title="Winter sun through foggy bare trees. Photography by Gary Crossey" width="1200" height="1200"/>
 </figure>
 
+<div class="gt-two">
+<div>
 <h2>Side projects I'm checking out</h2>
 <ul class="gt-threads">
   <li><b><a href="https://en.wikipedia.org/wiki/Sampa_the_Great">Sampa the Great</a>, <a href="https://open.spotify.com/artist/7fw0E8WHdG3r9SuPBcGmWk"><em>The Great Mixtape</em></a> (2015).</b> Godriguez (Dave Rodriguez) produced it. Start with "Blue Boss".</li>
@@ -151,7 +164,8 @@ status: "new"
   <li><b><a href="https://open.spotify.com/artist/3m2QbQV4vmNLDSCbQlBkJB">Novak Manojlovic</a>.</b> GODTET's long-time collaborator, who composed and arranged the orchestra album, with <a href="https://open.spotify.com/artist/6urvbTw4Mi2tGEEyBVXgMo">the Sydney Symphony Orchestra</a> conducted by Nicholas Buc.</li>
   <li><b>GODTET <em>+Strings</em></b> and <b><em>Meditations &amp; Suite</em>.</b> Two records in the catalogue I haven't reached yet.</li>
 </ul>
-
+</div>
+<div>
 <h3>Listen and read more</h3>
 <ul class="gt-links">
   <li><a href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9">GODTET on Spotify</a></li>
@@ -161,6 +175,8 @@ status: "new"
   <li><a href="https://www.pbsfm.org.au/news/godtet-sydney-symphony-orchestra">PBS FM Feature Album</a>: GODTET + The Sydney Symphony Orchestra</li>
   <li><a href="https://www.sortbytune.com/">Sort by Tune</a>: how I sequenced the playlist by key</li>
 </ul>
+</div>
+</div>
 
 <h2>Where GODTET sits</h2>
 
@@ -225,6 +241,27 @@ status: "new"
 </div>
 
 <style>
+/* ===== wide, music-first layout ===== */
+body:has(.gt-intro) .article { max-width: 1180px; padding-inline: clamp(16px, 3vw, 32px); }
+.article > p, .article > h2, .article > h3, .article > .gt-count, .article > .gt-answer, .article > .gt-ask { max-width: 760px; }
+.gt-intro { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr); gap: clamp(1.6rem, 4vw, 4rem); align-items: start; margin: 0 0 2.6rem; }
+.gt-intro__lede { margin: .4rem 0 1.4rem; font-size: clamp(1.5rem, 2.6vw, 2.25rem); line-height: 1.15; font-weight: 800; letter-spacing: -.025em; }
+.gt-intro .gt-status { margin-bottom: 1.2rem; border-radius: 999px; border-width: 2px; display: inline-flex; }
+.gt-intro .gt-status span { border-radius: 999px; }
+.gt-facts { list-style: none; margin: 0 0 1.4rem; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+.article .gt-facts > li { margin: 0; padding: .7rem .9rem !important; border-radius: 14px; background: #ddd2bd; font-weight: 700; font-size: .95rem; line-height: 1.3; }
+.article .gt-facts > li::before { content: none !important; }
+.gt-facts span { display: block; font-size: .62rem; letter-spacing: .16em; text-transform: uppercase; color: #a9503d; margin-bottom: .2rem; }
+.gt-intro__listen { position: sticky; top: 5rem; }
+.gt-intro__listen::before { content: ""; position: absolute; z-index: -1; width: 70%; aspect-ratio: 1; border-radius: 50%; background: #c79d4f; opacity: .35; right: -8%; top: -6%; }
+.gt-intro .gt-player { max-width: none; margin: 0; }
+.gt-log { columns: 2 340px; column-gap: 2.6rem; }
+.article .gt-log > li { break-inside: avoid; }
+.gt-two { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(1.6rem, 4vw, 3.6rem); align-items: start; margin-top: 2rem; }
+.gt-map { grid-template-columns: minmax(0, 1fr) 300px !important; align-items: start !important; }
+.gt-map__info { position: sticky; top: 5rem; }
+@media (max-width: 900px) { .gt-intro, .gt-two, .gt-map { grid-template-columns: 1fr !important; } .gt-intro__listen { position: static; } .gt-facts { grid-template-columns: 1fr 1fr; } }
+
 .gt-player { max-width: 560px; margin: 2rem auto 2.4rem; padding: 10px; background: #2a2622; border-radius: 26px; box-shadow: 0 18px 40px -18px rgba(42,38,34,.55); }
 .gt-player iframe { display: block; width: 100%; border: 0; border-radius: 16px; transition: height .35s ease; }
 .gt-player__toggle { display: block; margin: 10px auto 2px; padding: .5rem 1.1rem; border: 0; border-radius: 999px; background: #3a342e; color: #ece4d3; font: 700 .72rem/1 Jost, sans-serif; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; }
