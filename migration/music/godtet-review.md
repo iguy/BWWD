@@ -25,8 +25,8 @@ status: "new"
 
 <section class="gt-intro">
 <div class="gt-intro__text">
-<div class="gt-status"><span>Review in progress</span> Listening now · updated Sat 5 Dec 2026, 2 PM ET</div>
-<p class="gt-intro__lede">A Sydney band you can't file under one genre. I'm playing every GODTET album, scoring every track, and cutting it down to what my ear wants to listen to.</p>
+<div class="gt-status"><span>Live test</span> Still cutting · updated Sat 5 Dec 2026, 2:45 PM ET</div>
+<p class="gt-intro__lede">Played as released, only 22% of GODTET's track changes fit together by key. Sorted by key, it's 95%. I ran all five records through Sort by Tune to find the best way to listen, and to see which measurable tags sit behind what my ear wants.</p>
 <ul class="gt-facts">
   <li><span>Sound</span>Jazz, beats, dub, ambient, orchestral</li>
   <li><span>From</span>Sydney, Australia</li>
