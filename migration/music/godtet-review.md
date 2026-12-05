@@ -90,7 +90,7 @@ status: "new"
 </div>
 
 <h3>Tempo check</h3>
-<p>All 42 tracks on the playlist, slowest to fastest (six shown, open the full list below), with key and energy from <a href="https://www.sortbytune.com/">Sort by Tune</a>, which I used to sequence the playlist by key. From "Hahahhahah" at 65 bpm to "Womens Choir" at 171, this is not background jazz.</p>
+<p>All 37 tracks still on the playlist, slowest to fastest (six shown, open the full list below), with key and energy from <a href="https://www.sortbytune.com/">Sort by Tune</a>, which I used to sequence the playlist by key. From "Hahahhahah" at 65 bpm to "Womens Choir" at 171, this is not background jazz.</p>
 <ul class="gt-bpm is-collapsed">
   <li class="is-pick" data-bpm="65" data-energy="17"><b>Hahahhahah</b><em>Godtet · Dm · 17% energy</em><span>65 bpm</span></li>
   <li data-bpm="69" data-energy="28"><b>Cantus (Live)</b><em>+SSO · B · 28% energy</em><span>69 bpm</span></li>
@@ -98,36 +98,31 @@ status: "new"
   <li data-bpm="73" data-energy="17"><b>Jani Bangs!</b><em>Godtet · Dm · 17% energy</em><span>73 bpm</span></li>
   <li data-bpm="76" data-energy="8"><b>Mouth Harp</b><em>Suite · Cm · 8% energy</em><span>76 bpm</span></li>
   <li data-bpm="79" data-energy="75"><b>Christ Gat God</b><em>II · Fm · 75% energy</em><span>79 bpm</span></li>
-  <li data-bpm="80" data-energy="45"><b>Comedy</b><em>Godtet · A♭m · 45% energy</em><span>80 bpm</span></li>
   <li data-bpm="80" data-energy="10"><b>Dub Angels (Live)</b><em>+SSO · D♭m · 10% energy</em><span>80 bpm</span></li>
   <li class="is-pick" data-bpm="82" data-energy="36"><b>Deluge</b><em>Godtet · D♭m · 36% energy</em><span>82 bpm</span></li>
-  <li data-bpm="83" data-energy="35"><b>Always Bright (Live)</b><em>+SSO · B♭m · 35% energy</em><span>83 bpm</span></li>
   <li data-bpm="85" data-energy="9"><b>Mens Choir</b><em>Suite · D · 9% energy</em><span>85 bpm</span></li>
   <li data-bpm="86" data-energy="26"><b>New Sun (Live)</b><em>+SSO · C · 26% energy</em><span>86 bpm</span></li>
   <li data-bpm="87" data-energy="21"><b>Sun</b><em>III · C · 21% energy</em><span>87 bpm</span></li>
   <li data-bpm="88" data-energy="19"><b>Caribbean</b><em>Suite · G#m · 19% energy</em><span>88 bpm</span></li>
   <li data-bpm="89" data-energy="48"><b>Moon</b><em>III · D♭ · 48% energy</em><span>89 bpm</span></li>
-  <li data-bpm="90" data-energy="50"><b>Cactus Dance</b><em>III · D♭ · 50% energy</em><span>90 bpm</span></li>
-  <li class="is-pick" data-bpm="90" data-energy="61"><b>Neon</b><em>III · Bm · 61% energy</em><span>90 bpm</span></li>
+  <li data-bpm="90" data-energy="61"><b>Neon</b><em>III · Bm · 61% energy</em><span>90 bpm</span></li>
   <li data-bpm="90" data-energy="63"><b>Intro</b><em>III · G · 63% energy</em><span>90 bpm</span></li>
-  <li data-bpm="92" data-energy="33"><b>Blown Bamboo Pipes</b><em>II · D♭m · 33% energy</em><span>92 bpm</span></li>
+  <li class="is-pick" data-bpm="92" data-energy="33"><b>Blown Bamboo Pipes</b><em>II · D♭m · 33% energy</em><span>92 bpm</span></li>
   <li data-bpm="93" data-energy="39"><b>Enumerating</b><em>II · D♭ · 39% energy</em><span>93 bpm</span></li>
   <li data-bpm="93" data-energy="65"><b>Struck Bamboo Pipes</b><em>II · C · 65% energy</em><span>93 bpm</span></li>
   <li data-bpm="95" data-energy="23"><b>Hi</b><em>Godtet · A♭ · 23% energy</em><span>95 bpm</span></li>
   <li data-bpm="99" data-energy="56"><b>Godtet</b><em>Godtet · A♭ · 56% energy</em><span>99 bpm</span></li>
   <li data-bpm="105" data-energy="66"><b>Oubladi</b><em>II · E♭ · 66% energy</em><span>105 bpm</span></li>
-  <li class="is-pick" data-bpm="106" data-energy="31"><b>Struck Bamboo Pipes No.2</b><em>Suite · A♭m · 31% energy</em><span>106 bpm</span></li>
-  <li data-bpm="112" data-energy="46"><b>The Fall Line (Live)</b><em>+SSO · Cm · 46% energy</em><span>112 bpm</span></li>
+  <li data-bpm="106" data-energy="31"><b>Struck Bamboo Pipes No.2</b><em>Suite · A♭m · 31% energy</em><span>106 bpm</span></li>
+  <li class="is-pick" data-bpm="112" data-energy="46"><b>The Fall Line (Live)</b><em>+SSO · Cm · 46% energy</em><span>112 bpm</span></li>
   <li data-bpm="115" data-energy="67"><b>Max Lush</b><em>II · Dm · 67% energy</em><span>115 bpm</span></li>
   <li data-bpm="116" data-energy="24"><b>Love Story</b><em>III · Am · 24% energy</em><span>116 bpm</span></li>
   <li data-bpm="116" data-energy="33"><b>Ensueño</b><em>Godtet · B♭ · 33% energy</em><span>116 bpm</span></li>
   <li data-bpm="117" data-energy="44"><b>Morocco</b><em>Suite · Am · 44% energy</em><span>117 bpm</span></li>
   <li data-bpm="118" data-energy="6"><b>Bliss Angels (Live)</b><em>+SSO · B♭m · 6% energy</em><span>118 bpm</span></li>
   <li data-bpm="120" data-energy="52"><b>Arp</b><em>Godtet · Bm · 52% energy</em><span>120 bpm</span></li>
-  <li class="is-pick" data-bpm="120" data-energy="73"><b>Zawinul</b><em>II · Bm · 73% energy</em><span>120 bpm</span></li>
   <li data-bpm="122" data-energy="75"><b>Take Off</b><em>Godtet · Cm · 75% energy</em><span>122 bpm</span></li>
-  <li data-bpm="128" data-energy="40"><b>Alice</b><em>II · G#m · 40% energy</em><span>128 bpm</span></li>
-  <li data-bpm="129" data-energy="47"><b>Doof</b><em>III · F · 47% energy</em><span>129 bpm</span></li>
+  <li class="is-pick" data-bpm="129" data-energy="47"><b>Doof</b><em>III · F · 47% energy</em><span>129 bpm</span></li>
   <li data-bpm="141" data-energy="19"><b>Film</b><em>III · Gm · 19% energy</em><span>141 bpm</span></li>
   <li data-bpm="148" data-energy="27"><b>Dub Horn</b><em>Suite · G#m · 27% energy</em><span>148 bpm</span></li>
   <li data-bpm="150" data-energy="67"><b>Magnibro</b><em>II · D♭ · 67% energy</em><span>150 bpm</span></li>
@@ -135,19 +130,29 @@ status: "new"
   <li data-bpm="166" data-energy="86"><b>Hekkaz</b><em>Godtet · D♭ · 86% energy</em><span>166 bpm</span></li>
   <li class="is-pick" data-bpm="171" data-energy="17"><b>Womens Choir</b><em>Suite · Gm · 17% energy</em><span>171 bpm</span></li>
 </ul>
-<button type="button" class="gt-more" data-gt-more>Show all 42 tracks</button>
+<button type="button" class="gt-more" data-gt-more>Show all 37 tracks</button>
 
 
 <h2>Listening log</h2>
-<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>42</b><span>and counting</span></div>
+<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>37</b><span>and counting</span></div>
 <p>I'm giving every track a listen, then cutting down to my essentials. The ones I like but cut will go on a second playlist, picked by hand, not a full LP dump.</p>
 
 <ul class="gt-log">
-  <li class="gt-log--keep"><span>Keep</span><b>Cantus (Live)</b> What an epic sound. I would completely cry hearing this live; that's what an orchestra and its control does. For the first two minutes it could belong in a Disney spell, then it lifts itself up with the drums and the rhythm. Even with the orchestra, GODTET's sound stays clear. By the end it's a complete wash away from the opening, and I couldn't tell you how we got here. I love the crowd's short burst; it confirms everyone in the room went through the same thing. Interstellar movement.</li>
-  <li class="gt-log--keep"><span>Keep</span><b>Struck Bamboo Pipes No.2</b> The sounds are amazing. I like that its tempo sits above that spa-like sound I mostly don't get into. I want to listen to these tunes.</li>
-  <li class="gt-log--keep"><span>Keep</span><b>Film</b> Exciting. It has that film-score feel, and I love the wood in the percussion; it's warm. The piano is perfect. The bigger moments make it different: this is not spa background music or meditation. Then it stops dead, mid-beat. I'm still checking whether that's the record or the mix, but it felt a little unpolished on a track that had everything going for it. It stays.</li>
-  <li class="gt-log--keep"><span>Keep</span><b>Ensueño</b> More energy. The percussion is the main character here, and I'm not sure I like it. GODTET's sound is so arranged it stays in its lane 99% of the time.</li>
-  <li class="gt-log--cut"><span>Cut</span><b>Maxlushcarlotta</b> I don't care for the opening.</li>
+  <li class="gt-log--keep"><span>Keep</span><b>Godtet</b><i>9.8</i> I love the opening; the drums carrying the song in is amazing. The guitar gets a bit too zippy for me, but the drum carries the song, full and layered, not soft. They're a unit here.</li>
+  <li class="gt-log--keep"><span>Keep</span><b>Cantus (Live)</b><i>9</i> What an epic sound. I would completely cry hearing this live; that's what an orchestra and its control does. For the first two minutes it could belong in a Disney spell, then it lifts itself up with the drums and the rhythm. Even with the orchestra, GODTET's sound stays clear. By the end it's a complete wash away from the opening, and I couldn't tell you how we got here. I love the crowd's short burst; it confirms everyone in the room went through the same thing. Interstellar movement.</li>
+  <li class="gt-log--keep"><span>Keep</span><b>Arp</b><i>8.9</i> Works as a short track. A good one.</li>
+  <li class="gt-log--keep"><span>Keep</span><b>The Fall Line (Live)</b><i>8.5</i> Sounds like an epic movie scene. A better blend than some of the others on this record, and the ending with the drums and the effect is great.</li>
+  <li class="gt-log--keep"><span>Keep</span><b>Struck Bamboo Pipes No.2</b><i>8.5</i> The sounds are amazing. I like that its tempo sits above that spa-like sound I mostly don't get into. I want to listen to these tunes.</li>
+  <li class="gt-log--keep"><span>Keep</span><b>Mens Choir</b><i>8.2</i> I was going to cut it until the men's choir came in. That was great.</li>
+  <li class="gt-log--keep"><span>Keep</span><b>Moon</b><i>8</i> The opening is hot. Weird enough to be interesting, and it ends too soon, which I really like.</li>
+  <li class="gt-log--keep"><span>Keep</span><b>Film</b><i>–</i> Exciting. It has that film-score feel, and I love the wood in the percussion; it's warm. The piano is perfect. The bigger moments make it different: this is not spa background music or meditation. Then it stops dead, mid-beat. It felt a little unpolished on a track that had everything going for it. It stays.</li>
+  <li class="gt-log--keep"><span>Keep</span><b>Ensueño</b><i>–</i> More energy. The percussion is the main character here, and I'm not sure I like it.</li>
+  <li class="gt-log--cut"><span>Cut</span><b>Always Bright (Live)</b><i>4</i> An opening like Swan Lake, and the orchestra holds its own at 1:13. Then the switch at the two-minute mark, the same as Cantus. Beautiful, but it feels like a formula, and I lose interest. Four minutes in, I don't feel I should have to listen to the end.</li>
+  <li class="gt-log--cut"><span>Cut</span><b>Comedy</b><i>5</i> Like sitting in a bar while a band jams off to the side. No one is quite listening, not to the band and not to one another.</li>
+  <li class="gt-log--cut"><span>Cut</span><b>Cactus Dance</b><i>4</i> Not doing it for me, and I don't like the ending at all.</li>
+  <li class="gt-log--cut"><span>Cut</span><b>Alice</b><i>3.4</i> A miss for me. Maybe I just like harp.</li>
+  <li class="gt-log--cut"><span>Cut</span><b>Zawinul</b><i>3</i> Not connecting with this sound at all. Not my vibe.</li>
+  <li class="gt-log--cut"><span>Cut</span><b>Maxlushcarlotta</b><i>–</i> I don't care for the opening.</li>
 </ul>
 
 <div class="gt-answer">
@@ -232,6 +237,7 @@ status: "new"
 .gt-log li span { display: inline-block; margin-right: .6rem; padding: .15rem .5rem; font-size: .66rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #ece4d3; vertical-align: .15em; }
 .gt-log--keep span { background: #44596f; } .gt-log--cut span { background: #a9503d; }
 .gt-log li b { margin-right: .4rem; }
+.gt-log li i { display: inline-block; min-width: 2.2rem; margin-right: .5rem; padding: .05rem .35rem; border: 2px solid #2a2622; font-style: normal; font-weight: 800; font-size: .8rem; text-align: center; }
 .gt-log--cut b { text-decoration: line-through; text-decoration-thickness: 2px; }
 .gt-art { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin: 2.6rem 0; padding: 1.6rem; background: #ece4d3; }
 .gt-art img:first-child { transform: translateY(-10px); }
@@ -260,7 +266,7 @@ status: "new"
   const bpm = document.querySelector('.gt-bpm');
   if (more && bpm) more.addEventListener('click', () => {
     const open = bpm.classList.toggle('is-collapsed') === false;
-    more.textContent = open ? 'Show fewer' : 'Show all 42 tracks';
+    more.textContent = open ? 'Show fewer' : 'Show all 37 tracks';
   });
   const map = document.querySelector('[data-gt-map]');
   if (!map) return;
