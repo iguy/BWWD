@@ -15,7 +15,7 @@ band: "GODTET"
 bandFrom: "Sydney, Australia"
 bandGenres: ["Jazz", "Nu jazz", "Instrumental hip hop", "Dub", "Ambient", "Orchestral"]
 bandMembers: ["Dave Rodriguez (Godriguez)", "Dom Kirk", "Jan Bangma", "Tully Ryan", "Andrew Bruce"]
-bandSameAs: ["https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9", "https://godtet.bandcamp.com/", "https://www.nts.live/artists/83763-godtet"]
+bandSameAs: ["https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9", "https://godtet.bandcamp.com/", "https://soundcloud.com/godtet", "https://www.nts.live/artists/83763-godtet"]
 playlist: "https://open.spotify.com/playlist/1odRZmkTcqoTLkwRCKvhJd"
 playlistName: "GODTET Review"
 playlistTracks: 32
@@ -34,7 +34,7 @@ status: "new"
 
 <div class="gt-answer">
 <p class="gt-answer__q">What kind of music is GODTET?</p>
-<p>GODTET is an instrumental band from Sydney led by producer and guitarist Dave Rodriguez (Godriguez). Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez with percussionist Dom Kirk, bassist Jan Bangma, drummer Tully Ryan and pianist Andrew Bruce, and every live set is different.</p>
+<p>GODTET is an instrumental band from Sydney led by producer and guitarist Dave Rodriguez (Godriguez). Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
 
 <h2>Where GODTET sits</h2>
