@@ -216,12 +216,12 @@ status: "new"
 
 .gt-status { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 0 0 1.6rem; padding: .7rem 1rem; border: 3px solid #2a2622; background: #ece4d3; font-size: .9rem; font-weight: 600; }
 .gt-status span { background: #a9503d; color: #ece4d3; padding: .2rem .55rem; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; }
-.gt-answer { margin: 2.2rem 0; padding: 1.2rem 1.4rem; border-left: 10px solid #c79d4f; background: #ddd2bd; }
+.gt-answer { margin: 2.2rem 0; padding: 1.2rem 1.4rem; border-left: 10px solid #c79d4f; border-radius: 12px; background: #ddd2bd; box-shadow: 0 6px 18px -6px rgba(42,38,34,.3); }
 .gt-answer p { margin: 0; }
 .gt-answer__q { font-weight: 800; font-size: 1.15rem; margin-bottom: .5rem !important; }
 
 .gt-map { display: grid; grid-template-columns: 1fr; gap: 1.2rem; margin: 1.6rem 0 2.4rem; align-items: stretch; }
-.gt-map__field { position: relative; aspect-ratio: 4 / 3; background: #f6f1e7; border: 4px solid #2a2622; overflow: hidden; }
+.gt-map__field { position: relative; aspect-ratio: 4 / 3; background: #f6f1e7; border: 3px solid #2a2622; border-radius: 14px; overflow: hidden; box-shadow: 0 6px 18px -6px rgba(42,38,34,.35); }
 .gt-map__field::before, .gt-map__field::after { content: ""; position: absolute; background: #2a2622; opacity: .08; }
 .gt-map__field::before { left: 50%; top: 0; bottom: 0; width: 1px; }
 .gt-map__field::after { top: 50%; left: 0; right: 0; height: 1px; }
@@ -242,7 +242,7 @@ status: "new"
 .gt-n--scene { color: #8a6a2c !important; }
 .gt-n--mine { color: #5a534a !important; font-style: italic; font-weight: 600; }
 .gt-map__field.dim .gt-n:not(.on) { opacity: .35; }
-.gt-map__info { border: 4px solid #2a2622; padding: 1.1rem 1.2rem; background: #ece4d3; box-shadow: 10px 10px 0 #44596f; min-height: 11.5rem; }
+.gt-map__info { border: 3px solid #2a2622; border-radius: 14px; padding: 1.1rem 1.2rem; background: #ece4d3; box-shadow: 0 6px 18px -6px rgba(42,38,34,.35); min-height: 11.5rem; }
 .gt-map__kicker { margin: 0; font-size: .7rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #a9503d; }
 .gt-map__name { margin: .3rem 0 .5rem; font-size: 1.7rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.05; }
 .gt-map__desc { margin: 0 0 1rem; font-size: .98rem; line-height: 1.5; }
@@ -278,7 +278,7 @@ status: "new"
 .gt-keys em { margin-left: auto; font-style: normal; font-size: .76rem; font-weight: 600; color: #5a534a; }
 .gt-keys s { text-decoration: none; flex: none; width: 5.4rem; text-align: right; font-size: .66rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
 .k-ok { color: #44596f; } .k-jump { color: #a9503d; } .k-start { color: #5a534a; }
-.gt-bubble { position: sticky; top: 5rem; padding: 1.1rem 1.2rem; background: #2a2622; color: #ece4d3; border-radius: 22px 22px 22px 4px; font-size: .92rem; line-height: 1.5; box-shadow: 8px 8px 0 #c79d4f; }
+.gt-bubble { position: sticky; top: 5rem; padding: 1.1rem 1.2rem; background: #2a2622; color: #ece4d3; border-radius: 22px 22px 22px 4px; font-size: .92rem; line-height: 1.5; box-shadow: 0 6px 18px -6px rgba(42,38,34,.45); }
 .gt-bubble p { margin: 0; }
 .gt-bubble__q { font-weight: 800; color: #c79d4f; margin-bottom: .5rem !important; }
 @media (max-width: 760px) { .gt-keywrap { grid-template-columns: 1fr; } .gt-bubble { position: static; } .gt-keys em { display: none; } }
