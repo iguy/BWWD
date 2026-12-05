@@ -297,7 +297,6 @@ status: "new"
 </div>
 </section>
 <section class="gt-lab" data-gt-band>
-<div class="gt-lab__art" aria-hidden="true"><img src="/media/music/godtet-review/gary-crossey-rose-bud-leaf-cluster-drawing-godtet-review.jpg" alt="" loading="lazy"></div>
 <div class="gt-lab__in">
 <p class="gt-lab__kicker">The science bit</p>
 <h2>Harmonic mixing explained: how a key mix works</h2>
@@ -420,8 +419,7 @@ status: "new"
 </details>
 
 
-<div class="gt-answer gt-has-bud">
-<img class="gt-bud" src="/media/music/godtet-review/gary-crossey-autumn-rose-bud-leaves-drawing-godtet-review.jpg" alt="" aria-hidden="true" loading="lazy">
+<div class="gt-answer">
 <p class="gt-answer__q">Jam band? Not quite.</p>
 <p>Not in the Grateful Dead sense. They improvise like one (every live set is different, and nobody is told what to play), but the sound is arranged and disciplined. Still, if I hit the right bar on the right night, this gang could be tossing down a set, wings getting served and more expensive wine being drunk.</p>
 </div>
@@ -432,7 +430,6 @@ status: "new"
 </figure>
 
 <section class="gt-band gt-band--warm" data-gt-band>
-<div class="gt-band__bg" aria-hidden="true"><img src="/media/music/godtet-review/gary-crossey-autumn-leaves-branches-drawing-godtet-review.jpg" alt="" loading="lazy"></div>
 <div class="gt-band__in">
 <h2>GODTET side projects and collaborators</h2>
 <ul class="gt-threads">
@@ -447,7 +444,6 @@ status: "new"
 </section>
 
 <section class="gt-band gt-band--cool" data-gt-band>
-<div class="gt-band__bg" aria-hidden="true"><img src="/media/music/godtet-review/gary-crossey-autumn-leaf-canopy-drawing-godtet-review.jpg" alt="" loading="lazy"></div>
 <div class="gt-band__in">
 <h2>Where to listen to GODTET and read more</h2>
 <ul class="gt-links">
@@ -519,8 +515,7 @@ status: "new"
   </aside>
 </div>
 
-<div class="gt-ask gt-has-bud">
-<img class="gt-bud" src="/media/music/godtet-review/gary-crossey-rose-bud-leaf-cluster-drawing-godtet-review.jpg" alt="" aria-hidden="true" loading="lazy">
+<div class="gt-ask">
 <p><b>What have I missed?</b> If you know a GODTET side project, a live recording or a record I should hear before I write this up, <a href="/contact/">send it my way</a>.</p>
 </div>
 
@@ -992,22 +987,8 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .gt-proof__card:nth-child(2) .gt-proof__list li s[data-v="maybe"] { background: rgba(236,228,211,.18); }
 .gt-band { position: relative; overflow: hidden; isolation: isolate; }
 .gt-band__in { position: relative; z-index: 1; }
-.gt-band__bg { position: absolute; z-index: 0; top: 0; right: 0; bottom: 0; width: min(62%, 820px); mix-blend-mode: multiply; opacity: .4; pointer-events: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 45%); mask-image: linear-gradient(90deg, transparent, #000 45%); }
-.gt-band__bg img, .gt-band__bg video { width: 100%; height: 100%; object-fit: cover; display: block; margin: 0 !important; border-radius: 0 !important; box-shadow: none !important; max-width: none !important; }
-.gt-band--warm .gt-band__bg img { transform-origin: 70% 100%; animation: gtLeafSway 9s ease-in-out infinite alternate; filter: saturate(1.15); }
-.gt-band--cool .gt-band__bg { opacity: .38; }
-.gt-band--cool .gt-band__bg { right: auto; left: 0; -webkit-mask-image: linear-gradient(270deg, transparent, #000 45%); mask-image: linear-gradient(270deg, transparent, #000 45%); }
-@keyframes gtLeafSway { from { transform: scale(1.06) rotate(-1.2deg); } to { transform: scale(1.1) rotate(1.2deg) translateX(-1.5%); } }
-@media (max-width: 760px) { .gt-band__bg { width: 100%; opacity: .25; } }
 .gt-lab { overflow: hidden; isolation: isolate; }
 .gt-lab__in { z-index: 1; }
-.gt-lab__art { position: absolute; z-index: 0; inset: 0; mix-blend-mode: multiply; opacity: .26; pointer-events: none; }
-.gt-lab__art img { width: 100%; height: 100%; object-fit: cover; margin: 0 !important; border-radius: 0 !important; box-shadow: none !important; max-width: none !important; animation: gtLeafSway 12s ease-in-out infinite alternate; }
-.gt-lab__art img:nth-child(2) { animation-delay: -6s; }
-.gt-has-bud { position: relative; overflow: hidden; padding-right: clamp(1.4rem, 34%, 300px) !important; min-height: 140px; box-sizing: border-box; }
-.gt-has-bud .gt-bud { position: absolute; top: 0; right: 0; bottom: 0; width: min(30%, 280px); height: 100%; object-fit: cover; margin: 0 !important; border-radius: 0 !important; box-shadow: none !important; max-width: none !important; -webkit-mask-image: linear-gradient(90deg, transparent, #000 35%); mask-image: linear-gradient(90deg, transparent, #000 35%); }
-.gt-answer.gt-has-bud .gt-bud { mix-blend-mode: multiply; }
-@media (max-width: 700px) { .gt-has-bud { padding-right: 1.4rem !important; } .gt-has-bud .gt-bud { opacity: .25; width: 60%; } }
 </style>
 
 <script>
