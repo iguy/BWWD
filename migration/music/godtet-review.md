@@ -57,7 +57,8 @@ status: "new"
 <p>Openings are their strength. Endings are where they lose me: tracks that stop dead mid-beat, or ones I don't feel I should have to sit through to the end. The full album-by-album review comes once I've finished cutting.</p>
 
 <h2>The key path</h2>
-<p>Every track on the playlist sits on the Camelot wheel, and the line follows the playing order. Switch the order and watch what happens: blue steps flow, red ones clash.</p>
+<p>This whole page is me using tools to work out why I like what I like, and why I don't like what I don't. Key is one of those tools. Every track on the playlist sits on the Camelot wheel below, and the line follows the playing order.</p>
+<p><b>Blue lines</b> are smooth changes: the next track is in a key that sits well with the last one. <b>Red dashed lines</b> are key jumps, where the change clashes and you feel it, even if you can't say why. The goal for the final mix is simple: get the red lines down to as close to zero as I can.</p>
 <div class="gt-wheel" data-gt-wheel>
   <div class="gt-wheel__modes" role="tablist" aria-label="Order the playlist by">
     <button type="button" data-mode="playlist" aria-pressed="true">My order</button>
@@ -67,7 +68,7 @@ status: "new"
   </div>
   <div class="gt-wheel__stage">
     <div class="gt-wheel__disc"></div>
-    <div class="gt-wheel__score"><b>–</b><span>smooth changes</span></div>
+    <div class="gt-wheel__score"><b>–</b><span>smooth changes</span><small class="gt-wheel__left"></small></div>
     <p class="gt-wheel__now">Hover a dot</p>
   </div>
 </div>
@@ -442,6 +443,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .gt-wheel__disc svg { width: 100%; height: 100%; overflow: visible; }
 .gt-wheel__score { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); text-align: center; pointer-events: none; }
 .gt-wheel__score b { display: block; font-size: clamp(1.8rem, 6vw, 3rem); font-weight: 800; letter-spacing: -.04em; line-height: 1; }
+.gt-wheel__left { display: block; margin-top: .2rem; font-size: .66rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #a9503d; }
 .gt-wheel__score span { font-size: .62rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #5a534a; }
 .gt-wheel__now { position: absolute; left: 50%; bottom: -1.6rem; transform: translateX(-50%); margin: 0; white-space: nowrap; font-size: .82rem; font-weight: 600; color: #5a534a; }
 .gt-wheel .gt-bubble { grid-area: bubble; position: relative; top: auto; align-self: end; margin: 0 0 1.5rem -28px; z-index: 2; }
@@ -610,7 +612,8 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
     o[0].dot.setAttribute('r', 2.8);
     tracks.forEach((t) => { if (t !== o[0]) t.dot.setAttribute('r', 1.9); });
     score.textContent = ok + '/' + (o.length - 1);
-    const why = { playlist: 'My order, straight from Sort by Tune. Mostly blue, with a few red jumps I still need to fix.', key: 'The best key path: start on Cantus and always take the safest next step. Almost all blue. This is where the playlist is heading.', tempo: 'Slowest to fastest. It feels logical, but look at the red: matching speed throws the keys all over the wheel.', album: 'Album by album, the way the band released them. Good records, but as one long listen the keys jump about.' };
+    const left = o.length - 1 - ok; const lf = box.querySelector('.gt-wheel__left'); if (lf) lf.textContent = left ? left + ' red to fix' : 'no clashes';
+    const why = { playlist: 'My order right now, straight from Sort by Tune. Mostly blue, but those red jumps are what the final mix has to fix.', key: 'The best key path: start on Cantus and always take the safest next step. Almost no red. This is the order the final mix is heading for.', tempo: 'Slowest to fastest. It feels logical, but look at the red: matching speed throws the keys all over the wheel.', album: 'Album by album, the way the band released them. Good records, but as one long listen the keys jump about.' };
     let whyEl = box.querySelector('.gt-wheel__why'); if (!whyEl) { whyEl = document.createElement('p'); whyEl.className = 'gt-wheel__why'; box.append(whyEl); }
     whyEl.textContent = why[mode];
     now.textContent = 'Starts with ' + o[0].name;
