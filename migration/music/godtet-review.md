@@ -299,6 +299,7 @@ status: "new"
 </div>
 </section>
 <section class="gt-lab" data-gt-band>
+<div class="gt-lab__walk" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-04.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-09.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-02.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-07.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-01.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-04.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-09.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-02.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-07.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-01.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.mp4?v=3" muted loop playsinline autoplay preload="metadata"></video></div>
 <div class="gt-lab__in">
 <p class="gt-lab__kicker">The science bit</p>
 <h2>Harmonic mixing explained: how a key mix works</h2>
@@ -1003,6 +1004,20 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .gt-mono, .gt-chart li em, .gt-keys code, .gt-keys em, .gt-proof__stat b, .gt-verdict b, .gt-proof__list li em, .gt-table td, .gt-session { font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace !important; letter-spacing: -.01em; }
 .gt-chart li em { font-size: .78rem; }
 .gt-session { text-transform: none; letter-spacing: .02em !important; }
+.gt-lab { background: radial-gradient(circle at 85% 30%, transparent 0 140px, rgba(217,138,43,.10) 141px 143px, transparent 144px 230px, rgba(217,138,43,.08) 231px 233px, transparent 234px 330px, rgba(125,142,153,.10) 331px 333px, transparent 334px), radial-gradient(ellipse at 15% 100%, rgba(217,138,43,.18), transparent 55%), radial-gradient(ellipse at 90% 0%, rgba(125,142,153,.16), transparent 50%), #121110 !important; color: #ece4d3; }
+.article .gt-lab h2 { color: #fff6e6; }
+.gt-lab__kicker { color: #e59a3c !important; }
+.gt-lab__bubble { background: #1f1b18 !important; color: #ece4d3; box-shadow: 0 18px 40px -18px rgba(0,0,0,.7) !important; border: 1px solid rgba(236,228,211,.08); }
+.article .gt-lab__bubble h3 { color: #fff6e6; }
+.gt-lab__bubble a { color: #e59a3c !important; }
+.gt-lab__fig, .gt-lab__bubble:nth-child(n) .gt-lab__fig { background: radial-gradient(ellipse at 50% 100%, rgba(229,154,60,.45), transparent 70%), #121110 !important; isolation: isolate; }
+.gt-lab__bubble:nth-child(2) .gt-lab__fig { background: radial-gradient(ellipse at 50% 100%, rgba(125,142,153,.55), transparent 70%), #121110 !important; }
+.gt-lab__bubble:nth-child(3) .gt-lab__fig { background: radial-gradient(ellipse at 30% 100%, rgba(229,154,60,.45), transparent 60%), radial-gradient(ellipse at 75% 100%, rgba(125,142,153,.5), transparent 60%), #121110 !important; }
+.gt-lab__fig video { mix-blend-mode: screen !important; filter: saturate(0) contrast(2.6) brightness(1.6) invert(1) sepia(.35) brightness(.85) !important; }
+.gt-lab .gt-pill { background: #e59a3c !important; color: #121110 !important; }
+.gt-lab__walk { position: absolute; z-index: 0; left: 0; bottom: 0; height: 38%; display: flex; width: max-content; mix-blend-mode: screen; opacity: .18; pointer-events: none; animation: gtHowMarquee 90s linear infinite; }
+.gt-lab__walk video { height: 100%; width: auto; margin: 0 -2vw 0 0 !important; max-width: none !important; border-radius: 0 !important; box-shadow: none !important; filter: saturate(0) contrast(2.6) brightness(1.6) invert(1) sepia(1) saturate(3) hue-rotate(-14deg) brightness(.8) !important; }
+.gt-lab__in { z-index: 1; }
 </style>
 
 <script>
