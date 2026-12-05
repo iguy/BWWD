@@ -290,9 +290,9 @@ status: "new"
 <h2>What key, tempo and energy say about my taste</h2>
 <div class="gt-tags">
   <div class="gt-tags__keep"><span>My 13 keeps</span><b>103 bpm</b><em>average tempo</em><b>35%</b><em>average energy</em><b>54%</b><em>in minor keys</em></div>
-  <div class="gt-tags__cut"><span>My 11 cuts</span><b>113 bpm</b><em>average tempo</em><b>49%</b><em>average energy</em><b>73%</b><em>in minor keys</em></div>
+  <div class="gt-tags__cut"><span>My 12 cuts</span><b>110 bpm</b><em>average tempo</em><b>47%</b><em>average energy</em><b>67%</b><em>in minor keys</em></div>
 </div>
-<p>So far the numbers back up my ears. I keep the calmer tracks: lower energy, a little slower, and more of them in major keys. The tracks I cut run hotter and darker. That's a pattern I can test against the next 16 tracks.</p>
+<p>So far the numbers back up my ears. I keep the calmer tracks: lower energy, a little slower, and more of them in major keys. The tracks I cut run hotter and darker. That's a pattern I can test against the next 15 tracks.</p>
 </div>
 </section>
 
@@ -373,7 +373,7 @@ status: "new"
   <li data-cam="8A" data-bpm="117" data-energy="44" data-sbt="34" data-verdict="cut"><code>8A</code><b>Morocco</b><em>Suite · Am · 117 bpm · 44% energy</em><s>Cut</s></li>
   <li data-cam="6A" data-bpm="171" data-energy="17" data-sbt="40" data-verdict="todo"><code>6A</code><b>Womens Choir</b><em>Suite · Gm · 171 bpm · 17% energy</em><s>To listen</s></li>
   <li data-cam="5A" data-bpm="76" data-energy="8" data-sbt="22" data-verdict="cut"><code>5A</code><b>Mouth Harp</b><em>Suite · Cm · 76 bpm · 8% energy</em><s>Cut</s></li>
-  <li data-cam="8B" data-bpm="86" data-energy="26" data-sbt="31" data-verdict="todo"><code>8B</code><b>New Sun (Live)</b><em>+SSO · C · 86 bpm · 26% energy</em><s>To listen</s></li>
+  <li data-cam="8B" data-bpm="86" data-energy="26" data-sbt="31" data-verdict="cut"><code>8B</code><b>New Sun (Live)</b><em>+SSO · C · 86 bpm · 26% energy</em><s>Cut</s></li>
   <li data-cam="10A" data-bpm="161" data-energy="57" data-sbt="17" data-verdict="cut"><code>10A</code><b>Stepper (Live)</b><em>+SSO · Bm · 161 bpm · 57% energy</em><s>Cut</s></li>
   <li data-cam="5A" data-bpm="112" data-energy="46" data-sbt="13" data-verdict="keep"><code>5A</code><b>The Fall Line (Live)</b><em>+SSO · Cm · 112 bpm · 46% energy</em><s>Keep</s></li>
   <li data-cam="12A" data-bpm="80" data-energy="10" data-sbt="19" data-verdict="keep"><code>12A</code><b>Dub Angels (Live)</b><em>+SSO · D♭m · 80 bpm · 10% energy</em><s>Keep</s></li>
@@ -385,7 +385,7 @@ status: "new"
 
 
 <h2>GODTET track-by-track scores: keep, later or cut</h2>
-<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>31</b><span>and counting</span></div>
+<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>30</b><span>and counting</span></div>
 <p>I'm giving every track a listen, then cutting down to my essentials. The ones I like but won't keep (marked Later) will go on a second playlist, picked by hand, not a full LP dump.</p>
 
 <ul class="gt-log">
@@ -402,6 +402,7 @@ status: "new"
   <li class="gt-log--keep"><span>Keep</span><b>Moon</b><i>8</i> The opening is hot. Weird enough to be interesting, and it ends too soon, which I really like.</li>
   <li class="gt-log--keep"><span>Keep</span><b>Film</b><i>–</i> Exciting. It has that film-score feel, and I love the wood in the percussion; it's warm. The piano is perfect. The bigger moments make it different: this is not spa background music or meditation. Then it stops dead, mid-beat. It felt a little unpolished on a track that had everything going for it. It stays.</li>
   <li class="gt-log--keep"><span>Keep</span><b>Ensueño</b><i>–</i> More energy. The percussion is the main character here, and I'm not sure I like it.</li>
+  <li class="gt-log--cut"><span>Cut</span><b>New Sun (Live)</b><i>1</i> The opening makes me instantly want to add this to everything. I love this sound, and I was hoping they wouldn't just drop the band in after it. With the orchestra, and the flute and harp like the earlier songs, it gets a bit Disney soundtrack for me. By 1:42 I hate this track.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Morocco</b><i>4.5</i> The opening makes me think of Kate Bush's The Ninth Wave for a moment. The piano here is amazing, and that sound of water crashing is interesting. It started as an 8.5, a solid song, one I wanted to come back to. Maybe not so much the drums: they kick in at 1:45, and from there it goes a bit… I'm not sure what. Okay, moving it to a 4.5.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Always Bright (Live)</b><i>4</i> An opening like Swan Lake, and the orchestra holds its own at 1:13. Then the switch at the two-minute mark, the same as Cantus. Beautiful, but it feels like a formula, and I lose interest. Four minutes in, I don't feel I should have to listen to the end.</li>
   <li class="gt-log--maybe"><span>Later</span><b>Neon</b><i>7.6</i> The intro already has my attention. I like this fuller sound for the band, a bit Stereolab. The breakdowns, slowing down and speeding up, are interesting, with a weird out-of-tune radio sound. At times they want to add every instrument to the track; it's like painting with percussion. Some of these sounds could be expanded on: less, with more of what was there.</li>
@@ -419,7 +420,7 @@ status: "new"
 </ul>
 
 <details class="gt-todo">
-<summary>Still to listen: 16 tracks</summary>
+<summary>Still to listen: 15 tracks</summary>
 <ul class="gt-todo__list">
   <li><code>12A</code><b>Blown Bamboo Pipes</b><em>II</em><s>notes in, score to come</s></li>
   <li><code>3B</code><b>Enumerating</b><em>II</em><s>skipped for now</s></li>
@@ -431,7 +432,6 @@ status: "new"
   <li><code>3B</code><b>Magnibro</b><em>II</em></li>
   <li><code>9B</code><b>Intro</b><em>III</em></li>
   <li><code>8B</code><b>Struck Bamboo Pipes</b><em>II</em></li>
-  <li><code>8B</code><b>New Sun (Live)</b><em>+SSO</em></li>
   <li><code>7A</code><b>Max Lush</b><em>II</em></li>
   <li><code>7B</code><b>Doof</b><em>III</em></li>
   <li><code>7A</code><b>Jani Bangs!</b><em>Godtet</em></li>
