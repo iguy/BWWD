@@ -51,7 +51,7 @@ status: "new"
 <h2>Who GODTET are: Sydney's instrumental jazz band</h2>
 <p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
-<figure class="gt-who__img gt-who__vid"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Walk cycle of the cat-eared figure from Gary Crossey's 2011 sketch"></video><figcaption>Walk cycle from a 2011 sketch by <a href="/artwork/">Gary Crossey</a></figcaption></figure>
+<figure class="gt-who__img gt-who__vid" data-gt-cycle><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.jpg" class="is-on" autoplay muted loop playsinline preload="metadata" aria-label="Walk cycles of the cat-eared figure from Gary Crossey's 2011 sketch"></video><figcaption>Walk cycles from a 2011 sketch by <a href="/artwork/">Gary Crossey</a></figcaption></figure>
 </div>
 </section>
 
@@ -379,6 +379,14 @@ status: "new"
 </div>
 
 <style>
+.hero--sleeve .sleeve { z-index: 3 !important; }
+.hero--sleeve .hero__text { z-index: 4 !important; }
+.gt-who__vid video { position: absolute; inset: 0; opacity: 0; transition: opacity 1.6s ease; }
+.gt-who__vid video.is-on { opacity: 1; }
+.gt-how__walk { left: 0 !important; bottom: 0 !important; height: 62% !important; gap: 0 !important; display: flex !important; width: max-content; opacity: .55 !important; mix-blend-mode: multiply; filter: sepia(.6) saturate(1.4) hue-rotate(-20deg) contrast(1.2); animation: gtHowMarquee 70s linear infinite !important; }
+.gt-how__walk video { height: 100%; width: auto; margin-right: -2.5vw; filter: saturate(0) brightness(1.5) contrast(2.4) !important; }
+@keyframes gtHowMarquee { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+
 .hero--sleeve .gt-hero-walk { top: 0 !important; bottom: 0 !important; height: 100% !important; align-items: center !important; }
 .hero--sleeve .gt-hero-walk video { object-position: center !important; height: 100% !important; }
 
@@ -819,7 +827,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 (() => {
   const how = document.querySelector('.gt-how'); if (!how) return;
   const strip = document.createElement('div'); strip.className = 'gt-how__walk'; strip.setAttribute('aria-hidden', 'true');
-  [2, 7, 4].forEach((n) => { const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = !matchMedia('(prefers-reduced-motion: reduce)').matches; v.setAttribute('preload', 'metadata'); strip.append(v); });
+  [2, 7, 4, 9, 1, 6, 2, 7, 4, 9, 1, 6].forEach((n) => { const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = !matchMedia('(prefers-reduced-motion: reduce)').matches; v.setAttribute('preload', 'metadata'); strip.append(v); });
   how.prepend(strip);
 })();
 
@@ -1044,6 +1052,14 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
   const w = document.createElement('div'); w.className = 'gt-hero-walk'; w.setAttribute('aria-hidden', 'true');
   for (let n = 1; n <= 9; n++) { const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.poster = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.jpg'; v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('preload', 'metadata'); w.append(v); }
   const bg = hero.querySelector('.gt-hero-bg'); bg ? bg.after(w) : hero.prepend(w);
+})();
+
+(() => {
+  const fig = document.querySelector('[data-gt-cycle]'); if (!fig) return;
+  const first = fig.querySelector('video'); const vids = [first];
+  for (let n = 1; n <= 9; n++) { if (n === 5) continue; const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('preload', 'auto'); v.setAttribute('aria-hidden', 'true'); fig.insertBefore(v, fig.querySelector('figcaption')); vids.push(v); }
+  let i = 0;
+  setInterval(() => { const cur = vids[i]; i = (i + 1) % vids.length; const nx = vids[i]; nx.currentTime = 0; const p = nx.play(); if (p && p.catch) p.catch(() => {}); nx.classList.add('is-on'); cur.classList.remove('is-on'); }, 5200);
 })();
 (() => {
   const go = () => document.querySelectorAll('video').forEach((v) => { if (v.closest('.aw-card')) return; v.muted = true; v.loop = true; v.playsInline = true; const p = v.play(); if (p && p.catch) p.catch(() => {}); });
