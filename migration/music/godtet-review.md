@@ -47,11 +47,11 @@ status: "new"
     <span class="gt-map__axis gt-map__axis--bottom">bouncier</span>
     <span class="gt-map__axis gt-map__axis--left">acoustic</span>
     <span class="gt-map__axis gt-map__axis--right">electronic</span>
-    <span class="gt-map__region gt-map__region--r1" data-x="4" data-y="6" data-w="40" data-h="38"><em>Cinematic &amp; library jazz</em></span>
-    <span class="gt-map__region gt-map__region--r2" data-x="56" data-y="6" data-w="40" data-h="44"><em>London jazz scene</em></span>
-    <span class="gt-map__region gt-map__region--r3" data-x="8" data-y="50" data-w="46" data-h="44"><em>Australian jazz &amp; beats</em></span>
-    <span class="gt-map__region gt-map__region--r4" data-x="50" data-y="64" data-w="20" data-h="30"><em>Beat tapes</em></span>
-    <span class="gt-map__region gt-map__region--r5" data-x="70" data-y="52" data-w="30" data-h="46"><em>European jazz &amp; groove</em></span>
+    <span class="gt-map__region gt-map__region--r1" data-x="4" data-y="6" data-w="40" data-h="38"><em data-lx="27" data-ly="23">Cinematic &amp; library jazz</em></span>
+    <span class="gt-map__region gt-map__region--r2" data-x="56" data-y="6" data-w="40" data-h="44"><em data-lx="80" data-ly="3">London jazz scene</em></span>
+    <span class="gt-map__region gt-map__region--r3" data-x="8" data-y="50" data-w="46" data-h="44"><em data-lx="10" data-ly="62">Australian jazz &amp; beats</em></span>
+    <span class="gt-map__region gt-map__region--r4" data-x="50" data-y="64" data-w="20" data-h="30"><em data-lx="61" data-ly="79">Beat tapes</em></span>
+    <span class="gt-map__region gt-map__region--r5" data-x="70" data-y="52" data-w="30" data-h="46"><em data-lx="87" data-ly="96">European jazz &amp; groove</em></span>
     <ul class="gt-map__nodes">
       <li data-x="30" data-y="66"><a class="gt-n gt-n--core" href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9" data-blurb="The band. Sydney, on La Sape Records. Every live set is different.">GODTET</a></li>
       <li data-x="20" data-y="76"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL" data-blurb="Dave Rodriguez's own beat-maker name. GODTET started when he took his production back to a live band.">Godriguez</a></li>
@@ -231,7 +231,7 @@ status: "new"
 .gt-map__genre { position: absolute; transform: translate(-50%, -50%); font-size: clamp(.9rem, 2.4vw, 1.6rem); font-weight: 800; letter-spacing: -.02em; color: #2a2622; opacity: .07; white-space: nowrap; pointer-events: none; }
 
 .gt-map__region { position: absolute; border-radius: 40%; pointer-events: none; }
-.gt-map__region em { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-style: normal; font-weight: 800; font-size: clamp(.8rem, 2vw, 1.35rem); letter-spacing: -.01em; line-height: 1; text-align: center; color: #2a2622; opacity: .16; white-space: nowrap; }
+.gt-map__label { position: absolute; transform: translate(-50%, -50%); z-index: 1; font-style: normal; font-size: clamp(.5rem, 1vw, .66rem); font-weight: 800; letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; color: #5a534a; opacity: .75; pointer-events: none; }
 .gt-map__region--r1 { background: radial-gradient(closest-side, rgba(68,89,111,.16), transparent); }
 .gt-map__region--r2 { background: radial-gradient(closest-side, rgba(199,157,79,.22), transparent); }
 .gt-map__region--r3 { background: radial-gradient(closest-side, rgba(169,80,61,.18), transparent); }
@@ -355,6 +355,7 @@ status: "new"
   if (!map) return;
   map.querySelectorAll('[data-x]').forEach((el) => { el.style.left = el.dataset.x + '%'; el.style.top = el.dataset.y + '%'; if (el.dataset.w) { el.style.width = el.dataset.w + '%'; el.style.height = el.dataset.h + '%'; } });
   const field = map.querySelector('.gt-map__field');
+  map.querySelectorAll('.gt-map__region em[data-lx]').forEach((em) => { const l = document.createElement('span'); l.className = 'gt-map__label'; l.textContent = em.textContent; l.style.left = em.dataset.lx + '%'; l.style.top = em.dataset.ly + '%'; field.appendChild(l); em.remove(); });
   const name = map.querySelector('.gt-map__name');
   const desc = map.querySelector('.gt-map__desc');
   const kicker = map.querySelector('.gt-map__kicker');
