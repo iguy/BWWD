@@ -153,6 +153,32 @@ status: "new"
   <li class="gt-log--cut"><span>Cut</span><b>Maxlushcarlotta</b><i>–</i> I don't care for the opening.</li>
 </ul>
 
+<details class="gt-todo">
+<summary>Still to listen: 19 tracks</summary>
+<ul class="gt-todo__list">
+  <li><code>12A</code><b>Blown Bamboo Pipes</b><em>II</em><s>notes in, score to come</s></li>
+  <li><code>3B</code><b>Enumerating</b><em>II</em><s>skipped for now</s></li>
+  <li><code>4B</code><b>Hi</b><em>Godtet</em><s>notes in, score to come</s></li>
+  <li><code>5B</code><b>Oubladi</b><em>II</em><s>skipped for now</s></li>
+  <li><code>1A</code><b>Caribbean</b><em>Suite</em><s>skipped for now</s></li>
+  <li><code>3A</code><b>Bliss Angels (Live)</b><em>+SSO</em><s>up next</s></li>
+  <li><code>4A</code><b>Christ Gat God</b><em>II</em></li>
+  <li><code>3B</code><b>Magnibro</b><em>II</em></li>
+  <li><code>9B</code><b>Intro</b><em>III</em></li>
+  <li><code>8B</code><b>Struck Bamboo Pipes</b><em>II</em></li>
+  <li><code>8B</code><b>New Sun (Live)</b><em>+SSO</em></li>
+  <li><code>8B</code><b>Sun</b><em>III</em></li>
+  <li><code>8A</code><b>Love Story</b><em>III</em></li>
+  <li><code>8A</code><b>Morocco</b><em>Suite</em></li>
+  <li><code>7A</code><b>Max Lush</b><em>II</em></li>
+  <li><code>7B</code><b>Doof</b><em>III</em></li>
+  <li><code>7A</code><b>Jani Bangs!</b><em>Godtet</em></li>
+  <li><code>6A</code><b>Womens Choir</b><em>Suite</em></li>
+  <li><code>7A</code><b>Hahahhahah</b><em>Godtet</em></li>
+</ul>
+</details>
+
+
 <div class="gt-answer">
 <p class="gt-answer__q">Jam band? Not quite.</p>
 <p>Not in the Grateful Dead sense. They improvise like one (every live set is different, and nobody is told what to play), but the sound is arranged and disciplined. Still, if I hit the right bar on the right night, this gang could be tossing down a set, wings getting served and more expensive wine being drunk.</p>
@@ -251,6 +277,18 @@ status: "new"
 </div>
 
 <style>
+.gt-todo { margin: 1.6rem 0 2.4rem; }
+.gt-todo summary { cursor: pointer; list-style: none; display: inline-flex; gap: .6rem; align-items: center; padding: .6rem 1.2rem; border-radius: 999px; background: #44596f; color: #ece4d3; font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.gt-todo summary::-webkit-details-marker { display: none; }
+.gt-todo summary::after { content: "+"; font-size: 1rem; }
+.gt-todo[open] summary::after { content: "–"; }
+.gt-todo__list { list-style: none; margin: 1rem 0 0; padding: 0; columns: 2 300px; column-gap: 2.4rem; }
+.article .gt-todo__list > li { break-inside: avoid; display: flex; align-items: center; gap: .7rem; margin: 0; padding: .5rem 0 !important; border-bottom: 1px solid #cfc4ad; font-size: .92rem; }
+.article .gt-todo__list > li::before { content: none !important; }
+.gt-todo__list code { flex: none; width: 2.6rem; text-align: center; padding: .2rem 0; border-radius: 999px; background: #c9d3d6; font: 800 .72rem/1 Jost, sans-serif; }
+.gt-todo__list em { font-style: normal; color: #5a534a; font-size: .8rem; }
+.gt-todo__list s { margin-left: auto; text-decoration: none; font-size: .62rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: #a9503d; }
+
 .hero--sleeve .gt-hero-bg { position: absolute; inset: -60px; z-index: 0; display: grid; grid-template-columns: 1fr 1fr; filter: blur(30px) saturate(.9); opacity: .5; pointer-events: none; }
 .hero--sleeve .gt-hero-bg span { background-size: cover; background-position: center; }
 .hero--sleeve .hero__inner { position: relative; z-index: 1; }
