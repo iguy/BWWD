@@ -46,7 +46,7 @@ status: "new"
 <section class="gt-who" data-gt-band>
 <div class="gt-who__in">
 <div class="gt-who__text">
-<h2>The band</h2>
+<h2>Who GODTET are: Sydney's instrumental jazz band</h2>
 <p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
 <figure class="gt-who__img"></figure>
@@ -55,7 +55,7 @@ status: "new"
 
 <section class="gt-how" data-gt-band>
 <div class="gt-how__in">
-<h2>How GODTET got here</h2>
+<h2>How GODTET ended up on my playlist</h2>
 <div class="gt-story">
 <p>This band sat on my to-do list since 2024. Yes, I task myself with listening to music. A band name goes on the list, and then it sits there.</p>
 <p>The past few days I've been building my own to-do app. It pulls in my task lists from the apps I've used over the past few years, completed history and all, and it brings things back up. Tasks like "listen to this band". GODTET resurfaced this week, and here we are. I couldn't even tell you where the recommendation came from. I tried to work it out and came up empty. I hadn't heard a note of them since I added the name.</p>
@@ -65,7 +65,7 @@ status: "new"
 </div>
 </section>
 
-<h2>The test</h2>
+<h2>The best way to listen to GODTET: the test</h2>
 <p>This post is about proving a method. Can tools help me find the best way to listen to a band I don't know, and work out why I like what I like, and why I don't like what I don't? I'm not guessing. Three playlists, measured the same way, and my ears get the final say.</p>
 <ol class="gt-steps">
   <li><b>Play the albums as released.</b> All five records in the band's own order, track to track. That's the baseline.</li>
@@ -79,19 +79,19 @@ status: "new"
   <p>Played as released, only 22% of GODTET's track changes sit well together by key. Sorted by key, it's 95%. The albums are built to be played on their own, not as one long set, and that's what I'm testing.</p>
 </div>
 
-<h2>The proof: three playlists</h2>
+<h2>Three GODTET playlists, measured</h2>
 <div class="gt-proof">
   <article class="gt-proof__card">
     <span class="gt-proof__no">1</span>
     <p class="gt-proof__state is-todo">Coming next</p>
-    <h3>The LP dump</h3>
+    <h3>GODTET albums as released</h3>
     <p>Every album as released, all 43 tracks, nothing cut. The baseline.</p>
     <p class="gt-proof__stat"><b>9/41</b> smooth key changes</p>
   </article>
   <article class="gt-proof__card">
     <span class="gt-proof__no">2</span>
     <p class="gt-proof__state is-ready">Live now</p>
-    <h3>My key arrangement</h3>
+    <h3>GODTET sorted by key</h3>
     <p>The same tracks sorted by key in Sort by Tune. This is the playlist on this page, and I'm cutting as I go.</p>
     <p class="gt-proof__stat"><b>31/41</b> smooth key changes</p>
     <a href="https://open.spotify.com/playlist/1odRZmkTcqoTLkwRCKvhJd">Open on Spotify →</a>
@@ -99,13 +99,13 @@ status: "new"
   <article class="gt-proof__card">
     <span class="gt-proof__no">3</span>
     <p class="gt-proof__state is-todo">When I've finished cutting</p>
-    <h3>The final playlist</h3>
+    <h3>The final GODTET playlist</h3>
     <p>Only what my ear wants to listen to, on the best key path. The one I hope I'll actually go back to.</p>
     <p class="gt-proof__stat"><b>9/12</b> so far, from 11 keeps and 2 Laters</p>
   </article>
 </div>
 
-<h2>Where I've landed so far</h2>
+<h2>Best GODTET tracks so far</h2>
 <div class="gt-sofar">
 <div><b>The blend</b><p>Blown Bamboo Pipes is the one that got me. That sound is so solid I'm not picking the instruments out one by one, and that's the point I'm slowly getting to. A lot of bands have one player hitting it a bit harder than the rest. Here they're a unit.</p></div>
 <div><b>The debut still wins</b><p>The first record is harder and more unique than what came after. "Godtet" is my 9.8, "Arp" is close behind, and "Take Off" is messy in a good way.</p></div>
@@ -113,26 +113,26 @@ status: "new"
 </div>
 <p>Openings are their strength. Endings are where they lose me: tracks that stop dead mid-beat, or ones I don't feel I should have to sit through to the end. The full album-by-album review comes once I've finished cutting.</p>
 
-<h2>The Sort by Tune report</h2>
+<h2>GODTET key, tempo and energy: the Sort by Tune report</h2>
 <p>Every track I could get data for (42 of 43; Maxlushcarlotta had dropped off before I ran it), measured by <a href="https://www.sortbytune.com/">Sort by Tune</a>.</p>
-<h3>Album by album, as released</h3>
+<h3>Every GODTET album compared, as released</h3>
 <div class="gt-table"><table>
 <thead><tr><th>Record</th><th>Year</th><th>Tracks</th><th>Smooth key changes</th><th>Tempo range</th><th>Avg energy</th><th>Minor keys</th><th>Keep / Cut</th></tr></thead>
 <tbody><tr><th><em>Godtet</em></th><td>2017</td><td>11</td><td>3/10</td><td>65–166</td><td>47%</td><td>55%</td><td>4 / 4</td></tr><tr><th><em>II</em></th><td>2018</td><td>9</td><td>0/8</td><td>79–150</td><td>58%</td><td>56%</td><td>0 / 2</td></tr><tr><th><em>III</em></th><td>2020</td><td>8</td><td>1/7</td><td>87–141</td><td>42%</td><td>38%</td><td>2 / 1</td></tr><tr><th><em>Suite</em></th><td>2020</td><td>7</td><td>3/6</td><td>76–171</td><td>22%</td><td>86%</td><td>2 / 2</td></tr><tr><th>+ Sydney Symphony Orchestra</th><td>2025</td><td>7</td><td>1/6</td><td>69–161</td><td>30%</td><td>71%</td><td>3 / 2</td></tr></tbody></table></div>
-<h3>Same tracks, different orders</h3>
+<h3>Album order vs key order vs tempo order</h3>
 <div class="gt-table"><table>
 <thead><tr><th>Order</th><th>Smooth key changes</th><th>Avg tempo jump</th><th>Avg energy jump</th></tr></thead>
 <tbody><tr><th>Albums as released</th><td>9/41</td><td>30 bpm</td><td>20 pts</td></tr><tr><th>Sort by Tune, by key</th><td>31/41</td><td>29 bpm</td><td>17 pts</td></tr><tr><th>Best key path</th><td>39/41</td><td>19 bpm</td><td>22 pts</td></tr><tr><th>Slowest to fastest</th><td>8/41</td><td>3 bpm</td><td>24 pts</td></tr><tr><th>My keeps only, best key path</th><td>9/12</td><td>15 bpm</td><td>19 pts</td></tr></tbody></table></div>
 <p>Sorting by tempo makes the speed change almost nothing between tracks, but the keys clash nearly every time. Sorting by key keeps the keys together and still evens out the tempo. Key wins.</p>
 
-<h2>What the tags say about my taste</h2>
+<h2>What key, tempo and energy say about my taste</h2>
 <div class="gt-tags">
   <div class="gt-tags__keep"><span>My 11 keeps</span><b>104 bpm</b><em>average tempo</em><b>37%</b><em>average energy</em><b>55%</b><em>in minor keys</em></div>
   <div class="gt-tags__cut"><span>My 10 cuts</span><b>112 bpm</b><em>average tempo</em><b>49%</b><em>average energy</em><b>70%</b><em>in minor keys</em></div>
 </div>
 <p>So far the numbers back up my ears. I keep the calmer tracks: lower energy, a little slower, and more of them in major keys. The tracks I cut run hotter and darker. That's a pattern I can test against the next 19 tracks.</p>
 
-<h2>The key path</h2>
+<h2>GODTET on the Camelot wheel: the key path</h2>
 <p>This whole page is me using tools to work out why I like what I like, and why I don't like what I don't. Key is one of those tools. Every track sits on the Camelot wheel below, and the line follows the playing order. It starts on the albums as released.</p>
 <p><b>Blue lines</b> are smooth changes: the next track is in a key that sits well with the last one. <b>Red dashed lines</b> are key jumps, where the change clashes and you feel it, even if you can't say why. The goal for the final mix is simple: get the red lines down to as close to zero as I can.</p>
 <div class="gt-wheel" data-gt-wheel>
@@ -153,16 +153,16 @@ status: "new"
 <section class="gt-lab" data-gt-band>
 <div class="gt-lab__in">
 <p class="gt-lab__kicker">★ The science bit ★</p>
-<h2>How a key mix works</h2>
+<h2>Harmonic mixing explained: how a key mix works</h2>
 <div class="gt-lab__bubbles">
-  <div class="gt-lab__bubble"><span class="gt-lab__icon">♪</span><h3>Every song has a home key</h3><p>Think of a key as a song's home colour. Songs in the same key, or a key next door, get along. DJs gave every key a number and a letter, 1A to 12B, and laid them out round a wheel like a clock. It's called the Camelot wheel.</p><p class="gt-lab__more">More: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a></p></div>
-  <div class="gt-lab__bubble"><span class="gt-lab__icon">◎</span><h3>Reading the wheel</h3><p>The big outside ring is the brighter, major keys (B). The small inside ring is the moodier, minor keys (A). Each dot on the wheel above is one GODTET track. Played as released, Arp (10A) starts us off. In my key arrangement it's Cantus (1B), right at the top.</p></div>
-  <div class="gt-lab__bubble"><span class="gt-lab__icon">⇄</span><h3>Moves that work, and one that doesn't</h3><p>Stay on the same number. Step one number round the clock. Or hop straight in or out between the rings. Moon (3B) into Hi (4B): friends. Hi (4B) into Mens Choir (10B): right across the wheel, and they clash.</p></div>
+  <div class="gt-lab__bubble"><span class="gt-lab__icon">♪</span><h3>Every song has a key</h3><p>Think of a key as a song's home colour. Songs in the same key, or a key next door, get along. DJs gave every key a number and a letter, 1A to 12B, and laid them out round a wheel like a clock. It's called the Camelot wheel.</p><p class="gt-lab__more">More: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a></p></div>
+  <div class="gt-lab__bubble"><span class="gt-lab__icon">◎</span><h3>How to read the Camelot wheel</h3><p>The big outside ring is the brighter, major keys (B). The small inside ring is the moodier, minor keys (A). Each dot on the wheel above is one GODTET track. Played as released, Arp (10A) starts us off. In my key arrangement it's Cantus (1B), right at the top.</p></div>
+  <div class="gt-lab__bubble"><span class="gt-lab__icon">⇄</span><h3>Which key changes work, and which clash</h3><p>Stay on the same number. Step one number round the clock. Or hop straight in or out between the rings. Moon (3B) into Hi (4B): friends. Hi (4B) into Mens Choir (10B): right across the wheel, and they clash.</p></div>
 </div>
 </div>
 </section>
 
-<h2>How I sorted it</h2>
+<h2>How I sorted GODTET by key with Sort by Tune</h2>
 <div class="gt-sbt">
 <p>I used <a href="https://www.sortbytune.com/">Sort by Tune</a>, a quick way to organise a playlist by key, energy or tempo. Paste in a Spotify playlist and it reads every track's key, tempo and energy, then sorts it. I went by key. It's free, and it works on your own playlists too.</p>
 <a class="gt-sbt__go" href="https://www.sortbytune.com/app/playlist/1odRZmkTcqoTLkwRCKvhJd">Open my playlist in Sort by Tune →</a>
@@ -216,7 +216,7 @@ status: "new"
 </details>
 
 
-<h2>Listening log</h2>
+<h2>GODTET track-by-track scores: keep, later or cut</h2>
 <div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>32</b><span>and counting</span></div>
 <p>I'm giving every track a listen, then cutting down to my essentials. The ones I like but won't keep (marked Later) will go on a second playlist, picked by hand, not a full LP dump.</p>
 
@@ -285,7 +285,7 @@ status: "new"
 
 <section class="gt-band gt-band--warm" data-gt-band>
 <div class="gt-band__in">
-<h2>Side projects I'm checking out</h2>
+<h2>GODTET side projects and collaborators</h2>
 <ul class="gt-threads">
   <li><a href="https://en.wikipedia.org/wiki/Sampa_the_Great">Sampa the Great</a>, <a href="https://open.spotify.com/artist/7fw0E8WHdG3r9SuPBcGmWk"><em>The Great Mixtape</em></a> (2015). Godriguez (Dave Rodriguez) produced it. Start with "Blue Boss".</li>
   <li><a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Godriguez</a>, <em>Vol. 1 '14–'18</em>. His beat tape from before the band, pressed on just 150 LPs.</li>
@@ -299,7 +299,7 @@ status: "new"
 
 <section class="gt-band gt-band--cool" data-gt-band>
 <div class="gt-band__in">
-<h2>What I use</h2>
+<h2>Where to listen to GODTET and read more</h2>
 <ul class="gt-links">
   <li><a href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9">GODTET on Spotify</a></li>
   <li><a href="https://godtet.bandcamp.com">GODTET on Bandcamp</a>: buy the records and vinyl direct</li>
@@ -311,7 +311,7 @@ status: "new"
 </div>
 </section>
 
-<h2>Where GODTET sits</h2>
+<h2>Artists like GODTET: where they sit in the scene</h2>
 
 <p>I've loved Every Noise at Once for years: <a href="/every-music-style/">I wrote about it here</a>. It fixed a problem I still have. A band name on its own tells me nothing. I want to see where a band lives: who's next door, who's down the road, who they'd share a bill with.</p>
 
