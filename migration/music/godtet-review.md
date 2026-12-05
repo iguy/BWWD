@@ -49,7 +49,7 @@ status: "new"
 <h2>Who GODTET are: Sydney's instrumental jazz band</h2>
 <p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
-<figure class="gt-who__img"></figure>
+<figure class="gt-who__img"><img src="./images/godtet-review/gary-crossey-walking-figure-sketch-godtet-review.jpg" alt="Pen and ink sketch of a tall cat-eared figure mid-stride, with walk-cycle frames below, from a 2011 sketchbook. Drawing by Gary Crossey" width="800" height="1075" loading="lazy" decoding="async"></figure>
 </div>
 </section>
 
@@ -385,7 +385,11 @@ status: "new"
 .gt-who h2 { margin-top: 0; }
 .gt-who__text p { font-size: 1.08rem; line-height: 1.65; }
 .gt-who__img { margin: 0; aspect-ratio: 4 / 5; border-radius: 22px; background: linear-gradient(135deg, #e3c99f, #c9d3d6); overflow: hidden; border: 10px solid #f6f1e7; box-shadow: 0 1px 0 #ddd2bd, 0 2px 0 #d3c7b0, 0 3px 0 #c9bca2, 0 16px 30px -12px rgba(42,38,34,.55); }
-.gt-who__img img { display: block; width: 100%; height: 100%; object-fit: cover; margin: 0 !important; border: 0 !important; }
+.gt-who__img { position: relative; background: #f2ede4; }
+.gt-who__img img { display: block; width: 100%; height: 100%; object-fit: cover; margin: 0 !important; border: 0 !important; transform-origin: 50% 90%; animation: gtStride 7s ease-in-out infinite, gtPan 40s ease-in-out infinite alternate; mix-blend-mode: multiply; }
+@keyframes gtStride { 0%, 100% { translate: 0 0; rotate: 0deg; } 25% { translate: 0 -6px; rotate: -.6deg; } 50% { translate: 0 0; rotate: 0deg; } 75% { translate: 0 -6px; rotate: .6deg; } }
+@keyframes gtPan { from { scale: 1.04; object-position: 40% 50%; } to { scale: 1.1; object-position: 60% 50%; } }
+@media (prefers-reduced-motion: reduce) { .gt-who__img img { animation: none; } }
 @media (max-width: 900px) { .gt-who__in { grid-template-columns: 1fr; } }
 
 .gt-lab { position: relative; overflow: hidden; isolation: isolate; margin: 1rem 0 3rem !important; padding: clamp(3rem, 7vw, 5.5rem) clamp(16px, 4vw, 48px); box-sizing: border-box; background: #ddd2bd; }
