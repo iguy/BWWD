@@ -379,6 +379,10 @@ status: "new"
 </div>
 
 <style>
+/* blend whole strips: a z-indexed wrapper is its own stacking context, so blending must happen on the wrapper */
+.hero--sleeve .gt-hero-walk, .gt-art__walk, .gt-how__walk { mix-blend-mode: multiply; }
+.hero--sleeve .gt-hero-walk video, .gt-art__walk video, .gt-how__walk video { mix-blend-mode: normal !important; }
+
 .hero--sleeve .gt-hero-walk { position: absolute; z-index: 0; left: 0; right: 0; bottom: 0; height: 88%; display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); align-items: end; pointer-events: none; }
 .hero--sleeve .gt-hero-walk video { width: 100%; height: 100%; object-fit: contain; object-position: bottom; mix-blend-mode: multiply; filter: saturate(0) brightness(1.5) contrast(2.4) !important; opacity: .32; }
 @media (max-width: 760px) { .hero--sleeve .gt-hero-walk { grid-template-columns: repeat(5, minmax(0,1fr)); } .hero--sleeve .gt-hero-walk video:nth-child(n+6) { display: none; } }
