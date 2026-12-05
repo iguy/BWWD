@@ -360,7 +360,10 @@ status: "new"
 .gt-log--cut b { text-decoration: line-through; text-decoration-thickness: 2px; }
 .gt-art { display: grid; grid-template-columns: repeat(2, minmax(0, 380px)); justify-content: center; align-items: center; gap: clamp(.8rem, 2vw, 1.4rem); margin: 3rem 0; padding: clamp(1.6rem, 5vw, 3.6rem) 1rem; background: #ddd2bd; box-sizing: border-box; }
 .article .gt-art { max-width: none; }
-.gt-art img { display: block; width: 100%; height: auto; aspect-ratio: 1; margin: 0 !important; border: 0 !important; border-radius: 11%; }
+.gt-art { position: relative; overflow: hidden; isolation: isolate; }
+.gt-art img { position: relative; z-index: 1; display: block; width: 100%; height: auto; aspect-ratio: 1; margin: 0 !important; border: 10px solid #f6f1e7 !important; border-radius: 11%; box-sizing: border-box; box-shadow: 0 10px 28px -10px rgba(42,38,34,.45); }
+.gt-art__bg { position: absolute; inset: -40px; z-index: 0; display: grid; grid-template-columns: 1fr 1fr; filter: blur(28px) saturate(.9); opacity: .55; }
+.gt-art__bg span { background-size: cover; background-position: center; }
 .gt-threads { margin: 1rem 0 2rem; padding: 0; list-style: none; border-top: 3px solid #2a2622; }
 .gt-threads li { margin: 0; padding: .8rem 0 .8rem 1.6rem !important; border-bottom: 1px solid #c9bea8; position: relative; line-height: 1.5; }
 .article .gt-threads > li::before { content: ""; position: absolute; left: 0; top: 1.15rem; width: .7rem; height: .7rem; border-radius: 0; background: #a9503d; }
@@ -378,6 +381,13 @@ status: "new"
 </style>
 
 <script>
+(() => {
+  const art = document.querySelector('.gt-art'); if (!art) return;
+  const bg = document.createElement('div'); bg.className = 'gt-art__bg'; bg.setAttribute('aria-hidden', 'true');
+  art.querySelectorAll('img').forEach((img) => { const sp = document.createElement('span'); sp.style.backgroundImage = 'url(' + (img.currentSrc || img.src) + ')'; bg.appendChild(sp); });
+  art.prepend(bg);
+})();
+
 (() => {
   const art = document.querySelector('.gt-art'); if (!art) return;
   const fit = () => { art.style.marginLeft = '0px'; art.style.width = ''; const left = art.getBoundingClientRect().left; const w = document.documentElement.clientWidth; art.style.marginLeft = (-left) + 'px'; art.style.width = w + 'px'; };
