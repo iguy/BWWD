@@ -1,0 +1,205 @@
+---
+title: "GODTET Review: Sydney's Genre-Free Jazz Band, Album by Album"
+listTitle: "GODTET"
+slug: "godtet-review"
+oldUrl: "https://betterworldwithdesign.com/godtet-review/"
+oldPath: "/godtet-review/"
+pubDate: "2026-12-05"
+description: "GODTET is on my playlist right now: every album in release order, from the 2017 debut to the 2025 record with the Sydney Symphony Orchestra. Here's the listening map while I write the full review."
+cover: "./images/godtet-review/gary-crossey-godtet-genre-map-godtet-review.png"
+coverAlt: "GODTET genre map: the band in the centre, surrounded by similar artists, side projects and the UK contemporary jazz scene"
+categories: ["Music Discovery & Reviews"]
+tags: ["GODTET", "Godriguez", "Australian jazz", "Sydney Symphony Orchestra", "La Sape Records"]
+wpId: 900001
+status: "new"
+---
+
+<div class="gt-status"><span>Review in progress</span> Listening now · full review and rating coming soon</div>
+
+<p>GODTET is on my playlist right now. I've loaded every album in release order, from the self-titled debut in 2017 through <em>II</em>, <em>III</em>, <em>Suite</em> and this year's record with the Sydney Symphony Orchestra, and I'm working my way through before I write the full review. This band has sat on my to-do list since 2024. Time to listen properly.</p>
+
+<p align="center"><iframe loading="lazy" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1odRZmkTcqoTLkwRCKvhJd?utm_source=generator" width="100%" height="452" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="GODTET Review listening guide on Spotify"></iframe></p>
+
+<div class="gt-answer">
+<p class="gt-answer__q">What kind of music is GODTET?</p>
+<p>GODTET is an instrumental band from Sydney led by producer and guitarist Dave Rodriguez (Godriguez). Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez with percussionist Dom Kirk, bassist Jan Bangma, drummer Tully Ryan and pianist Andrew Bruce, and every live set is different.</p>
+</div>
+
+<h2>Where GODTET sits</h2>
+
+<p>I've loved Every Noise at Once for years: <a href="/every-music-style/">I wrote about it here</a>. Spotify's genre map spread every style out on one page. GODTET doesn't really have a genre, so I made them a map of their own. It puts the band in the middle, with the artists Spotify says sound like them, the side projects worth knowing and the London jazz scene next door. Round the edges is what I was playing when GODTET came on.</p>
+
+<div class="gt-map" data-gt-map>
+  <div class="gt-map__field">
+    <span class="gt-map__axis gt-map__axis--top">atmospheric</span>
+    <span class="gt-map__axis gt-map__axis--bottom">bouncier</span>
+    <span class="gt-map__axis gt-map__axis--left">acoustic</span>
+    <span class="gt-map__axis gt-map__axis--right">electronic</span>
+    <span class="gt-map__genre" data-x="22" data-y="12">neo-classical</span>
+    <span class="gt-map__genre" data-x="56" data-y="22">uk contemporary jazz</span>
+    <span class="gt-map__genre" data-x="46" data-y="44">australian jazz</span>
+    <span class="gt-map__genre" data-x="28" data-y="52">library &amp; soundtrack</span>
+    <span class="gt-map__genre" data-x="74" data-y="52">beats</span>
+    <span class="gt-map__genre" data-x="84" data-y="90">house</span>
+    <span class="gt-map__genre" data-x="60" data-y="88">hip hop &amp; soul</span>
+    <ul class="gt-map__nodes">
+      <li data-x="54" data-y="48"><a class="gt-n gt-n--core" href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9" data-blurb="The band. Sydney, on La Sape Records. Every live set is different.">GODTET</a></li>
+
+      <li data-x="63" data-y="35"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/7K64vyGna9ILfEEWnLKFEV" data-blurb="Spotify pairs him with GODTET, and he's also on Every Noise's UK contemporary jazz map. He's the bridge between the two scenes.">Hector Plimmer</a></li>
+      <li data-x="42" data-y="36"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/3JJR0ExBP5G8uyhcViM14W" data-blurb="Spotify says GODTET listeners play this too.">Gianni Brezzo</a></li>
+      <li data-x="72" data-y="58"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/0lBiVIJxGVqGyNkfjGuZKi" data-blurb="Spotify says GODTET listeners play this too.">Aver</a></li>
+      <li data-x="66" data-y="66"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/3gmX5TSkgW4iu2dm71QzWr" data-blurb="Spotify says GODTET listeners play this too.">Move 78</a></li>
+      <li data-x="37" data-y="62"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/73I1I31qLoHIh2EO65gb7X" data-blurb="Spotify says GODTET listeners play this too.">The Kimba Unit</a></li>
+      <li data-x="27" data-y="46"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/2fQf2M7SkTwCv2MOEIP2Ly" data-blurb="Spotify says GODTET listeners play this too.">Sven Wunder</a></li>
+      <li data-x="80" data-y="68"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/21hln04kMnbpNlZHQfEu76" data-blurb="Spotify says GODTET listeners play this too.">Don Leisure</a></li>
+      <li data-x="35" data-y="32"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/2kjrM4RpZVRBHy3hjgJCr7" data-blurb="Spotify says GODTET listeners play this too.">Felbm</a></li>
+      <li data-x="76" data-y="44"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/1Sayx62gnPCTawjndMhbnb" data-blurb="Spotify says GODTET listeners play this too.">40 Winks</a></li>
+      <li data-x="47" data-y="58"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/1V1TVU82iVw065XEKFS6z4" data-blurb="Spotify says GODTET listeners play this too.">I Am An Instrument</a></li>
+
+      <li data-x="68" data-y="52"><a class="gt-n gt-n--family" href="https://open.spotify.com/search/Godriguez" data-blurb="Dave Rodriguez's own beat-maker name. GODTET started when he took his production back to a live band.">Godriguez</a></li>
+      <li data-x="70" data-y="80"><a class="gt-n gt-n--family" href="https://open.spotify.com/search/Sampa%20the%20Great%20The%20Great%20Mixtape" data-blurb="Godriguez produced Sampa the Great's 2015 debut, The Great Mixtape.">Sampa the Great</a></li>
+      <li data-x="44" data-y="72"><a class="gt-n gt-n--family" href="https://open.spotify.com/search/Hiatus%20Kaiyote" data-blurb="Simon Mavin of Hiatus Kaiyote has played in the GODTET line-up.">Hiatus Kaiyote</a></li>
+      <li data-x="56" data-y="76"><a class="gt-n gt-n--family" href="https://open.spotify.com/search/30%2F70" data-blurb="Melbourne collective. Ziggy Zeitgeist has played with GODTET.">30/70</a></li>
+      <li data-x="20" data-y="25"><a class="gt-n gt-n--family" href="https://open.spotify.com/search/GODTET%20Sydney%20Symphony%20Orchestra" data-blurb="Recorded live at the Sydney Opera House in May 2024, arranged by Novak Manojlovic and conducted by Nicholas Buc. Out November 2025.">Sydney Symphony Orchestra</a></li>
+
+      <li data-x="55" data-y="16"><a class="gt-n gt-n--scene" href="https://open.spotify.com/search/Alfa%20Mist" data-blurb="From Every Noise's UK contemporary jazz map.">Alfa Mist</a></li>
+      <li data-x="72" data-y="26"><a class="gt-n gt-n--scene" href="https://open.spotify.com/search/Kamaal%20Williams" data-blurb="From Every Noise's UK contemporary jazz map.">Kamaal Williams</a></li>
+      <li data-x="84" data-y="34"><a class="gt-n gt-n--scene" href="https://open.spotify.com/search/Blue%20Lab%20Beats" data-blurb="From Every Noise's UK contemporary jazz map.">Blue Lab Beats</a></li>
+      <li data-x="47" data-y="20"><a class="gt-n gt-n--scene" href="https://open.spotify.com/search/Nubya%20Garcia" data-blurb="From Every Noise's UK contemporary jazz map.">Nubya Garcia</a></li>
+      <li data-x="50" data-y="84"><a class="gt-n gt-n--scene" href="https://open.spotify.com/search/Ezra%20Collective" data-blurb="From Every Noise's UK contemporary jazz map.">Ezra Collective</a></li>
+      <li data-x="62" data-y="8"><a class="gt-n gt-n--scene" href="https://open.spotify.com/search/Matthew%20Halsall" data-blurb="From Every Noise's UK contemporary jazz map.">Matthew Halsall</a></li>
+
+      <li data-x="16" data-y="9"><a class="gt-n gt-n--mine" href="https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA" data-blurb="In my recent plays: Björk live with the Hamrahlíð Choir. It sits right next to GODTET's 'Womens Choir'.">Björk &amp; Hamrahlíð Choir</a></li>
+      <li data-x="12" data-y="39"><a class="gt-n gt-n--mine" href="https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA" data-blurb="In my recent plays: Romeo and Juliet. It's the orchestral side of my listening, and why the Sydney Symphony record caught me.">Tchaikovsky</a></li>
+      <li data-x="87" data-y="84"><a class="gt-n gt-n--mine" href="https://open.spotify.com/artist/28ntgpEkMU9Zm7F3gLDMhZ" data-blurb="In my recent plays. The house end of my week.">oskar med k</a></li>
+      <li data-x="88" data-y="73"><a class="gt-n gt-n--mine" href="https://open.spotify.com/artist/0uCHsPscaxehIexzf7nkXP" data-blurb="In my recent plays. More house.">Make A Dance</a></li>
+    </ul>
+  </div>
+  <aside class="gt-map__info" aria-live="polite">
+    <p class="gt-map__kicker">Hover or tap a name</p>
+    <p class="gt-map__name">GODTET</p>
+    <p class="gt-map__desc">Every name opens on Spotify. Names are placed by ear, not by algorithm.</p>
+    <ul class="gt-map__key">
+      <li><i class="k-core"></i>The band</li>
+      <li><i class="k-alike"></i>Spotify: sounds like</li>
+      <li><i class="k-family"></i>Side projects &amp; family</li>
+      <li><i class="k-scene"></i>UK contemporary jazz</li>
+      <li><i class="k-mine"></i>What I was playing</li>
+    </ul>
+  </aside>
+</div>
+
+<h3>Tempo check</h3>
+<p>Spotify's tempo data for the tracks I've played most so far. This isn't background jazz.</p>
+<ul class="gt-bpm">
+  <li data-bpm="116"><b>Ensueño</b><span>116 bpm</span></li>
+  <li data-bpm="131"><b>Take Off</b><span>131 bpm</span></li>
+  <li data-bpm="140"><b>Arp</b><span>140 bpm</span></li>
+  <li data-bpm="162"><b>Godtet</b><span>162 bpm</span></li>
+  <li data-bpm="180"><b>Womens Choir</b><span>180 bpm</span></li>
+</ul>
+
+<h2>Side projects I'm checking out</h2>
+<ul class="gt-threads">
+  <li><b>Sampa the Great, <em>The Great Mixtape</em> (2015).</b> Godriguez produced it. Start with "Blue Boss".</li>
+  <li><b>Godriguez, <em>Vol. 1 '14–'18</em>.</b> His beat tape from before the band, pressed on just 150 LPs.</li>
+  <li><b>Hiatus Kaiyote.</b> Simon Mavin has played in the GODTET line-up.</li>
+  <li><b>30/70.</b> The Melbourne collective Ziggy Zeitgeist comes from.</li>
+  <li><b>GODTET <em>+Strings</em></b> and <b><em>Meditations &amp; Suite</em>.</b> Two records in the catalogue I haven't reached yet.</li>
+</ul>
+
+<div class="gt-ask">
+<p><b>What have I missed?</b> If you know a GODTET side project, a live recording or a record I should hear before I write this up, <a href="/contact/">send it my way</a>.</p>
+</div>
+
+<style>
+.gt-status { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 0 0 1.6rem; padding: .7rem 1rem; border: 3px solid #2a2622; background: #ece4d3; font-size: .9rem; font-weight: 600; }
+.gt-status span { background: #a9503d; color: #ece4d3; padding: .2rem .55rem; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; }
+.gt-answer { margin: 2.2rem 0; padding: 1.2rem 1.4rem; border-left: 10px solid #c79d4f; background: #ddd2bd; }
+.gt-answer p { margin: 0; }
+.gt-answer__q { font-weight: 800; font-size: 1.15rem; margin-bottom: .5rem !important; }
+
+.gt-map { display: grid; grid-template-columns: 1fr; gap: 1.2rem; margin: 1.6rem 0 2.4rem; align-items: stretch; }
+.gt-map__field { position: relative; aspect-ratio: 4 / 3; background: #f6f1e7; border: 4px solid #2a2622; overflow: hidden; }
+.gt-map__field::before, .gt-map__field::after { content: ""; position: absolute; background: #2a2622; opacity: .08; }
+.gt-map__field::before { left: 50%; top: 0; bottom: 0; width: 1px; }
+.gt-map__field::after { top: 50%; left: 0; right: 0; height: 1px; }
+.gt-map__axis { position: absolute; font-size: .66rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #5a534a; opacity: .7; }
+.gt-map__axis--top { top: .4rem; left: 50%; transform: translateX(-50%); }
+.gt-map__axis--bottom { bottom: .4rem; left: 50%; transform: translateX(-50%); }
+.gt-map__axis--left { left: .4rem; top: 50%; transform: rotate(-90deg) translateX(-50%); transform-origin: left top; }
+.gt-map__axis--right { right: .4rem; top: 50%; transform: rotate(90deg) translateX(50%); transform-origin: right top; }
+.gt-map__genre { position: absolute; transform: translate(-50%, -50%); font-size: clamp(.9rem, 2.4vw, 1.6rem); font-weight: 800; letter-spacing: -.02em; color: #2a2622; opacity: .07; white-space: nowrap; pointer-events: none; }
+.gt-map__nodes { list-style: none; margin: 0; padding: 0; }
+.article .gt-map ul > li::before, .article .gt-bpm > li::before { content: none; }
+.article .gt-map__nodes > li { position: absolute !important; transform: translate(-50%, -50%); margin: 0; padding: 0 !important; }
+.gt-n { display: inline-block; white-space: nowrap; text-decoration: none !important; font-weight: 700; font-size: clamp(.62rem, 1.25vw, .86rem); line-height: 1; padding: .2em .35em; transition: transform .25s cubic-bezier(.2,.9,.2,1.3), background .2s, color .2s; }
+.gt-n:hover, .gt-n:focus-visible, .gt-n.on { transform: scale(1.25); background: #2a2622; color: #ece4d3 !important; outline: none; z-index: 2; position: relative; }
+.gt-n--core { font-size: clamp(1.1rem, 3.2vw, 2.2rem); font-weight: 900; letter-spacing: -.03em; color: #ece4d3 !important; background: #a9503d; padding: .15em .4em; }
+.gt-n--alike { color: #44596f !important; }
+.gt-n--family { color: #a9503d !important; }
+.gt-n--scene { color: #8a6a2c !important; }
+.gt-n--mine { color: #5a534a !important; font-style: italic; font-weight: 600; }
+.gt-map__field.dim .gt-n:not(.on) { opacity: .35; }
+.gt-map__info { border: 4px solid #2a2622; padding: 1.1rem 1.2rem; background: #ece4d3; box-shadow: 10px 10px 0 #44596f; min-height: 11.5rem; }
+.gt-map__kicker { margin: 0; font-size: .7rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #a9503d; }
+.gt-map__name { margin: .3rem 0 .5rem; font-size: 1.7rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.05; }
+.gt-map__desc { margin: 0 0 1rem; font-size: .98rem; line-height: 1.5; }
+.gt-map__key { list-style: none; margin: 0; padding: .8rem 0 0; border-top: 1px solid #c9bea8; font-size: .76rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; display: flex; flex-wrap: wrap; gap: .45rem 1.2rem; }
+.gt-map__key li { display: flex; align-items: center; gap: .5rem; margin: 0; padding: 0 !important; }
+.gt-map__key i { width: 14px; height: 14px; display: inline-block; border: 2px solid #2a2622; }
+.k-core { background: #a9503d; } .k-alike { background: #44596f; } .k-family { background: #e3c2b8; } .k-scene { background: #c79d4f; } .k-mine { background: #ece4d3; border-style: dashed !important; }
+
+.gt-bpm { list-style: none; margin: 1rem 0 2.4rem; padding: 0; display: grid; gap: .45rem; }
+.gt-bpm li { position: relative; display: flex; justify-content: space-between; margin: 0; padding: .45rem .7rem; font-size: .9rem; background: #ddd2bd; }
+.gt-bpm li { padding: .45rem .7rem !important; }
+.gt-bpm i { position: absolute; inset: 0 auto 0 0; background: #c79d4f; opacity: .55; }
+.gt-bpm b, .gt-bpm span { position: relative; }
+.gt-bpm span { font-variant-numeric: tabular-nums; font-weight: 700; }
+
+.gt-threads { margin: 1rem 0 2rem; padding: 0; list-style: none; border-top: 3px solid #2a2622; }
+.gt-threads li { margin: 0; padding: .8rem 0 .8rem 1.6rem !important; border-bottom: 1px solid #c9bea8; position: relative; line-height: 1.5; }
+.article .gt-threads > li::before { content: ""; position: absolute; left: 0; top: 1.15rem; width: .7rem; height: .7rem; border-radius: 0; background: #a9503d; }
+.gt-ask { margin: 2rem 0 3rem; padding: 1.2rem 1.4rem; background: #44596f; color: #ece4d3; }
+.gt-ask p { margin: 0; } .gt-ask a { color: #c79d4f !important; font-weight: 700; }
+
+@media (max-width: 760px) {
+  .gt-map__field { aspect-ratio: 3 / 4; }
+  .gt-n { font-size: .62rem; }
+}
+@media (prefers-reduced-motion: reduce) { .gt-n { transition: none; } }
+</style>
+
+<script>
+(() => {
+  document.querySelectorAll('.gt-bpm li[data-bpm]').forEach((li) => {
+    const bar = document.createElement('i');
+    bar.style.width = (Number(li.dataset.bpm) / 190 * 100) + '%';
+    li.prepend(bar);
+  });
+  const map = document.querySelector('[data-gt-map]');
+  if (!map) return;
+  map.querySelectorAll('[data-x]').forEach((el) => { el.style.left = el.dataset.x + '%'; el.style.top = el.dataset.y + '%'; });
+  const field = map.querySelector('.gt-map__field');
+  const name = map.querySelector('.gt-map__name');
+  const desc = map.querySelector('.gt-map__desc');
+  const kicker = map.querySelector('.gt-map__kicker');
+  const labels = { core: 'The band', alike: 'Spotify: sounds like', family: 'Side project & family', scene: 'UK contemporary jazz', mine: 'What I was playing' };
+  const show = (a) => {
+    field.classList.add('dim');
+    map.querySelectorAll('.gt-n.on').forEach((n) => n.classList.remove('on'));
+    a.classList.add('on');
+    const kind = [...a.classList].find((c) => c.startsWith('gt-n--'))?.slice(6) || 'core';
+    kicker.textContent = labels[kind] || '';
+    name.textContent = a.textContent;
+    desc.textContent = a.dataset.blurb || '';
+  };
+  map.querySelectorAll('.gt-n').forEach((a) => {
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.addEventListener('mouseenter', () => show(a));
+    a.addEventListener('focus', () => show(a));
+  });
+  field.addEventListener('mouseleave', () => { field.classList.remove('dim'); map.querySelectorAll('.gt-n.on').forEach((n) => n.classList.remove('on')); });
+})();
+</script>
