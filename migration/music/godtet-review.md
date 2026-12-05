@@ -38,7 +38,7 @@ status: "new"
 <div class="gt-intro__listen">
 <div class="gt-player is-short" id="listen">
 <iframe loading="lazy" style="border-radius:16px" src="https://open.spotify.com/embed/playlist/1odRZmkTcqoTLkwRCKvhJd?utm_source=generator&theme=0" width="100%" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="GODTET Review playlist on Spotify, sequenced by key and tempo"></iframe>
-<button type="button" class="gt-player__toggle" data-gt-player aria-expanded="false">Show the full playlist</button>
+<button type="button" class="gt-player__toggle" data-gt-player aria-expanded="false">Expand playlist</button>
 </div>
 </div>
 </section>
@@ -48,8 +48,8 @@ status: "new"
 <p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
 
-<h2>Key check</h2>
-<p>I sorted the playlist by key with <a href="https://www.sortbytune.com/">Sort by Tune</a>, a quick way to organise a playlist by key, energy or tempo. Below, every track on the playlist sits on the Camelot wheel, and the line follows the playing order. Switch between orders to hear the difference on paper: the blue steps flow, the red ones clash.</p>
+<h2>The key path</h2>
+<p>Every track on the playlist sits on the Camelot wheel, and the line follows the playing order. Switch the order and watch what happens: blue steps flow, red ones clash.</p>
 <div class="gt-wheel" data-gt-wheel>
   <div class="gt-wheel__modes" role="tablist" aria-label="Order the playlist by">
     <button type="button" data-mode="playlist" aria-pressed="true">My order</button>
@@ -62,16 +62,19 @@ status: "new"
     <div class="gt-wheel__score"><b>–</b><span>smooth changes</span></div>
     <p class="gt-wheel__now">Hover a dot</p>
   </div>
-  <aside class="gt-bubble">
-    <p class="gt-bubble__q">What is a key mix?</p>
-    <p>Every song sits in a musical key. DJs give each key a code on the Camelot wheel, like 8A or 3B. Move to the same code, one step round the wheel, or straight in or out, and the change sounds like it belongs. Jump across the wheel and the notes clash, even when the tempo matches. That's why I sort by key first: the playlist plays like one long set instead of a pile of albums.</p>
-    <p class="gt-bubble__more">Read more: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a>. Want this for your own playlist? Paste it into <a href="https://www.sortbytune.com/">Sort by Tune</a>.</p>
-  </aside>
 </div>
-<div class="gt-howto">
-<div><b>Reading the wheel</b><p>Twelve slots, like a clock. The outer ring is major keys (B), the inner ring is minor keys (A). Every dot is a track on the playlist.</p></div>
-<div><b>The three safe moves</b><p>Stay on the same code. Step one slot round the clock. Or hop straight in or out between rings. Any of those and the next track sounds like it belongs.</p></div>
-<div><b>Why bother</b><p>Tempo you can fix by ear. A key clash you feel before you can name it: the set suddenly sounds wrong. With a band that crosses genres the way GODTET does, key is the thread that keeps it all one listen.</p></div>
+
+<div class="gt-faq">
+<details><summary>What is a key mix?</summary><p>Every song sits in a musical key. DJs give each key a code on the Camelot wheel, like 8A or 3B. Move to the same code, one step round the wheel, or straight in or out, and the change sounds like it belongs. Jump across the wheel and the notes clash, even when the tempo matches. That's why I sort by key first: the playlist plays like one long set instead of a pile of albums.</p><p>More: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a>.</p></details>
+<details><summary>How do I read the wheel?</summary><p>Twelve slots, like a clock. The outer ring is major keys (B), the inner ring is minor keys (A). Every dot is a track on the playlist.</p></details>
+<details><summary>What are the safe moves?</summary><p>Stay on the same code. Step one slot round the clock. Or hop straight in or out between rings. Any of those and the next track sounds like it belongs.</p></details>
+<details><summary>Why bother?</summary><p>Tempo you can fix by ear. A key clash you feel before you can name it: the set suddenly sounds wrong. With a band that crosses genres the way GODTET does, key is the thread that keeps it all one listen.</p></details>
+</div>
+
+<h2>How I sorted it</h2>
+<div class="gt-sbt">
+<p>I used <a href="https://www.sortbytune.com/">Sort by Tune</a>, a quick way to organise a playlist by key, energy or tempo. Paste in a Spotify playlist and it reads every track's key, tempo and energy, then sorts it. I went by key. It's free, and it works on your own playlists too.</p>
+<a class="gt-sbt__go" href="https://www.sortbytune.com/app/playlist/1odRZmkTcqoTLkwRCKvhJd">Open my playlist in Sort by Tune →</a>
 </div>
 <details class="gt-tracks">
 <summary>All 32 tracks, in my order</summary>
@@ -241,6 +244,23 @@ status: "new"
 </div>
 
 <style>
+.gt-wheel { display: block !important; max-width: 780px; margin: 1.6rem auto 3.2rem !important; }
+.gt-wheel__modes { justify-content: center; }
+.gt-wheel__stage { max-width: 760px !important; margin: 0 auto; }
+.gt-wheel__disc circle[tabindex] { transition: r .2s; }
+.gt-wheel__why { text-align: center; margin: 2.6rem auto 0 !important; }
+.gt-faq { max-width: 760px; margin: 0 0 3rem; display: grid; gap: .6rem; }
+.gt-faq details { border-radius: 16px; background: #ddd2bd; padding: .9rem 1.2rem; }
+.gt-faq summary { cursor: pointer; list-style: none; font-weight: 800; font-size: 1.05rem; display: flex; justify-content: space-between; gap: 1rem; }
+.gt-faq summary::-webkit-details-marker { display: none; }
+.gt-faq summary::after { content: "+"; font-weight: 700; color: #a9503d; }
+.gt-faq details[open] summary::after { content: "–"; }
+.gt-faq details p { margin: .7rem 0 0; font-size: .96rem; line-height: 1.55; max-width: 64ch; }
+.gt-sbt { max-width: 760px; margin: 0 0 3rem; padding: 1.4rem 1.6rem; border-radius: 22px; background: #2a2622; color: #ece4d3; box-shadow: 0 6px 18px -6px rgba(42,38,34,.35); }
+.gt-sbt p { margin: 0 0 1rem; }
+.gt-sbt a { color: #c79d4f; }
+.gt-sbt__go { display: inline-block; padding: .6rem 1.1rem; border-radius: 999px; background: #c79d4f; color: #2a2622 !important; font-weight: 800; font-size: .8rem; letter-spacing: .08em; text-decoration: none; }
+
 /* ===== wide, music-first layout ===== */
 body:has(.gt-intro) .article { max-width: 1180px; padding-inline: clamp(16px, 3vw, 32px); }
 .article > p, .article > h2, .article > h3, .article > .gt-count, .article > .gt-answer, .article > .gt-ask { max-width: 760px; }
@@ -490,7 +510,7 @@ body:has(.gt-intro) .article { max-width: 1180px; padding-inline: clamp(16px, 3v
     var open = b.getAttribute('aria-expanded') !== 'true';
     f.height = open ? 720 : 352;
     b.setAttribute('aria-expanded', open);
-    b.textContent = open ? 'Show less' : 'Show the full playlist';
+    b.textContent = open ? 'Collapse playlist' : 'Expand playlist';
   });
 })();
 
