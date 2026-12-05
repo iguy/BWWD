@@ -66,9 +66,8 @@ status: "new"
 
 <div class="gt-faq">
 <details><summary>What is a key mix?</summary><p>Every song sits in a musical key. DJs give each key a code on the Camelot wheel, like 8A or 3B. Move to the same code, one step round the wheel, or straight in or out, and the change sounds like it belongs. Jump across the wheel and the notes clash, even when the tempo matches. That's why I sort by key first: the playlist plays like one long set instead of a pile of albums.</p><p>More: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a>.</p></details>
-<details><summary>How do I read the wheel?</summary><p>Twelve slots, like a clock. The outer ring is major keys (B), the inner ring is minor keys (A). Every dot is a track on the playlist.</p></details>
-<details><summary>What are the safe moves?</summary><p>Stay on the same code. Step one slot round the clock. Or hop straight in or out between rings. Any of those and the next track sounds like it belongs.</p></details>
-<details><summary>Why bother?</summary><p>Tempo you can fix by ear. A key clash you feel before you can name it: the set suddenly sounds wrong. With a band that crosses genres the way GODTET does, key is the thread that keeps it all one listen.</p></details>
+<details><summary>How do I read the wheel?</summary><p>Outer ring is major keys, inner ring is minor. Each dot is a track. Cantus (Live) opens the playlist at 1B, top of the outer ring.</p></details>
+<details><summary>What are the safe moves?</summary><p>Same number, one number either way, or straight across between the rings. Moon (3B) into Hi (4B) works. Hi (4B) into Mens Choir (10B) is a jump, and you can hear it.</p></details>
 </div>
 
 <h2>How I sorted it</h2>
@@ -156,16 +155,16 @@ status: "new"
   <img src="./images/godtet-review/gary-crossey-winter-sun-through-foggy-bare-trees-godtet-review.jpg" alt="Winter sun glowing through fog and bare trees in a misty forest morning. Photography by Gary Crossey" title="Winter sun through foggy bare trees. Photography by Gary Crossey" width="1200" height="1200"/>
 </figure>
 
-<div class="gt-two">
+<div class="gt-two" data-gt-band>
 <div>
 <h2>Side projects I'm checking out</h2>
 <ul class="gt-threads">
-  <li><b><a href="https://en.wikipedia.org/wiki/Sampa_the_Great">Sampa the Great</a>, <a href="https://open.spotify.com/artist/7fw0E8WHdG3r9SuPBcGmWk"><em>The Great Mixtape</em></a> (2015).</b> Godriguez (Dave Rodriguez) produced it. Start with "Blue Boss".</li>
-  <li><b><a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Godriguez</a>, <em>Vol. 1 '14–'18</em>.</b> His beat tape from before the band, pressed on just 150 LPs.</li>
-  <li><b><a href="https://open.spotify.com/artist/43JlwunhXm1oqdKyOa2Z9Y">Hiatus Kaiyote</a>.</b> Simon Mavin has played in the GODTET line-up.</li>
-  <li><b><a href="https://open.spotify.com/artist/2hmDAP9qrP22L93Pbq7FWM">30/70</a>.</b> The Melbourne collective Ziggy Zeitgeist comes from.</li>
-  <li><b><a href="https://open.spotify.com/artist/3m2QbQV4vmNLDSCbQlBkJB">Novak Manojlovic</a>.</b> GODTET's long-time collaborator, who composed and arranged the orchestra album, with <a href="https://open.spotify.com/artist/6urvbTw4Mi2tGEEyBVXgMo">the Sydney Symphony Orchestra</a> conducted by Nicholas Buc.</li>
-  <li><b>GODTET <em>+Strings</em></b> and <b><em>Meditations &amp; Suite</em>.</b> Two records in the catalogue I haven't reached yet.</li>
+  <li><a href="https://en.wikipedia.org/wiki/Sampa_the_Great">Sampa the Great</a>, <a href="https://open.spotify.com/artist/7fw0E8WHdG3r9SuPBcGmWk"><em>The Great Mixtape</em></a> (2015). Godriguez (Dave Rodriguez) produced it. Start with "Blue Boss".</li>
+  <li><a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Godriguez</a>, <em>Vol. 1 '14–'18</em>. His beat tape from before the band, pressed on just 150 LPs.</li>
+  <li><a href="https://open.spotify.com/artist/43JlwunhXm1oqdKyOa2Z9Y">Hiatus Kaiyote</a>. Simon Mavin has played in the GODTET line-up.</li>
+  <li><a href="https://open.spotify.com/artist/2hmDAP9qrP22L93Pbq7FWM">30/70</a>. The Melbourne collective Ziggy Zeitgeist comes from.</li>
+  <li><a href="https://open.spotify.com/artist/3m2QbQV4vmNLDSCbQlBkJB">Novak Manojlovic</a>. GODTET's long-time collaborator, who composed and arranged the orchestra album, with <a href="https://open.spotify.com/artist/6urvbTw4Mi2tGEEyBVXgMo">the Sydney Symphony Orchestra</a> conducted by Nicholas Buc.</li>
+  <li><a href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9/discography">GODTET <em>+Strings</em> and <em>Meditations &amp; Suite</em></a>. Two records in the catalogue I haven't reached yet.</li>
 </ul>
 </div>
 <div>
@@ -244,6 +243,15 @@ status: "new"
 </div>
 
 <style>
+.gt-two { position: relative; padding: clamp(2rem, 5vw, 3.6rem) clamp(16px, 4vw, 48px); margin: 3rem 0 !important; background: linear-gradient(90deg, #e9d3b0 0%, #e3c99f 50%, #c9d3d6 50%, #bfcbd0 100%); box-sizing: border-box; }
+.gt-two > div { position: relative; z-index: 1; }
+.gt-two > div:first-child { padding-right: clamp(0px, 2vw, 24px); }
+.gt-two h2, .gt-two h3 { margin-top: 0; }
+.gt-two ul { margin: 0; }
+.gt-two a { font-weight: 700; }
+.gt-two em a, .gt-two a em { font-weight: 700; }
+@media (max-width: 900px) { .gt-two { background: linear-gradient(180deg, #e3c99f 0 50%, #c9d3d6 50% 100%); } }
+
 .gt-wheel { display: block !important; max-width: 780px; margin: 1.6rem auto 3.2rem !important; }
 .gt-wheel__modes { justify-content: center; }
 .gt-wheel__stage { max-width: 760px !important; margin: 0 auto; }
@@ -445,9 +453,10 @@ body:has(.gt-intro) .article { max-width: 1180px; padding-inline: clamp(16px, 3v
 })();
 
 (() => {
-  const art = document.querySelector('.gt-art'); if (!art) return;
-  const fit = () => { art.style.marginLeft = '0px'; art.style.width = ''; const left = art.getBoundingClientRect().left; const w = document.documentElement.clientWidth; art.style.marginLeft = (-left) + 'px'; art.style.width = w + 'px'; };
-  fit(); addEventListener('resize', fit);
+  document.querySelectorAll('.gt-art, [data-gt-band]').forEach((art) => {
+    const fit = () => { art.style.marginLeft = '0px'; art.style.width = ''; const left = art.getBoundingClientRect().left; const w = document.documentElement.clientWidth; art.style.marginLeft = (-left) + 'px'; art.style.width = w + 'px'; };
+    fit(); addEventListener('resize', fit);
+  });
 })();
 
 (() => {
