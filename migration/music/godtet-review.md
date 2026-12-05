@@ -50,21 +50,8 @@ status: "new"
 <p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
 <figure class="gt-who__img gt-walk">
-<img class="gt-walk__sketch" src="./images/godtet-review/gary-crossey-walking-figure-sketch-godtet-review.jpg" alt="Pen and ink sketch of a tall cat-eared figure mid-stride, with walk-cycle frames below, from a 2011 sketchbook. Drawing by Gary Crossey" width="800" height="1074" loading="lazy" decoding="async">
 <svg class="gt-walk__svg" viewBox="0 0 400 500" role="img" aria-label="Animated walk cycle of the cat-eared figure from Gary Crossey's 2011 sketch, walking across the page">
-  <g class="gt-walk__lines" fill="none">
-    <path d="M60 0 L120 250" stroke="#2f47b0" stroke-width="2"/>
-    <path d="M330 120 L400 90" stroke="#2f47b0" stroke-width="2"/>
-    <path d="M150 40 A120 120 0 1 1 210 300" stroke="#8a6a9a" stroke-width="2" stroke-dasharray="1 3"/>
-    <path d="M0 418 L400 418" stroke="#2a2622" stroke-width="1.5" opacity=".5"/>
-    <g stroke="#2a2622" stroke-width="1.4" opacity=".55"><rect x="30" y="440" width="70" height="56"/><rect x="115" y="440" width="70" height="56"/><rect x="200" y="440" width="70" height="56"/><rect x="285" y="440" width="70" height="56"/></g>
-  </g>
-  <g class="gt-walk__cycle" stroke="#2a2622" stroke-width="2" fill="none" opacity=".6">
-    <g transform="translate(65 452)"><circle r="5"/><path d="M0 5 V24 M0 24 L-7 40 M0 24 L7 40 M0 12 L-6 22 M0 12 L6 22"/></g>
-    <g transform="translate(150 452)"><circle r="5"/><path d="M0 5 V24 M0 24 L-2 40 M0 24 L4 40 M0 12 L-2 23 M0 12 L3 23"/></g>
-    <g transform="translate(235 452)"><circle r="5"/><path d="M0 5 V24 M0 24 L4 40 M0 24 L-5 40 M0 12 L5 22 M0 12 L-5 22"/></g>
-    <g transform="translate(320 452)"><circle r="5"/><path d="M0 5 V24 M0 24 L0 40 M0 24 L1 40 M0 12 L0 23"/></g>
-  </g>
+  <path d="M0 419 L400 419" stroke="#2a2622" stroke-width="1.5" opacity=".25"/>
   <g class="gt-walk__mover">
     <g class="gt-walk__body">
       <g class="gt-walk__leg gt-walk__leg--back"><path d="M0 0 L0 62" /><g class="gt-walk__shin"><path d="M0 62 L0 118"/><path class="foot" d="M-4 118 L18 118"/></g></g>
@@ -76,7 +63,7 @@ status: "new"
     </g>
   </g>
 </svg>
-<figcaption>Walk cycle from a 2011 sketch by Gary Crossey</figcaption>
+<figcaption>Walk cycle from a 2011 sketch by <a href="/artwork/">Gary Crossey</a></figcaption>
 </figure>
 </div>
 </section>
@@ -402,6 +389,8 @@ status: "new"
 </div>
 
 <style>
+[data-gt-band], .gt-art { margin-top: 0 !important; margin-bottom: 0 !important; }
+
 .gt-walk { position: relative; }
 .gt-walk__sketch { position: absolute !important; inset: 0; opacity: .14; filter: grayscale(1); animation: none !important; }
 .gt-walk__svg { position: absolute; inset: 0; width: 100%; height: 100%; }
