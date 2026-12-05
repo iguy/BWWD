@@ -142,21 +142,48 @@ const siteGraph = {
     .site-nav a:hover { color: var(--paper); border-color: var(--yellow); }
     .site-nav a.is-section { color: var(--paper); border-color: var(--red); }
 
-    .site-footer {
-      max-width: var(--wide); margin: 6rem auto 0; padding: 1.6rem 16px 2.2rem;
-      display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
-      border-top: 8px solid var(--ink); font-size: 0.85rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
-    }
-    .site-footer__lab { flex-basis: 100%; order: 3; text-transform: none; letter-spacing: 0; font-size: .82rem; color: var(--ink-soft); }
-    .site-footer a { color: var(--ink); text-decoration: none; border-bottom: 3px solid var(--red); }
-    .site-footer a:hover { color: var(--blue); border-color: var(--blue); }
+    .site-footer { position: relative; margin-top: 6rem; background: #121110; color: #ece4d3; overflow: hidden; font-size: .92rem; }
+    .site-footer::before { content: ""; display: block; height: 8px; background: linear-gradient(90deg, var(--red) 0 33.3%, var(--yellow) 33.3% 66.6%, var(--blue) 66.6%); }
+    .site-footer::before { position: relative; z-index: 2; }
+    .sf__walk { position: absolute; top: 14px; left: 0; height: 120px; width: 100%; pointer-events: none; mix-blend-mode: screen; opacity: .22; }
+    .sf__walk video { height: 100%; width: auto; filter: saturate(0) contrast(2.6) brightness(1.6) invert(1) sepia(1) saturate(3) hue-rotate(-14deg) brightness(.8); animation: sfWalk 38s linear infinite; }
+    @keyframes sfWalk { from { transform: translateX(-120px); } to { transform: translateX(100vw); } }
+    .sf__in { position: relative; max-width: var(--wide); margin: 0 auto; padding: 4rem clamp(16px, 3vw, 32px) 1.6rem; box-sizing: border-box; }
+    .sf__top { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; padding-bottom: 3rem; border-bottom: 1px solid rgba(236,228,211,.14); }
+    .sf__brand { display: inline-flex; align-items: flex-end; gap: .6rem; color: #fff6e6; text-decoration: none; font-weight: 700; font-size: 1.4rem; letter-spacing: -.01em; }
+    .sf__intro p { max-width: 36rem; margin: 1rem 0 1.4rem; color: #cfc8bb; font-size: 1.05rem; line-height: 1.6; }
+    .sf__ctas { display: flex; flex-wrap: wrap; gap: .7rem; }
+    .sf__btn { display: inline-flex; align-items: center; padding: .75rem 1.15rem; border-radius: 999px; font: 700 .9rem/1 var(--font-body); text-decoration: none; cursor: pointer; border: 0; }
+    .sf__btn--studio { background: var(--yellow); color: #121110; }
+    .sf__btn--studio:hover { background: #e59a3c; }
+    .sf__btn--ghost { background: transparent; color: #ece4d3; border: 1px solid rgba(236,228,211,.35); }
+    .sf__btn--ghost:hover { border-color: var(--yellow); color: #fff6e6; }
+    .sf__puzzle { justify-self: end; width: min(100%, 300px); }
+    .sf__ptitle { display: flex; justify-content: space-between; margin: 0 0 .6rem; font-size: .72rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #e59a3c; }
+    .sf__ptitle span { color: #b9ad98; letter-spacing: .05em; text-transform: none; font-weight: 500; font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; }
+    .sf__grid { position: relative; aspect-ratio: 1; border-radius: 18px; overflow: hidden; background: #1f1b18; box-shadow: 0 18px 40px -18px rgba(0,0,0,.7); }
+    .sf__tile { position: absolute; width: 33.333%; height: 33.333%; padding: 0; border: 1px solid #121110; box-sizing: border-box; background-size: 300% 300%; cursor: pointer; transition: left .18s ease, top .18s ease; }
+    .sf__tile:focus-visible { outline: 3px solid var(--yellow); outline-offset: -3px; }
+    .sf__grid.is-solved .sf__tile { border-color: transparent; }
+    .sf__pnote { margin: .6rem 0 .4rem; font-size: .82rem; color: #b9ad98; }
+    .sf__pnote a { color: #e59a3c; }
+    .sf__shuffle { font: 700 .75rem/1 var(--font-body); padding: .45rem .8rem; border-radius: 999px; background: transparent; color: #ece4d3; border: 1px solid rgba(236,228,211,.3); cursor: pointer; }
+    .sf__cols { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem; padding: 2.6rem 0; border-bottom: 1px solid rgba(236,228,211,.14); }
+    .sf__cols h2 { margin: 0 0 .9rem; font-size: .72rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #e59a3c; }
+    .sf__cols nav { display: flex; flex-direction: column; gap: .55rem; }
+    .sf__cols a { color: #ece4d3; text-decoration: none; width: fit-content; border-bottom: 1px solid transparent; }
+    .sf__cols a:hover { color: #fff6e6; border-color: var(--yellow); }
+    .sf__base { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-top: 1.4rem; font-size: .8rem; color: #9a8f80; }
+    .sf__base a { color: #cfc8bb; text-decoration: none; }
+    .sf__base a:hover { color: var(--yellow); }
+    @media (max-width: 860px) { .sf__top { grid-template-columns: 1fr; } .sf__puzzle { justify-self: start; } .sf__cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
     /* Shared label: uppercase, tracked, on a colour block */
     .tag-block { display: inline-block; padding: 0.25rem 0.6rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; background: var(--red); color: var(--paper); text-decoration: none; }
     a.tag-block:hover { background: var(--yellow); color: var(--ink); }
   </style>
 </head>
-<body>
+<body id="top">
   <div class={bare ? 'masthead masthead--bare' : 'masthead'}>
     {!bare && <header class="site-header">
       <a class="brand" href="/"><span class="mark" aria-hidden="true"><i class="c"></i><i class="s"></i><i class="t"></i></span>better world with design</a>
@@ -173,10 +200,84 @@ const siteGraph = {
   <slot />
   <Dial />
   <footer class="site-footer">
-    <span>© {new Date().getFullYear()} Gary Crossey · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/sitemap/">Index</a> · <a href="/artwork/">Artwork</a><slot name="footer-extra" /></span>
-    <span class="site-footer__lab">My personal lab. The studio side is <a href="https://irishguydesign.studio/">Irishguy Design Studio</a>.</span>
-    <a href="https://podcast.betterworldwithdesign.com/">Listen to the podcast →</a>
+    <div class="sf__walk" aria-hidden="true"><video data-src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4?v=3" muted loop playsinline preload="none"></video></div>
+    <div class="sf__in">
+      <div class="sf__top">
+        <div class="sf__intro">
+          <a class="sf__brand" href="/"><span class="mark" aria-hidden="true"><i class="c"></i><i class="s"></i><i class="t"></i></span>better world with design</a>
+          <p>The personal lab of Gary Crossey: music, books, photography, art and the tools behind them. The client work lives at the studio.</p>
+          <div class="sf__ctas">
+            <a class="sf__btn sf__btn--studio" href="https://irishguydesign.studio/">Work with Irishguy Design Studio →</a>
+            <button type="button" class="sf__btn sf__btn--ghost" data-sf-random>Surprise me ↻</button>
+          </div>
+        </div>
+        <div class="sf__puzzle" data-sf-puzzle>
+          <p class="sf__ptitle">Lab puzzle <span data-sf-moves>0 moves</span></p>
+          <div class="sf__grid" role="group" aria-label="Sliding picture puzzle: put the photo back together"></div>
+          <p class="sf__pnote" data-sf-note>Slide the tiles to put the two suns back together.</p>
+          <button type="button" class="sf__shuffle" data-sf-shuffle>Shuffle</button>
+        </div>
+      </div>
+      <div class="sf__cols">
+        <nav aria-label="Sections"><h2>Read</h2>
+          {SECTIONS.filter((s) => s.nav !== false).map((s) => (<a href={`/category/${s.wpCat}/`}>{s.name}</a>))}
+        </nav>
+        <nav aria-label="Listen and look"><h2>Listen &amp; look</h2>
+          <a href="https://podcast.betterworldwithdesign.com/">Podcast</a>
+          <a href="https://photography.betterworldwithdesign.com/">Photography</a>
+          <a href="/artwork/">Artwork</a>
+          <a href="https://open.spotify.com/artist/1Pw2y2UrnP0Hhe9ZOszNYu">My music on Spotify</a>
+        </nav>
+        <nav aria-label="Site"><h2>Find your way</h2>
+          <a href="/about/">About</a>
+          <a href="/contact/">Contact</a>
+          <a href="/sitemap/">Index of everything</a>
+          <a href="/feed/">RSS feed</a>
+        </nav>
+        <nav aria-label="Elsewhere"><h2>The professional side</h2>
+          <a href="https://irishguydesign.studio/">Irishguy Design Studio</a>
+          <a href="https://aeodecoded.ai/">AEO Decoded podcast</a>
+          <a href="https://www.instagram.com/betterworldwithdesign/">Instagram</a>
+        </nav>
+      </div>
+      <div class="sf__base">
+        <span>© {new Date().getFullYear()} Gary Crossey · Leicester, NC, outside Asheville<slot name="footer-extra" /></span>
+        <a href="#top" class="sf__up">Back to top ↑</a>
+      </div>
+    </div>
   </footer>
+  <script is:inline>
+    (function () {
+      var f = document.querySelector('.site-footer'); if (!f || f.dataset.ready) return; f.dataset.ready = '1';
+      var v = f.querySelector('.sf__walk video');
+      var io = 'IntersectionObserver' in window && new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting && v) { if (!v.src) v.src = v.dataset.src; var p = v.play(); if (p && p.catch) p.catch(function () {}); } else if (v) v.pause(); }); }, { threshold: .05 });
+      io ? io.observe(f) : null;
+      // Surprise me: a random story from the index
+      var rnd = f.querySelector('[data-sf-random]');
+      rnd && rnd.addEventListener('click', function () {
+        rnd.textContent = 'Finding one…';
+        fetch('/sitemap/').then(function (r) { return r.text(); }).then(function (h) {
+          var d = new DOMParser().parseFromString(h, 'text/html');
+          var ls = [].slice.call(d.querySelectorAll('main a[href^="/"]')).map(function (a) { return a.getAttribute('href'); }).filter(function (x) { return x.split('/').filter(Boolean).length === 1 && x !== location.pathname && !/^\/(category|sitemap|about|contact|feed)/.test(x); });
+          location.href = ls.length ? ls[Math.floor(Math.random() * ls.length)] : '/sitemap/';
+        }).catch(function () { location.href = '/sitemap/'; });
+      });
+      // Sliding puzzle
+      var box = f.querySelector('[data-sf-puzzle]'); if (!box) return;
+      var grid = box.querySelector('.sf__grid'), movesEl = box.querySelector('[data-sf-moves]'), note = box.querySelector('[data-sf-note]');
+      var IMG = '/media/music/godtet-review/gary-crossey-summer-winter-forest-sun-pair-cover-godtet-review.jpg';
+      var state = [0,1,2,3,4,5,6,7,8], moves = 0, tiles = [];
+      for (var i = 0; i < 8; i++) { var b = document.createElement('button'); b.type = 'button'; b.className = 'sf__tile'; b.setAttribute('aria-label', 'Tile ' + (i + 1)); b.style.backgroundImage = 'url(' + IMG + ')'; b.style.backgroundPosition = (i % 3) * 50 + '% ' + Math.floor(i / 3) * 50 + '%'; b.dataset.t = i; grid.appendChild(b); tiles.push(b); }
+      function draw() { state.forEach(function (t, pos) { if (t === 8) return; var el = tiles[t]; el.style.left = (pos % 3) * 33.333 + '%'; el.style.top = Math.floor(pos / 3) * 33.333 + '%'; }); movesEl.textContent = moves + (moves === 1 ? ' move' : ' moves'); }
+      function solved() { return state.every(function (t, i) { return t === i; }); }
+      function nb(p) { var r = [], x = p % 3, y = Math.floor(p / 3); if (x > 0) r.push(p - 1); if (x < 2) r.push(p + 1); if (y > 0) r.push(p - 3); if (y < 2) r.push(p + 3); return r; }
+      function slide(pos, count) { var e = state.indexOf(8); if (nb(e).indexOf(pos) < 0) return false; state[e] = state[pos]; state[pos] = 8; if (count) { moves++; } return true; }
+      function shuffle() { var last = -1; for (var k = 0; k < 120; k++) { var e = state.indexOf(8), opts = nb(e).filter(function (p) { return p !== last; }); var pick = opts[Math.floor(Math.random() * opts.length)]; last = e; slide(pick, false); } if (solved()) return shuffle(); moves = 0; grid.classList.remove('is-solved'); note.textContent = 'Slide the tiles to put the two suns back together.'; draw(); }
+      grid.addEventListener('click', function (ev) { var b = ev.target.closest('.sf__tile'); if (!b || grid.classList.contains('is-solved')) return; var pos = state.indexOf(+b.dataset.t); if (slide(pos, true)) { draw(); if (solved()) { grid.classList.add('is-solved'); note.innerHTML = 'Solved in ' + moves + ' moves. Those are my two suns, summer and winter. <a href="/artwork/">See the artwork</a>.'; } } });
+      box.querySelector('[data-sf-shuffle]').addEventListener('click', shuffle);
+      shuffle();
+    })();
+  </script>
   <script is:inline>
     // Reveal: anything marked [data-reveal] arrives when it scrolls into view and leaves when it goes
     (function () {
