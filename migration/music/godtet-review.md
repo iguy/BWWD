@@ -25,7 +25,7 @@ status: "new"
 
 <section class="gt-intro">
 <div class="gt-intro__text">
-<div class="gt-status"><span>Review in progress</span> Listening now · full review and rating coming soon</div>
+<div class="gt-status"><span>Review in progress</span> Listening now · updated Sat 5 Dec 2026, 2 PM ET</div>
 <p class="gt-intro__lede">A Sydney band you can't file under one genre. I'm playing every GODTET album, scoring every track, and cutting it down to the ones that matter.</p>
 <ul class="gt-facts">
   <li><span>Sound</span>Jazz, beats, dub, ambient, orchestral</li>
@@ -33,7 +33,7 @@ status: "new"
   <li><span>On the playlist</span>Five records, 2017 to 2025</li>
   <li><span>Start with</span>"Godtet", my 9.8</li>
 </ul>
-<p>GODTET is on my playlist right now. I've loaded every album, from the self-titled debut in 2017 through <em>II</em>, <em>III</em>, <em>Suite</em> and this year's record with the Sydney Symphony Orchestra, and sorted it by key with Sort by Tune, the way I'd build a DJ set. Once the selection is final I may try Spotify's Mix for the transitions. I'm working my way through before I write the full review. This band has sat on my to-do list since 2024. Time to listen properly.</p>
+<p>GODTET is on my playlist right now. I've loaded every album, from the self-titled debut <a href="https://open.spotify.com/album/09VZWAXmXb3QmghmslhLBR"><em>Godtet</em></a> in 2017 through <a href="https://open.spotify.com/album/4sJkU42hL8LGeFiHmwOS6T"><em>II</em></a>, <a href="https://open.spotify.com/album/4wBRBbVgy4GIfl2TPwtFK3"><em>III</em></a>, <a href="https://open.spotify.com/album/5r4hIncpdqLihLyp1PlMqY"><em>Suite</em></a> and this year's <a href="https://open.spotify.com/album/6GlZFjbcRtT42ziA4W9efu">record with the Sydney Symphony Orchestra</a>, and sorted it by key with <a href="https://www.sortbytune.com/">Sort by Tune</a>, the way I'd build a DJ set. Once the selection is final I may try Spotify's Mix for the transitions. I'm working my way through before I write the full review. This band has sat on my to-do list since 2024. Time to listen properly.</p>
 </div>
 <div class="gt-intro__listen">
 <div class="gt-player is-short" id="listen">
@@ -164,11 +164,11 @@ status: "new"
   <li><a href="https://open.spotify.com/artist/43JlwunhXm1oqdKyOa2Z9Y">Hiatus Kaiyote</a>. Simon Mavin has played in the GODTET line-up.</li>
   <li><a href="https://open.spotify.com/artist/2hmDAP9qrP22L93Pbq7FWM">30/70</a>. The Melbourne collective Ziggy Zeitgeist comes from.</li>
   <li><a href="https://open.spotify.com/artist/3m2QbQV4vmNLDSCbQlBkJB">Novak Manojlovic</a>. GODTET's long-time collaborator, who composed and arranged the orchestra album, with <a href="https://open.spotify.com/artist/6urvbTw4Mi2tGEEyBVXgMo">the Sydney Symphony Orchestra</a> conducted by Nicholas Buc.</li>
-  <li><a href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9/discography">GODTET <em>+Strings</em> and <em>Meditations &amp; Suite</em></a>. Two records in the catalogue I haven't reached yet.</li>
+  <li><a href="https://open.spotify.com/album/5v8GIRAfDjq7cx4DLn7dXd">GODTET <em>+Strings</em></a> and <a href="https://open.spotify.com/album/3LAxsGfas2255H8irAvPHW"><em>Meditations</em></a>. Two records in the catalogue I haven't reached yet.</li>
 </ul>
 </div>
 <div>
-<h3>Listen and read more</h3>
+<h3>What I use</h3>
 <ul class="gt-links">
   <li><a href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9">GODTET on Spotify</a></li>
   <li><a href="https://godtet.bandcamp.com">GODTET on Bandcamp</a>: buy the records and vinyl direct</li>
@@ -271,7 +271,9 @@ status: "new"
 
 /* ===== wide, music-first layout ===== */
 body:has(.gt-intro) .article { max-width: 1180px; padding-inline: clamp(16px, 3vw, 32px); }
-.article > p, .article > h2, .article > h3, .article > .gt-count, .article > .gt-answer, .article > .gt-ask { max-width: 760px; }
+.article > p, .article > h2, .article > h3, .article > .gt-count, .article > .gt-answer { max-width: 760px; }
+body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; padding-inline: clamp(16px, 3vw, 32px); box-sizing: border-box; }
+.gt-ask { border-radius: 18px; }
 .gt-intro { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr); gap: clamp(1.6rem, 4vw, 4rem); align-items: start; margin: 0 0 2.6rem; }
 .gt-intro__lede { margin: .4rem 0 1.4rem; font-size: clamp(1.5rem, 2.6vw, 2.25rem); line-height: 1.15; font-weight: 800; letter-spacing: -.025em; }
 .gt-intro .gt-status { margin-bottom: 1.2rem; border-radius: 999px; border-width: 2px; display: inline-flex; }
