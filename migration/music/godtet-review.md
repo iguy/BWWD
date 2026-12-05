@@ -1113,6 +1113,8 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .gt-blue .gt-tags__keep b { color: #e59a3c; }
 .gt-blue .gt-tags__cut b { color: #e8664b; }
 .gt-blue .gt-tags b { font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; }
+.gt-who__vid { background: #c9d3d6 url("/media/music/godtet-review/gary-crossey-winter-sun-through-foggy-bare-trees-godtet-review.jpg") center / cover no-repeat !important; isolation: isolate; }
+.gt-who__vid video { mix-blend-mode: multiply !important; filter: saturate(0) contrast(2.2) brightness(1.45) !important; }
 </style>
 
 <script>
