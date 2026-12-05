@@ -592,9 +592,10 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
   };
   tracks.forEach((t) => { const c = el('circle', { cx: t.x, cy: t.y, r: 1.9, fill: '#2a2622', tabindex: 0, role: 'button', 'aria-label': t.name + ', ' + t.cam }); c.style.cursor = 'pointer'; c.addEventListener('mouseenter', () => select(t)); c.addEventListener('focus', () => select(t)); c.addEventListener('click', () => select(t)); t.dot = c; dots.append(c); });
   const callouts = el('g', { 'pointer-events': 'none' }); svg.append(callouts);
-  const tag = (t, text, dy) => { if (!t) return; const g = el('text', { x: t.x, y: t.y + dy, 'text-anchor': 'middle', 'font-size': 2.6, 'font-weight': 800, fill: '#a9503d', 'letter-spacing': .3 }); g.textContent = text; callouts.append(g); };
-  tag(byName['Cantus (Live)'], 'START', -3.6);
-  tag(byName['Godtet'], 'TOP TRACK 9.8', 4.8);
+  const out = (t, d) => { const vx = t.x - 50, vy = t.y - 50, len = Math.hypot(vx, vy) || 1; return [t.x + vx / len * d, t.y + vy / len * d]; };
+  const tag = (t, text, d, cls) => { if (!t) return; const [x, y] = out(t, d); const g = el('text', { x, y: y + 1, 'text-anchor': x > 54 ? 'start' : x < 46 ? 'end' : 'middle', 'font-size': 2.5, 'font-weight': 800, fill: '#a9503d', 'letter-spacing': .2 }); if (cls) g.setAttribute('class', cls); g.textContent = text; callouts.append(g); };
+  tag(byName['Cantus (Live)'], 'START', 4);
+  tag(byName['Godtet'], 'TOP TRACK 9.8', 11);
   box.querySelector('.gt-wheel__disc').append(svg);
   const score = box.querySelector('.gt-wheel__score b');
   const draw = (mode) => {
@@ -607,7 +608,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
       const cx = mx + (50 - mx) * pull, cy = my + (50 - my) * pull;
       const pe = el('path', { d: `M${a.x},${a.y} Q${cx},${cy} ${b.x},${b.y}`, fill: 'none', stroke: good ? '#44596f' : '#a9503d', 'stroke-width': good ? .9 : .6, 'stroke-dasharray': good ? '' : '1.4 1.2', opacity: good ? .85 : .7 });
       path.append(pe); segs.push({ a, b, good, el: pe });
-      if (mode === 'playlist' && a.name === 'Hi' && b.name === 'Mens Choir') { const lt = el('text', { class: 'clash', x: cx, y: cy - 1.5, 'text-anchor': 'middle', 'font-size': 2.6, 'font-weight': 800, fill: '#a9503d' }); lt.textContent = 'BIGGEST CLASH 4B → 10B'; callouts.append(lt); }
+      if (mode === 'playlist' && a.name === 'Hi' && b.name === 'Mens Choir') tag(b, 'CLASH: HI 4B → 10B', 11, 'clash');
     }
     o[0].dot.setAttribute('r', 2.8);
     tracks.forEach((t) => { if (t !== o[0]) t.dot.setAttribute('r', 1.9); });
