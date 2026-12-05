@@ -57,7 +57,7 @@ status: "new"
 </div>
 
 <h2>The test</h2>
-<p>This is the point of the post. What's the best way to listen to this band? I'm not guessing. I'm using tools to work out why I like what I like, and why I don't like what I don't.</p>
+<p>This post is about proving a method. Can tools help me find the best way to listen to a band I don't know, and work out why I like what I like, and why I don't like what I don't? I'm not guessing. Three playlists, measured the same way, and my ears get the final say.</p>
 <ol class="gt-steps">
   <li><b>Play the albums as released.</b> All five records in the band's own order, track to track. That's the baseline.</li>
   <li><b>Run the Sort by Tune report.</b> Key, tempo and energy for every track, so I can see where the flow holds and where it breaks.</li>
@@ -68,6 +68,32 @@ status: "new"
   <div><span>Sort by Tune, by key</span><b>31/41</b><em>smooth key changes</em></div>
   <div><span>Best key path</span><b>39/41</b><em>smooth key changes</em></div>
   <p>Played as released, only 22% of GODTET's track changes sit well together by key. Sorted by key, it's 95%. The albums are built to be played on their own, not as one long set, and that's what I'm testing.</p>
+</div>
+
+<h2>The proof: three playlists</h2>
+<div class="gt-proof">
+  <article class="gt-proof__card">
+    <span class="gt-proof__no">1</span>
+    <p class="gt-proof__state is-todo">Coming next</p>
+    <h3>The LP dump</h3>
+    <p>Every album as released, all 43 tracks, nothing cut. The baseline.</p>
+    <p class="gt-proof__stat"><b>9/41</b> smooth key changes</p>
+  </article>
+  <article class="gt-proof__card">
+    <span class="gt-proof__no">2</span>
+    <p class="gt-proof__state is-ready">Live now</p>
+    <h3>My key arrangement</h3>
+    <p>The same tracks sorted by key in Sort by Tune. This is the playlist on this page, and I'm cutting as I go.</p>
+    <p class="gt-proof__stat"><b>31/41</b> smooth key changes</p>
+    <a href="https://open.spotify.com/playlist/1odRZmkTcqoTLkwRCKvhJd">Open on Spotify →</a>
+  </article>
+  <article class="gt-proof__card">
+    <span class="gt-proof__no">3</span>
+    <p class="gt-proof__state is-todo">When I've finished cutting</p>
+    <h3>The final playlist</h3>
+    <p>Only what my ear wants to listen to, on the best key path. The one I hope I'll actually go back to.</p>
+    <p class="gt-proof__stat"><b>9/12</b> so far, from 13 keeps</p>
+  </article>
 </div>
 
 <h2>Where I've landed so far</h2>
@@ -333,6 +359,20 @@ status: "new"
 </div>
 
 <style>
+.gt-proof { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.2rem; margin: 1.2rem 0 3rem; }
+.gt-proof__card { position: relative; padding: 1.4rem 1.3rem 1.3rem; border-radius: 22px; background: #ddd2bd; box-shadow: 0 6px 18px -8px rgba(42,38,34,.35); }
+.gt-proof__card:nth-child(1) { background: #e3c99f; } .gt-proof__card:nth-child(3) { background: #c9d3d6; }
+.gt-proof__card:nth-child(2) { background: #2a2622; color: #ece4d3; transform: translateY(-10px); }
+.gt-proof__card:nth-child(2) a { color: #c79d4f; font-weight: 800; }
+.gt-proof__no { position: absolute; right: 1.1rem; top: .6rem; font-size: 3rem; font-weight: 800; opacity: .15; line-height: 1; }
+.gt-proof__card h3 { margin: .3rem 0 .5rem; font-size: 1.3rem; }
+.gt-proof__card p { margin: 0 0 .7rem; font-size: .95rem; }
+.gt-proof__state { display: inline-block; padding: .25rem .65rem; border-radius: 999px; font-size: .62rem !important; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.gt-proof__state.is-ready { background: #c79d4f; color: #2a2622; }
+.gt-proof__state.is-todo { background: rgba(42,38,34,.12); }
+.gt-proof__stat b { font-size: 1.6rem; font-weight: 800; letter-spacing: -.03em; margin-right: .3rem; }
+@media (max-width: 900px) { .gt-proof { grid-template-columns: 1fr; } .gt-proof__card:nth-child(2) { transform: none; } }
+
 .gt-band { margin: 0 !important; padding: clamp(2.2rem, 5vw, 3.8rem) clamp(16px, 4vw, 48px); box-sizing: border-box; }
 .gt-band + .gt-band { margin-top: 0 !important; }
 .gt-band__in { max-width: 1180px; margin: 0 auto; padding-inline: clamp(16px, 3vw, 32px); box-sizing: border-box; }
