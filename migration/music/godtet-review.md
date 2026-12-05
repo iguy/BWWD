@@ -101,7 +101,7 @@ status: "new"
     <p class="gt-proof__state is-todo">When I've finished cutting</p>
     <h3>The final playlist</h3>
     <p>Only what my ear wants to listen to, on the best key path. The one I hope I'll actually go back to.</p>
-    <p class="gt-proof__stat"><b>9/12</b> so far, from 13 keeps</p>
+    <p class="gt-proof__stat"><b>9/12</b> so far, from 11 keeps and 2 Laters</p>
   </article>
 </div>
 
@@ -156,7 +156,7 @@ status: "new"
 <h2>How a key mix works</h2>
 <div class="gt-lab__bubbles">
   <div class="gt-lab__bubble"><span class="gt-lab__icon">♪</span><h3>Every song has a home key</h3><p>Think of a key as a song's home colour. Songs in the same key, or a key next door, get along. DJs gave every key a number and a letter, 1A to 12B, and laid them out round a wheel like a clock. It's called the Camelot wheel.</p><p class="gt-lab__more">More: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a></p></div>
-  <div class="gt-lab__bubble"><span class="gt-lab__icon">◎</span><h3>Reading the wheel</h3><p>The big outside ring is the brighter, major keys (B). The small inside ring is the moodier, minor keys (A). Each dot on the wheel above is one GODTET track. Cantus (1B) starts us off, right at the top.</p></div>
+  <div class="gt-lab__bubble"><span class="gt-lab__icon">◎</span><h3>Reading the wheel</h3><p>The big outside ring is the brighter, major keys (B). The small inside ring is the moodier, minor keys (A). Each dot on the wheel above is one GODTET track. Played as released, Arp (10A) starts us off. In my key arrangement it's Cantus (1B), right at the top.</p></div>
   <div class="gt-lab__bubble"><span class="gt-lab__icon">⇄</span><h3>Moves that work, and one that doesn't</h3><p>Stay on the same number. Step one number round the clock. Or hop straight in or out between the rings. Moon (3B) into Hi (4B): friends. Hi (4B) into Mens Choir (10B): right across the wheel, and they clash.</p></div>
 </div>
 </div>
@@ -813,7 +813,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
     tracks.forEach((t) => { if (t !== o[0]) t.dot.setAttribute('r', 1.9); });
     score.textContent = ok + '/' + (o.length - 1);
     const left = o.length - 1 - ok; const lf = box.querySelector('.gt-wheel__left'); if (lf) lf.textContent = left ? left + ' red to fix' : 'no clashes';
-    const why = { lp: 'The five records in the band\'s own order. Lots of red: the albums aren\'t built to flow into each other, and often not track to track either.', sbt: 'Sort by Tune\'s key sort. Most of the red is gone in one click.', key: 'The best key path: start on Cantus and always take the safest next step. Almost no red. This is where the final mix is heading.', tempo: 'Slowest to fastest. The speed barely changes, but look at the red: matching tempo throws the keys all over the wheel.', final: 'Only the tracks I keep (and the Laters), on the best key path. This is the playlist taking shape.' };
+    const why0 = 0; const why = { lp: 'The five records in the band\'s own order. Lots of red: the albums aren\'t built to flow into each other, and often not track to track either.', sbt: 'Sort by Tune\'s key sort. Most of the red is gone in one click.', key: 'The best key path: start on Cantus and always take the safest next step. Almost no red. This is where the final mix is heading.', tempo: 'Slowest to fastest. The speed barely changes, but look at the red: matching tempo throws the keys all over the wheel.', final: 'Only the tracks I keep (and the Laters), on the best key path. This is the playlist taking shape.' };
     const jb = Math.round(o.slice(1).reduce((n, t, k) => n + Math.abs(t.bpm - o[k].bpm), 0) / (o.length - 1)), je = Math.round(o.slice(1).reduce((n, t, k) => n + Math.abs(t.energy - o[k].energy), 0) / (o.length - 1));
     let whyEl = box.querySelector('.gt-wheel__why'); if (!whyEl) { whyEl = document.createElement('p'); whyEl.className = 'gt-wheel__why'; box.append(whyEl); }
     whyEl.textContent = why[mode] + ' Average jump: ' + jb + ' bpm, ' + je + ' energy points.';
