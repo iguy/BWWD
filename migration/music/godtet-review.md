@@ -321,12 +321,12 @@ status: "new"
 <div class="gt-band__in">
 <h2>Where to listen to GODTET and read more</h2>
 <ul class="gt-links">
-  <li><a href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9">GODTET on Spotify</a></li>
-  <li><a href="https://godtet.bandcamp.com">GODTET on Bandcamp</a>: buy the records and vinyl direct</li>
-  <li><a href="https://lasape.kudosrecords.co.uk/release/sape031/godtet-the-sydney-symphony-orchestra-feat-the-sydney-symphony-orchestra-novak-manojlovic">La Sape Records</a>: the label, and the orchestra album's release page</li>
-  <li><a href="https://www.nts.live/artists/83763-godtet">GODTET on NTS Radio</a>: the tracks DJs play most</li>
-  <li><a href="https://www.pbsfm.org.au/news/godtet-sydney-symphony-orchestra">PBS FM Feature Album</a>: GODTET + The Sydney Symphony Orchestra</li>
-  <li><a href="https://www.sortbytune.com/">Sort by Tune</a>: how I sequenced the playlist by key</li>
+  <li><a href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9">GODTET on Spotify</a><span>Every album, single and live record</span></li>
+  <li><a href="https://godtet.bandcamp.com">GODTET on Bandcamp</a><span>buy the records and vinyl direct</span></li>
+  <li><a href="https://lasape.kudosrecords.co.uk/release/sape031/godtet-the-sydney-symphony-orchestra-feat-the-sydney-symphony-orchestra-novak-manojlovic">La Sape Records</a><span>the label, and the orchestra album's release page</span></li>
+  <li><a href="https://www.nts.live/artists/83763-godtet">GODTET on NTS Radio</a><span>the tracks DJs play most</span></li>
+  <li><a href="https://www.pbsfm.org.au/news/godtet-sydney-symphony-orchestra">PBS FM Feature Album</a><span>GODTET + The Sydney Symphony Orchestra</span></li>
+  <li><a href="https://www.sortbytune.com/">Sort by Tune</a><span>how I sequenced the playlist by key</span></li>
 </ul>
 </div>
 </section>
@@ -394,6 +394,11 @@ status: "new"
 </div>
 
 <style>
+.gt-art { gap: 80px !important; }
+.article .gt-links > li a { display: block; font-weight: 800; }
+.gt-links li span { display: block; margin-top: .15rem; font-size: .92rem; color: #2a2622; }
+.article .gt-links > li { margin-bottom: 1rem; }
+
 .gt-sbt { max-width: none !important; display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 1fr); gap: 0; padding: 0 !important; overflow: hidden; margin-bottom: 1rem !important; }
 .gt-sbt p { margin: 0 !important; padding: 1.6rem 1.8rem; max-width: 36rem; }
 .gt-sbt__go { display: flex !important; align-items: center; justify-content: center; text-align: center; padding: 1.6rem !important; border-radius: 0 !important; font-size: 1.05rem !important; letter-spacing: .04em; transition: background .2s; }
