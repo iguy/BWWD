@@ -26,14 +26,16 @@ status: "new"
 <section class="gt-intro">
 <div class="gt-intro__text">
 <div class="gt-status"><span>Live test</span> Still cutting · updated Sat 5 Dec 2026, 2:45 PM ET</div>
-<p class="gt-intro__lede">Played as released, only 22% of GODTET's track changes fit together by key. Sorted by key, it's 95%. I ran all five records through Sort by Tune to find the best way to listen, and to see which measurable tags sit behind what my ear wants.</p>
+<p class="gt-intro__lede">This is how I listen to new music so it doesn't disappear.</p>
+<p>When I find a band, I don't just press play. I run it through a system: listen to everything, sort it, cut it down, and file it so I can find it again later. Records can get lost in the sorting too, but digital is worse. If it isn't organised, it's gone. This time the band is GODTET, an instrumental group from Sydney I'd never heard before.</p>
+<p>One thing I measure is key, the musical home note each song sits in. Played in the band's own album order, only 22% of the changes from one track to the next sit well together. Sorted by key, it's 95%. Here's how I got there, and what the numbers say about what my ear wants.</p>
 <ul class="gt-facts">
   <li><span>Sound</span>Jazz, beats, dub, ambient, orchestral</li>
   <li><span>From</span>Sydney, Australia</li>
   <li><span>On the playlist</span>Five records, 2017 to 2025</li>
   <li><span>Start with</span>"Godtet", my 9.8</li>
 </ul>
-<p>GODTET is on my playlist right now. I've loaded every album, from the self-titled debut <a href="https://open.spotify.com/album/09VZWAXmXb3QmghmslhLBR"><em>Godtet</em></a> in 2017 through <a href="https://open.spotify.com/album/4sJkU42hL8LGeFiHmwOS6T"><em>II</em></a>, <a href="https://open.spotify.com/album/4wBRBbVgy4GIfl2TPwtFK3"><em>III</em></a>, <a href="https://open.spotify.com/album/5r4hIncpdqLihLyp1PlMqY"><em>Suite</em></a> and this year's <a href="https://open.spotify.com/album/6GlZFjbcRtT42ziA4W9efu">record with the Sydney Symphony Orchestra</a>, and sorted it by key with <a href="https://www.sortbytune.com/">Sort by Tune</a>, the way I'd build a DJ set. I'm working my way through and cutting as I listen. It's a process. Sometimes it's the timing, the place or the company that changes how a track sounds, so knowing when to stop is the best judge.</p>
+<p>I've loaded every GODTET album, from the self-titled debut <a href="https://open.spotify.com/album/09VZWAXmXb3QmghmslhLBR"><em>Godtet</em></a> in 2017 through <a href="https://open.spotify.com/album/4sJkU42hL8LGeFiHmwOS6T"><em>II</em></a>, <a href="https://open.spotify.com/album/4wBRBbVgy4GIfl2TPwtFK3"><em>III</em></a>, <a href="https://open.spotify.com/album/5r4hIncpdqLihLyp1PlMqY"><em>Suite</em></a> and this year's <a href="https://open.spotify.com/album/6GlZFjbcRtT42ziA4W9efu">record with the Sydney Symphony Orchestra</a>, and sorted it by key with <a href="https://www.sortbytune.com/">Sort by Tune</a>, the way I'd build a DJ set. I'm working my way through and cutting as I listen. It's a process. Sometimes it's the timing, the place or the company that changes how a track sounds, so knowing when to stop is the best judge.</p>
 </div>
 <div class="gt-intro__listen">
 <div class="gt-player is-short" id="listen">
