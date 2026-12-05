@@ -141,11 +141,17 @@ status: "new"
   </div>
 </div>
 
-<div class="gt-faq">
-<details><summary>Key mixing, the short version</summary><p>I go by key. Every song has one, and DJs number them on something called the Camelot wheel, so you get codes like 8A or 3B instead of music theory. If the next track sits on the same code, one step round, or straight across to the other ring, it slides in like it was meant to be there. Jump to the far side of the wheel and something feels off, even when the tempo lines up, and most people couldn't tell you why. That's what I'm trying to avoid, so the whole thing plays like one long set rather than a pile of albums.</p><p>More: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a>.</p></details>
-<details><summary>Reading the wheel</summary><p>Outer ring is major keys, inner ring is minor. Each dot is a track. Cantus (Live) opens the playlist at 1B, top of the outer ring.</p></details>
-<details><summary>Moves that work, and one that doesn't</summary><p>Same number, one number either way, or straight across between the rings. Moon (3B) into Hi (4B) works. Hi (4B) into Mens Choir (10B) is a jump, and you can hear it.</p></details>
+<section class="gt-lab" data-gt-band>
+<div class="gt-lab__in">
+<p class="gt-lab__kicker">★ The science bit ★</p>
+<h2>How a key mix works</h2>
+<div class="gt-lab__bubbles">
+  <div class="gt-lab__bubble"><span class="gt-lab__icon">♪</span><h3>Every song has a home key</h3><p>Think of a key as a song's home colour. Songs in the same key, or a key next door, get along. DJs gave every key a number and a letter, 1A to 12B, and laid them out round a wheel like a clock. It's called the Camelot wheel.</p><p class="gt-lab__more">More: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a></p></div>
+  <div class="gt-lab__bubble"><span class="gt-lab__icon">◎</span><h3>Reading the wheel</h3><p>The big outside ring is the brighter, major keys (B). The small inside ring is the moodier, minor keys (A). Each dot on the wheel above is one GODTET track. Cantus (1B) starts us off, right at the top.</p></div>
+  <div class="gt-lab__bubble"><span class="gt-lab__icon">⇄</span><h3>Moves that work, and one that doesn't</h3><p>Stay on the same number. Step one number round the clock. Or hop straight in or out between the rings. Moon (3B) into Hi (4B): friends. Hi (4B) into Mens Choir (10B): right across the wheel, and they clash.</p></div>
 </div>
+</div>
+</section>
 
 <h2>How I sorted it</h2>
 <div class="gt-sbt">
@@ -359,6 +365,30 @@ status: "new"
 </div>
 
 <style>
+.gt-lab { position: relative; overflow: hidden; isolation: isolate; margin: 1rem 0 3rem !important; padding: clamp(3rem, 7vw, 5.5rem) clamp(16px, 4vw, 48px); box-sizing: border-box; background: #ddd2bd; }
+.gt-lab__bg { position: absolute; inset: -60px; z-index: -3; display: grid; grid-template-columns: 1fr 1fr; filter: blur(26px) sepia(.35) saturate(.8); opacity: .55; }
+.gt-lab__bg span { background-size: cover; background-position: center; }
+.gt-lab__orb { position: absolute; z-index: -2; border-radius: 50%; mix-blend-mode: multiply; opacity: .35; animation: gtDrift 60s ease-in-out infinite alternate; }
+.gt-lab__sym { position: absolute; z-index: -1; font-weight: 800; line-height: 1; color: #2a2622; opacity: .18; animation: gtFloat 40s ease-in-out infinite alternate; pointer-events: none; user-select: none; }
+@keyframes gtDrift { from { transform: translate(0, 0) scale(1); } to { transform: translate(6vw, -4vw) scale(1.15); } }
+@keyframes gtFloat { from { transform: translate(0, 0) rotate(0deg); } to { transform: translate(-3vw, 3vw) rotate(25deg); } }
+@media (prefers-reduced-motion: reduce) { .gt-lab__orb, .gt-lab__sym { animation: none; } }
+.gt-lab__in { position: relative; max-width: 1180px; margin: 0 auto; padding-inline: clamp(16px, 3vw, 32px); box-sizing: border-box; }
+.gt-lab__kicker { margin: 0 0 .4rem; font-size: .72rem; font-weight: 800; letter-spacing: .3em; text-transform: uppercase; color: #a9503d; }
+.gt-lab h2 { margin: 0 0 2rem; font-size: clamp(1.8rem, 4vw, 3rem); letter-spacing: -.03em; }
+.gt-lab__bubbles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.4vw, 2rem); align-items: start; }
+.gt-lab__bubble { position: relative; padding: 2.6rem 1.5rem 1.5rem; border-radius: 48% 52% 46% 54% / 18% 18% 14% 14%; background: #f6f1e7; border: 3px solid #2a2622; box-shadow: 8px 8px 0 #a9503d; }
+.gt-lab__bubble:nth-child(2) { margin-top: 2.4rem; box-shadow: 8px 8px 0 #44596f; }
+.gt-lab__bubble:nth-child(3) { margin-top: 1rem; box-shadow: 8px 8px 0 #c79d4f; }
+.gt-lab__bubble::after { content: ""; position: absolute; left: 22%; bottom: -18px; width: 26px; height: 26px; background: #f6f1e7; border-right: 3px solid #2a2622; border-bottom: 3px solid #2a2622; transform: rotate(45deg) skew(10deg, 10deg); }
+.gt-lab__icon { position: absolute; top: -26px; left: 1.2rem; width: 52px; height: 52px; display: grid; place-items: center; border-radius: 50%; background: #a9503d; color: #f6f1e7; font-size: 1.6rem; border: 3px solid #2a2622; }
+.gt-lab__bubble:nth-child(2) .gt-lab__icon { background: #44596f; }
+.gt-lab__bubble:nth-child(3) .gt-lab__icon { background: #c79d4f; color: #2a2622; }
+.gt-lab__bubble h3 { margin: 0 0 .6rem; font-size: 1.15rem; }
+.gt-lab__bubble p { margin: 0 0 .6rem; font-size: .96rem; line-height: 1.55; }
+.gt-lab__more { font-size: .82rem !important; }
+@media (max-width: 900px) { .gt-lab__bubbles { grid-template-columns: 1fr; } .gt-lab__bubble:nth-child(n) { margin-top: 1.6rem; } }
+
 .gt-proof { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.2rem; margin: 1.2rem 0 3rem; }
 .gt-proof__card { position: relative; padding: 1.4rem 1.3rem 1.3rem; border-radius: 22px; background: #ddd2bd; box-shadow: 0 6px 18px -8px rgba(42,38,34,.35); }
 .gt-proof__card:nth-child(1) { background: #e3c99f; } .gt-proof__card:nth-child(3) { background: #c9d3d6; }
@@ -654,6 +684,17 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 
 <script>
 (() => {
+  const lab = document.querySelector('.gt-lab'); const imgs = document.querySelectorAll('.gt-art img'); if (!lab) return;
+  const bg = document.createElement('div'); bg.className = 'gt-lab__bg'; bg.setAttribute('aria-hidden', 'true');
+  imgs.forEach((img) => { const sp = document.createElement('span'); sp.style.backgroundImage = 'url(' + (img.currentSrc || img.src) + ')'; bg.appendChild(sp); });
+  lab.prepend(bg);
+  const cols = ['#a9503d', '#44596f', '#c79d4f', '#5a534a'];
+  [[8, 12, 34], [70, 6, 26], [42, 60, 40], [86, 64, 22], [18, 78, 18]].forEach(([x, y, w], i) => { const o = document.createElement('span'); o.className = 'gt-lab__orb'; o.setAttribute('aria-hidden', 'true'); o.style.cssText = 'left:' + x + '%;top:' + y + '%;width:' + w + 'vw;height:' + w + 'vw;background:' + cols[i % 4] + ';animation-delay:-' + (i * 11) + 's'; lab.append(o); });
+  const syms = ['♪', '♫', '♩', '♬', '♭', '♯', '★', '✦', '⚛', '◎', '⇄', '↻', '△', '◐', '✶', '∿', '⊕', '☉', '♮', '𝄞'];
+  for (let i = 0; i < 46; i++) { const sp = document.createElement('span'); sp.className = 'gt-lab__sym'; sp.setAttribute('aria-hidden', 'true'); sp.textContent = syms[i % syms.length]; const size = 1 + ((i * 37) % 30) / 10; sp.style.cssText = 'left:' + ((i * 53) % 100) + '%;top:' + ((i * 29 + 7) % 100) + '%;font-size:' + size + 'rem;color:' + cols[i % 4] + ';animation-duration:' + (30 + (i % 7) * 6) + 's;animation-delay:-' + (i * 3) + 's'; lab.append(sp); }
+})();
+
+(() => {
   const hero = document.querySelector('.hero--sleeve'); const imgs = document.querySelectorAll('.gt-art img'); if (!hero || !imgs.length) return;
   const bg = document.createElement('div'); bg.className = 'gt-hero-bg'; bg.setAttribute('aria-hidden', 'true');
   imgs.forEach((img) => { const sp = document.createElement('span'); sp.style.backgroundImage = 'url(' + (img.currentSrc || img.src) + ')'; bg.appendChild(sp); });
@@ -760,7 +801,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
   const pill = (t) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'gt-pill'; b.textContent = t.cam; b.title = 'Show ' + t.name + ' on the wheel'; b.addEventListener('click', () => select(t, true)); return b; };
   document.querySelectorAll('.gt-log > li').forEach((li) => { const b = li.querySelector('b'); const t = b && byName[b.textContent.trim()]; if (t) b.before(pill(t)); });
   document.querySelectorAll('.gt-keys li, .gt-todo__list li').forEach((li) => { const b = li.querySelector('b'), c = li.querySelector('code'); const t = b && byName[b.textContent.trim()]; if (t && c) { const p = pill(t); c.replaceWith(p); } });
-  document.querySelectorAll('.gt-faq p').forEach((p) => { p.innerHTML = p.innerHTML.replace(/([A-Z][\w ]+?) \((\d{1,2}[AB])\)/g, (m, name, cam) => byName[name.trim()] ? name + ' <button type="button" class="gt-pill" data-n="' + name.trim() + '">' + cam + '</button>' : m); p.querySelectorAll('.gt-pill[data-n]').forEach((b) => b.addEventListener('click', () => select(byName[b.dataset.n], true))); });
+  document.querySelectorAll('.gt-lab__bubble p').forEach((p) => { p.innerHTML = p.innerHTML.replace(/([A-Z][\w ]+?) \((\d{1,2}[AB])\)/g, (m, name, cam) => byName[name.trim()] ? name + ' <button type="button" class="gt-pill" data-n="' + name.trim() + '">' + cam + '</button>' : m); p.querySelectorAll('.gt-pill[data-n]').forEach((b) => b.addEventListener('click', () => select(byName[b.dataset.n], true))); });
 })();
 
 (function(){
