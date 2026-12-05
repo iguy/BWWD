@@ -49,7 +49,35 @@ status: "new"
 <h2>Who GODTET are: Sydney's instrumental jazz band</h2>
 <p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
-<figure class="gt-who__img"><img src="./images/godtet-review/gary-crossey-walking-figure-sketch-godtet-review.jpg" alt="Pen and ink sketch of a tall cat-eared figure mid-stride, with walk-cycle frames below, from a 2011 sketchbook. Drawing by Gary Crossey" width="800" height="1075" loading="lazy" decoding="async"></figure>
+<figure class="gt-who__img gt-walk">
+<img class="gt-walk__sketch" src="./images/godtet-review/gary-crossey-walking-figure-sketch-godtet-review.jpg" alt="Pen and ink sketch of a tall cat-eared figure mid-stride, with walk-cycle frames below, from a 2011 sketchbook. Drawing by Gary Crossey" width="800" height="1074" loading="lazy" decoding="async">
+<svg class="gt-walk__svg" viewBox="0 0 400 500" role="img" aria-label="Animated walk cycle of the cat-eared figure from Gary Crossey's 2011 sketch, walking across the page">
+  <g class="gt-walk__lines" fill="none">
+    <path d="M60 0 L120 250" stroke="#2f47b0" stroke-width="2"/>
+    <path d="M330 120 L400 90" stroke="#2f47b0" stroke-width="2"/>
+    <path d="M150 40 A120 120 0 1 1 210 300" stroke="#8a6a9a" stroke-width="2" stroke-dasharray="1 3"/>
+    <path d="M0 418 L400 418" stroke="#2a2622" stroke-width="1.5" opacity=".5"/>
+    <g stroke="#2a2622" stroke-width="1.4" opacity=".55"><rect x="30" y="440" width="70" height="56"/><rect x="115" y="440" width="70" height="56"/><rect x="200" y="440" width="70" height="56"/><rect x="285" y="440" width="70" height="56"/></g>
+  </g>
+  <g class="gt-walk__cycle" stroke="#2a2622" stroke-width="2" fill="none" opacity=".6">
+    <g transform="translate(65 452)"><circle r="5"/><path d="M0 5 V24 M0 24 L-7 40 M0 24 L7 40 M0 12 L-6 22 M0 12 L6 22"/></g>
+    <g transform="translate(150 452)"><circle r="5"/><path d="M0 5 V24 M0 24 L-2 40 M0 24 L4 40 M0 12 L-2 23 M0 12 L3 23"/></g>
+    <g transform="translate(235 452)"><circle r="5"/><path d="M0 5 V24 M0 24 L4 40 M0 24 L-5 40 M0 12 L5 22 M0 12 L-5 22"/></g>
+    <g transform="translate(320 452)"><circle r="5"/><path d="M0 5 V24 M0 24 L0 40 M0 24 L1 40 M0 12 L0 23"/></g>
+  </g>
+  <g class="gt-walk__mover">
+    <g class="gt-walk__body">
+      <g class="gt-walk__leg gt-walk__leg--back"><path d="M0 0 L0 62" /><g class="gt-walk__shin"><path d="M0 62 L0 118"/><path class="foot" d="M-4 118 L18 118"/></g></g>
+      <g class="gt-walk__arm gt-walk__arm--back"><path d="M2 -118 L-2 -50"/></g>
+      <path class="gt-walk__torso" d="M-6 6 C-10 -40 -4 -90 4 -122 L12 -122 C10 -90 8 -40 8 6 Z"/>
+      <g class="gt-walk__head"><ellipse cx="14" cy="-150" rx="15" ry="20"/><path d="M2 -164 L4 -186 L13 -168 Z M18 -168 L28 -184 L27 -162 Z"/><path d="M10 -134 L8 -122 L16 -122 Z"/></g>
+      <g class="gt-walk__leg gt-walk__leg--front"><path d="M0 0 L0 62"/><g class="gt-walk__shin"><path d="M0 62 L0 118"/><path class="foot" d="M-4 118 L18 118"/></g></g>
+      <g class="gt-walk__arm gt-walk__arm--front"><path d="M4 -118 L2 -48"/></g>
+    </g>
+  </g>
+</svg>
+<figcaption>Walk cycle from a 2011 sketch by Gary Crossey</figcaption>
+</figure>
 </div>
 </section>
 
@@ -374,6 +402,34 @@ status: "new"
 </div>
 
 <style>
+.gt-walk { position: relative; }
+.gt-walk__sketch { position: absolute !important; inset: 0; opacity: .14; filter: grayscale(1); animation: none !important; }
+.gt-walk__svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.gt-walk figcaption { position: absolute; left: 12px; bottom: 10px; z-index: 2; font-size: .66rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #5a534a; background: rgba(246,241,231,.85); padding: .2rem .5rem; border-radius: 999px; }
+.gt-walk__body path, .gt-walk__body ellipse { fill: #2a2622; stroke: #2a2622; }
+.gt-walk__leg path, .gt-walk__arm path { fill: none !important; stroke-linecap: round; }
+.gt-walk__leg > path { stroke-width: 15; } .gt-walk__shin > path { stroke-width: 11; } .gt-walk__shin .foot { stroke-width: 9; }
+.gt-walk__arm path { stroke-width: 8; }
+.gt-walk__leg--back path, .gt-walk__arm--back path { stroke: #4a443d !important; }
+.gt-walk__mover { animation: gtCross 18s linear infinite; }
+.gt-walk__body { animation: gtBob 1.2s ease-in-out infinite; }
+.gt-walk__leg { transform-box: view-box; transform-origin: 0 0; }
+.gt-walk__leg--front { animation: gtLegA 1.2s ease-in-out infinite; }
+.gt-walk__leg--back { animation: gtLegB 1.2s ease-in-out infinite; }
+.gt-walk__shin { transform-box: view-box; transform-origin: 0 62px; }
+.gt-walk__leg--front .gt-walk__shin { animation: gtKneeA 1.2s ease-in-out infinite; }
+.gt-walk__leg--back .gt-walk__shin { animation: gtKneeB 1.2s ease-in-out infinite; }
+.gt-walk__arm { transform-box: view-box; transform-origin: 3px -118px; }
+.gt-walk__arm--front { animation: gtLegB 1.2s ease-in-out infinite; }
+.gt-walk__arm--back { animation: gtLegA 1.2s ease-in-out infinite; }
+@keyframes gtCross { from { transform: translate(-60px, 300px); } to { transform: translate(460px, 300px); } }
+@keyframes gtBob { 0%, 50%, 100% { transform: translateY(0); } 25%, 75% { transform: translateY(-5px); } }
+@keyframes gtLegA { 0%, 100% { transform: rotate(24deg); } 50% { transform: rotate(-22deg); } }
+@keyframes gtLegB { 0%, 100% { transform: rotate(-22deg); } 50% { transform: rotate(24deg); } }
+@keyframes gtKneeA { 0%, 100% { transform: rotate(0deg); } 25% { transform: rotate(-4deg); } 75% { transform: rotate(38deg); } }
+@keyframes gtKneeB { 0%, 100% { transform: rotate(0deg); } 25% { transform: rotate(38deg); } 75% { transform: rotate(-4deg); } }
+@media (prefers-reduced-motion: reduce) { .gt-walk__mover, .gt-walk__body, .gt-walk__leg, .gt-walk__shin, .gt-walk__arm { animation: none !important; } .gt-walk__mover { transform: translate(200px, 300px); } }
+
 .gt-how { margin: 0 0 3rem !important; padding: clamp(3rem, 7vw, 5rem) clamp(16px, 4vw, 48px); background: #a9503d; color: #ece4d3; box-sizing: border-box; }
 .gt-how__in { max-width: 36rem; margin: 0 auto; text-align: left; }
 .gt-how h2 { color: #ece4d3; margin-top: 0; }

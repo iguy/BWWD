@@ -47,5 +47,12 @@
     "date": "2022-09-01",
     "oldPath": "/contact/",
     "images": 4
+  },
+  {
+    "slug": "artwork",
+    "title": "Artwork and Resources",
+    "date": "2026-12-05",
+    "oldPath": "/artwork/",
+    "images": 4
   }
 ]
