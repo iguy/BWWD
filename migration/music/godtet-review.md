@@ -1048,6 +1048,9 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .gt-test .gt-verdict div:nth-child(2) b { color: #e59a3c; }
 .gt-test .gt-verdict div:nth-child(3) b { color: #f6cf73; }
 .gt-test .gt-verdict p { color: #ece4d3; }
+.gt-art { display: block !important; min-height: clamp(260px, 32vw, 420px); }
+.gt-art img { display: none !important; }
+.gt-art__walk { height: 96% !important; }
 </style>
 
 <script>
