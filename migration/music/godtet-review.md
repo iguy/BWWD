@@ -37,65 +37,7 @@ status: "new"
 <p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
 
-<h2>Where GODTET sits</h2>
-
-<p>I've loved Every Noise at Once for years: <a href="/every-music-style/">I wrote about it here</a>. It fixed a problem I still have. A band name on its own tells me nothing. I want to see where a band lives: who's next door, who's down the road, who they'd share a bill with.</p>
-
-<p>So here's GODTET's patch of that landscape. They live with the Australian jazz and beats crowd. Up top are the London players and the cinematic library jazz. Down the right are the beat tapes and the Berlin crowd. Spotify's two closest matches, Aver and Move 78, are both from Berlin, which I didn't see coming. Find GODTET, then look around. Every name plays on Spotify.</p>
-
-<div class="gt-map" data-gt-map>
-  <div class="gt-map__field">
-    <span class="gt-map__axis gt-map__axis--top">atmospheric</span>
-    <span class="gt-map__axis gt-map__axis--bottom">bouncier</span>
-    <span class="gt-map__axis gt-map__axis--left">acoustic</span>
-    <span class="gt-map__axis gt-map__axis--right">electronic</span>
-    <span class="gt-map__region gt-map__region--r1" data-x="4" data-y="6" data-w="40" data-h="38"><em data-lx="27" data-ly="23">Cinematic &amp; library jazz</em></span>
-    <span class="gt-map__region gt-map__region--r2" data-x="56" data-y="6" data-w="40" data-h="44"><em data-lx="80" data-ly="3">London jazz scene</em></span>
-    <span class="gt-map__region gt-map__region--r3" data-x="8" data-y="50" data-w="46" data-h="44"><em data-lx="10" data-ly="62">Australian jazz &amp; beats</em></span>
-    <span class="gt-map__region gt-map__region--r4" data-x="50" data-y="64" data-w="20" data-h="30"><em data-lx="61" data-ly="79">Beat tapes</em></span>
-    <span class="gt-map__region gt-map__region--r5" data-x="70" data-y="52" data-w="30" data-h="46"><em data-lx="87" data-ly="96">European jazz &amp; groove</em></span>
-    <ul class="gt-map__nodes">
-      <li data-x="30" data-y="66"><a class="gt-n gt-n--core" href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9" data-blurb="The band. Sydney, on La Sape Records. Every live set is different.">GODTET</a></li>
-      <li data-x="20" data-y="76"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL" data-blurb="Dave Rodriguez's own beat-maker name. GODTET started when he took his production back to a live band.">Godriguez</a></li>
-      <li data-x="14" data-y="88"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/7fw0E8WHdG3r9SuPBcGmWk" data-blurb="Godriguez produced Sampa the Great's 2015 debut, The Great Mixtape.">Sampa the Great</a></li>
-      <li data-x="40" data-y="86"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/43JlwunhXm1oqdKyOa2Z9Y" data-blurb="Melbourne band. Simon Mavin of Hiatus Kaiyote played on II.">Hiatus Kaiyote</a></li>
-      <li data-x="46" data-y="74"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/2hmDAP9qrP22L93Pbq7FWM" data-blurb="Melbourne collective. Ziggy Zeitgeist played on II.">30/70</a></li>
-      <li data-x="22" data-y="40"><a class="gt-n gt-n--family" href="https://open.spotify.com/album/6GlZFjbcRtT42ziA4W9efu" data-blurb="The live album together: recorded at the Sydney Opera House in May 2024, out November 2025. It pulls GODTET up into the cinematic corner.">Sydney Symphony Orchestra</a></li>
-      <li data-x="80" data-y="72"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/3gmX5TSkgW4iu2dm71QzWr" data-blurb="Spotify related artist #2. Berlin band: improvised jazz cut up like hip hop, led by Aver.">Move 78</a></li>
-      <li data-x="76" data-y="60"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/0lBiVIJxGVqGyNkfjGuZKi" data-blurb="Spotify related artist #1, the closest match. Berlin producer behind Move 78.">Aver</a></li>
-      <li data-x="12" data-y="16"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/2fQf2M7SkTwCv2MOEIP2Ly" data-blurb="Spotify related artist #14.">Sven Wunder</a></li>
-      <li data-x="30" data-y="12"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/6eWBxi3noFhe59k8qdPbzG" data-blurb="Spotify related artist #21.">Andrew Wasylyk</a></li>
-      <li data-x="16" data-y="30"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/2kjrM4RpZVRBHy3hjgJCr7" data-blurb="Spotify related artist #5.">Felbm</a></li>
-      <li data-x="60" data-y="42"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/7K64vyGna9ILfEEWnLKFEV" data-blurb="Spotify related artist #8. Sits on the edge of the London scene, closest to GODTET.">Hector Plimmer</a></li>
-      <li data-x="70" data-y="14"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/5mUcc8OOP4RuzrupeGYwW5" data-blurb="Spotify related artist #16.">Joe Armon-Jones</a></li>
-      <li data-x="86" data-y="20"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/1BY3jPCSTYtgNJoqSnxt3f" data-blurb="Spotify related artist #15.">Maxwell Owin</a></li>
-      <li data-x="66" data-y="28"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/14oHFzpCSWX1koQIlZbjFU" data-blurb="Spotify related artist #19.">Ebi Soda</a></li>
-      <li data-x="84" data-y="34"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/5D1w6T6H7pnRDQZIrhwlxo" data-blurb="Spotify related artist #23.">Tenderlonious</a></li>
-      <li data-x="62" data-y="10"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/20HVrU8f5rcNg2aZkMiSP0" data-blurb="Spotify related artist #24.">Greg Foat</a></li>
-      <li data-x="78" data-y="44"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/5qRtt9DQNy64ig66kCWFjX" data-blurb="Spotify related artist #18.">Robohands</a></li>
-      <li data-x="90" data-y="9"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/0q4P4opctE6mHRUnm9PHD8" data-blurb="Spotify related artist #17.">Azamiah</a></li>
-      <li data-x="62" data-y="72"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/1Sayx62gnPCTawjndMhbnb" data-blurb="Spotify related artist #11.">40 Winks</a></li>
-      <li data-x="63" data-y="86"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/21hln04kMnbpNlZHQfEu76" data-blurb="Spotify related artist.">Don Leisure</a></li>
-      <li data-x="92" data-y="62"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/3JJR0ExBP5G8uyhcViM14W" data-blurb="Spotify related artist #3.">Gianni Brezzo</a></li>
-      <li data-x="92" data-y="80"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/4EmIrTN6q1uhLRL8hmhuHF" data-blurb="Spotify related artist #20.">Web Web</a></li>
-      <li data-x="82" data-y="88"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/7iKleRyjLc8sVDN551vyiX" data-blurb="Spotify related artist #22.">L&#39;Eclair</a></li>
-    </ul>
-  </div>
-  <aside class="gt-map__info" aria-live="polite">
-    <p class="gt-map__kicker">Hover or tap a name</p>
-    <p class="gt-map__name">GODTET</p>
-    <p class="gt-map__desc">Every name opens on Spotify. The shaded areas are the scenes; the lines show where GODTET reaches into each one. Hover or tap a name to see why.</p>
-    <ul class="gt-map__key">
-      <li><i class="k-core"></i>The band</li>
-      <li><i class="k-alike"></i>Spotify related artists</li>
-      <li><i class="k-family"></i>Side projects &amp; family</li>
-      <li><b class="l-alike"></b>Fans also play</li>
-      <li><b class="l-family"></b>Played or produced together</li>
-    </ul>
-  </aside>
-</div>
-
-<h3>Key check</h3>
+<h2>Key check</h2>
 <p>I sorted the playlist by key with <a href="https://www.sortbytune.com/">Sort by Tune</a>, a quick way to organise a playlist by key, energy or tempo. Below, every track on the playlist sits on the Camelot wheel, and the line follows the playing order. Switch between orders to hear the difference on paper: the blue steps flow, the red ones clash.</p>
 <div class="gt-wheel" data-gt-wheel>
   <div class="gt-wheel__modes" role="tablist" aria-label="Order the playlist by">
@@ -220,6 +162,64 @@ status: "new"
   <li><a href="https://www.pbsfm.org.au/news/godtet-sydney-symphony-orchestra">PBS FM Feature Album</a>: GODTET + The Sydney Symphony Orchestra</li>
   <li><a href="https://www.sortbytune.com/">Sort by Tune</a>: how I sequenced the playlist by key</li>
 </ul>
+
+<h2>Where GODTET sits</h2>
+
+<p>I've loved Every Noise at Once for years: <a href="/every-music-style/">I wrote about it here</a>. It fixed a problem I still have. A band name on its own tells me nothing. I want to see where a band lives: who's next door, who's down the road, who they'd share a bill with.</p>
+
+<p>So here's GODTET's patch of that landscape. They live with the Australian jazz and beats crowd. Up top are the London players and the cinematic library jazz. Down the right are the beat tapes and the Berlin crowd. Spotify's two closest matches, Aver and Move 78, are both from Berlin, which I didn't see coming. Find GODTET, then look around. Every name plays on Spotify.</p>
+
+<div class="gt-map" data-gt-map>
+  <div class="gt-map__field">
+    <span class="gt-map__axis gt-map__axis--top">atmospheric</span>
+    <span class="gt-map__axis gt-map__axis--bottom">bouncier</span>
+    <span class="gt-map__axis gt-map__axis--left">acoustic</span>
+    <span class="gt-map__axis gt-map__axis--right">electronic</span>
+    <span class="gt-map__region gt-map__region--r1" data-x="4" data-y="6" data-w="40" data-h="38"><em data-lx="27" data-ly="23">Cinematic &amp; library jazz</em></span>
+    <span class="gt-map__region gt-map__region--r2" data-x="56" data-y="6" data-w="40" data-h="44"><em data-lx="80" data-ly="3">London jazz scene</em></span>
+    <span class="gt-map__region gt-map__region--r3" data-x="8" data-y="50" data-w="46" data-h="44"><em data-lx="10" data-ly="62">Australian jazz &amp; beats</em></span>
+    <span class="gt-map__region gt-map__region--r4" data-x="50" data-y="64" data-w="20" data-h="30"><em data-lx="61" data-ly="79">Beat tapes</em></span>
+    <span class="gt-map__region gt-map__region--r5" data-x="70" data-y="52" data-w="30" data-h="46"><em data-lx="87" data-ly="96">European jazz &amp; groove</em></span>
+    <ul class="gt-map__nodes">
+      <li data-x="30" data-y="66"><a class="gt-n gt-n--core" href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9" data-blurb="The band. Sydney, on La Sape Records. Every live set is different.">GODTET</a></li>
+      <li data-x="20" data-y="76"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL" data-blurb="Dave Rodriguez's own beat-maker name. GODTET started when he took his production back to a live band.">Godriguez</a></li>
+      <li data-x="14" data-y="88"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/7fw0E8WHdG3r9SuPBcGmWk" data-blurb="Godriguez produced Sampa the Great's 2015 debut, The Great Mixtape.">Sampa the Great</a></li>
+      <li data-x="40" data-y="86"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/43JlwunhXm1oqdKyOa2Z9Y" data-blurb="Melbourne band. Simon Mavin of Hiatus Kaiyote played on II.">Hiatus Kaiyote</a></li>
+      <li data-x="46" data-y="74"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/2hmDAP9qrP22L93Pbq7FWM" data-blurb="Melbourne collective. Ziggy Zeitgeist played on II.">30/70</a></li>
+      <li data-x="22" data-y="40"><a class="gt-n gt-n--family" href="https://open.spotify.com/album/6GlZFjbcRtT42ziA4W9efu" data-blurb="The live album together: recorded at the Sydney Opera House in May 2024, out November 2025. It pulls GODTET up into the cinematic corner.">Sydney Symphony Orchestra</a></li>
+      <li data-x="80" data-y="72"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/3gmX5TSkgW4iu2dm71QzWr" data-blurb="Spotify related artist #2. Berlin band: improvised jazz cut up like hip hop, led by Aver.">Move 78</a></li>
+      <li data-x="76" data-y="60"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/0lBiVIJxGVqGyNkfjGuZKi" data-blurb="Spotify related artist #1, the closest match. Berlin producer behind Move 78.">Aver</a></li>
+      <li data-x="12" data-y="16"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/2fQf2M7SkTwCv2MOEIP2Ly" data-blurb="Spotify related artist #14.">Sven Wunder</a></li>
+      <li data-x="30" data-y="12"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/6eWBxi3noFhe59k8qdPbzG" data-blurb="Spotify related artist #21.">Andrew Wasylyk</a></li>
+      <li data-x="16" data-y="30"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/2kjrM4RpZVRBHy3hjgJCr7" data-blurb="Spotify related artist #5.">Felbm</a></li>
+      <li data-x="60" data-y="42"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/7K64vyGna9ILfEEWnLKFEV" data-blurb="Spotify related artist #8. Sits on the edge of the London scene, closest to GODTET.">Hector Plimmer</a></li>
+      <li data-x="70" data-y="14"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/5mUcc8OOP4RuzrupeGYwW5" data-blurb="Spotify related artist #16.">Joe Armon-Jones</a></li>
+      <li data-x="86" data-y="20"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/1BY3jPCSTYtgNJoqSnxt3f" data-blurb="Spotify related artist #15.">Maxwell Owin</a></li>
+      <li data-x="66" data-y="28"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/14oHFzpCSWX1koQIlZbjFU" data-blurb="Spotify related artist #19.">Ebi Soda</a></li>
+      <li data-x="84" data-y="34"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/5D1w6T6H7pnRDQZIrhwlxo" data-blurb="Spotify related artist #23.">Tenderlonious</a></li>
+      <li data-x="62" data-y="10"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/20HVrU8f5rcNg2aZkMiSP0" data-blurb="Spotify related artist #24.">Greg Foat</a></li>
+      <li data-x="78" data-y="44"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/5qRtt9DQNy64ig66kCWFjX" data-blurb="Spotify related artist #18.">Robohands</a></li>
+      <li data-x="90" data-y="9"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/0q4P4opctE6mHRUnm9PHD8" data-blurb="Spotify related artist #17.">Azamiah</a></li>
+      <li data-x="62" data-y="72"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/1Sayx62gnPCTawjndMhbnb" data-blurb="Spotify related artist #11.">40 Winks</a></li>
+      <li data-x="63" data-y="86"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/21hln04kMnbpNlZHQfEu76" data-blurb="Spotify related artist.">Don Leisure</a></li>
+      <li data-x="92" data-y="62"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/3JJR0ExBP5G8uyhcViM14W" data-blurb="Spotify related artist #3.">Gianni Brezzo</a></li>
+      <li data-x="92" data-y="80"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/4EmIrTN6q1uhLRL8hmhuHF" data-blurb="Spotify related artist #20.">Web Web</a></li>
+      <li data-x="82" data-y="88"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/7iKleRyjLc8sVDN551vyiX" data-blurb="Spotify related artist #22.">L&#39;Eclair</a></li>
+    </ul>
+  </div>
+  <aside class="gt-map__info" aria-live="polite">
+    <p class="gt-map__kicker">Hover or tap a name</p>
+    <p class="gt-map__name">GODTET</p>
+    <p class="gt-map__desc">Every name opens on Spotify. The shaded areas are the scenes; the lines show where GODTET reaches into each one. Hover or tap a name to see why.</p>
+    <ul class="gt-map__key">
+      <li><i class="k-core"></i>The band</li>
+      <li><i class="k-alike"></i>Spotify related artists</li>
+      <li><i class="k-family"></i>Side projects &amp; family</li>
+      <li><b class="l-alike"></b>Fans also play</li>
+      <li><b class="l-family"></b>Played or produced together</li>
+    </ul>
+  </aside>
+</div>
 
 <div class="gt-ask">
 <p><b>What have I missed?</b> If you know a GODTET side project, a live recording or a record I should hear before I write this up, <a href="/contact/">send it my way</a>.</p>
