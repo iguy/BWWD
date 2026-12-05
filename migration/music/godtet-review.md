@@ -394,6 +394,11 @@ status: "new"
 </div>
 
 <style>
+.gt-art__walk { position: absolute; z-index: 0; left: 0; right: 0; bottom: 0; height: 92%; display: flex; justify-content: space-around; align-items: flex-end; pointer-events: none; }
+.gt-art__walk video { height: 100%; width: auto; mix-blend-mode: multiply; filter: saturate(0) contrast(1.6) brightness(1.15); opacity: .38; }
+.gt-art__walk video:nth-child(even) { height: 78%; opacity: .26; }
+.gt-art img { z-index: 1; }
+
 /* one text rule for the whole page: about 12 words a line, left-aligned */
 .article > p, .gt-keyband__in > p, .gt-verdict p, .gt-who__text p, .gt-intro__text > p:not(.gt-intro__lede), .gt-lab__bubble p, .gt-band li { max-width: 36rem; text-align: left; }
 
@@ -1002,5 +1007,13 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
     a.addEventListener('focus', () => show(a));
   });
   field.addEventListener('mouseleave', () => { field.classList.remove('dim'); map.querySelectorAll('.gt-n.on').forEach((n) => n.classList.remove('on')); lines.forEach((l) => l.el.classList.remove('on')); });
+})();
+
+(() => {
+  const art = document.querySelector('.gt-art'); if (!art) return;
+  const strip = document.createElement('div'); strip.className = 'gt-art__walk'; strip.setAttribute('aria-hidden', 'true');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  [1, 3, 6, 8, 9, 2].forEach((n, i) => { const v = document.createElement('video'); v.src = '/media/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.poster = '/media/walk-cycles/gary-crossey-walk-cycle-0' + n + '.jpg'; v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = !still; v.setAttribute('preload', 'metadata'); v.addEventListener('loadedmetadata', () => { v.currentTime = (i * 0.7) % (v.duration || 5); }); strip.append(v); });
+  const bg = art.querySelector('.gt-art__bg'); bg ? bg.after(strip) : art.prepend(strip);
 })();
 </script>
