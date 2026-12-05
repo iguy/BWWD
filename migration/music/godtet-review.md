@@ -7,7 +7,7 @@ oldPath: "/godtet-review/"
 pubDate: "2026-12-05"
 description: "GODTET is on my playlist right now: every album, from the 2017 debut to the 2025 record with the Sydney Symphony Orchestra, sequenced as a Spotify Mix. Here's the listening map while I write the full review."
 cover: "./images/godtet-review/gary-crossey-summer-winter-forest-sun-pair-cover-godtet-review.jpg"
-coverAlt: "Two forest photographs by Gary Crossey: summer sunrise bursting through a green canopy, and winter sun through foggy bare trees"
+coverAlt: "Two forest suns side by side: a summer sunburst through green leaves and a winter sun through foggy bare trees. Photography by Gary Crossey"
 categories: ["Music Discovery & Reviews"]
 tags: ["GODTET", "Godriguez", "Australian jazz", "Sydney Symphony Orchestra", "La Sape Records"]
 wpId: 900001
@@ -18,7 +18,7 @@ status: "new"
 
 <p>GODTET is on my playlist right now. I've loaded every album, from the self-titled debut in 2017 through <em>II</em>, <em>III</em>, <em>Suite</em> and this year's record with the Sydney Symphony Orchestra, and sequenced it with Spotify's Mix by key and tempo, the way I'd build a DJ set. I'm working my way through before I write the full review. This band has sat on my to-do list since 2024. Time to listen properly.</p>
 
-<p align="center"><iframe loading="lazy" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1odRZmkTcqoTLkwRCKvhJd?utm_source=generator" width="100%" height="720" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="GODTET Review listening guide on Spotify"></iframe></p>
+<p align="center"><iframe loading="lazy" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1odRZmkTcqoTLkwRCKvhJd?utm_source=generator&theme=0" width="100%" height="452" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="GODTET Review listening guide on Spotify"></iframe></p>
 
 <div class="gt-answer">
 <p class="gt-answer__q">What kind of music is GODTET?</p>
@@ -105,7 +105,7 @@ status: "new"
 <p>I'm giving every track a listen, then cutting down to my essentials. The ones I like but cut will go on a second playlist, picked by hand, not a full LP dump.</p>
 
 <ul class="gt-log">
-  <li class="gt-log--keep"><span>Keep</span><b>Cantus (Live)</b> What an epic sound. I would completely cry hearing this live; that's what an orchestra and its control does. For the first two minutes it could belong in a Disney spell, then it lifts itself up with the drums and the rhythm. Even with the orchestra, GODTET's sound stays clear.</li>
+  <li class="gt-log--keep"><span>Keep</span><b>Cantus (Live)</b> What an epic sound. I would completely cry hearing this live; that's what an orchestra and its control does. For the first two minutes it could belong in a Disney spell, then it lifts itself up with the drums and the rhythm. Even with the orchestra, GODTET's sound stays clear. By the end it's a complete wash away from the opening, and I couldn't tell you how we got here. I love the crowd's short burst; it confirms everyone in the room went through the same thing. Interstellar movement.</li>
   <li class="gt-log--keep"><span>Keep</span><b>Film</b> Exciting. It has that film-score feel, and I love the wood in the percussion; it's warm. The piano is perfect. The bigger moments make it different: this is not spa background music or meditation. Then it stops dead, mid-beat. I'm still checking whether that's the record or the mix, but it felt a little unpolished on a track that had everything going for it. It stays.</li>
   <li class="gt-log--keep"><span>Keep</span><b>Ensueño</b> More energy. The percussion is the main character here, and I'm not sure I like it. GODTET's sound is so arranged it stays in its lane 99% of the time.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Maxlushcarlotta</b> I don't care for the opening.</li>
@@ -117,8 +117,8 @@ status: "new"
 </div>
 
 <figure class="gt-art">
-  <img src="./images/godtet-review/gary-crossey-summer-winter-forest-sun-pair-godtet-review.jpg" alt="Two forest photographs by Gary Crossey side by side: summer sun bursting through a green canopy on 12 July 2025, and winter sun through foggy bare trees on 9 November 2025" width="2400" height="1350"/>
-  <figcaption>The artwork: two mornings in the woods, one in July and one in November. Photography by <a href="https://photography.betterworldwithdesign.com/">Gary Crossey</a>.</figcaption>
+  <img src="./images/godtet-review/gary-crossey-summer-sunburst-through-forest-canopy-godtet-review.jpg" alt="Summer sunburst through a green forest canopy at sunrise, rays of light through the leaves. Photography by Gary Crossey" title="Summer sunburst through the forest canopy. Photography by Gary Crossey" width="1200" height="1200"/>
+  <img src="./images/godtet-review/gary-crossey-winter-sun-through-foggy-bare-trees-godtet-review.jpg" alt="Winter sun glowing through fog and bare trees in a misty forest morning. Photography by Gary Crossey" title="Winter sun through foggy bare trees. Photography by Gary Crossey" width="1200" height="1200"/>
 </figure>
 
 <h2>Side projects I'm checking out</h2>
@@ -190,9 +190,8 @@ status: "new"
 .gt-log--keep span { background: #44596f; } .gt-log--cut span { background: #a9503d; }
 .gt-log li b { margin-right: .4rem; }
 .gt-log--cut b { text-decoration: line-through; text-decoration-thickness: 2px; }
-.gt-art { margin: 2.6rem 0; }
-.gt-art img { display: block; width: 100%; height: auto; margin: 0 !important; border: 4px solid #2a2622 !important; }
-.gt-art figcaption { margin-top: .7rem; font-size: .9rem; color: #5a534a; }
+.gt-art { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin: 2.6rem 0; padding: 1.6rem; background: #ece4d3; }
+.gt-art img { display: block; width: 100%; height: auto; aspect-ratio: 1; margin: 0 !important; border: 0 !important; border-radius: 11%; }
 .gt-threads { margin: 1rem 0 2rem; padding: 0; list-style: none; border-top: 3px solid #2a2622; }
 .gt-threads li { margin: 0; padding: .8rem 0 .8rem 1.6rem !important; border-bottom: 1px solid #c9bea8; position: relative; line-height: 1.5; }
 .article .gt-threads > li::before { content: ""; position: absolute; left: 0; top: 1.15rem; width: .7rem; height: .7rem; border-radius: 0; background: #a9503d; }
