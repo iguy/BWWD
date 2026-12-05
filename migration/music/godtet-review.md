@@ -251,6 +251,10 @@ status: "new"
 </div>
 
 <style>
+.hero--sleeve .gt-hero-bg { position: absolute; inset: -60px; z-index: 0; display: grid; grid-template-columns: 1fr 1fr; filter: blur(30px) saturate(.9); opacity: .5; pointer-events: none; }
+.hero--sleeve .gt-hero-bg span { background-size: cover; background-position: center; }
+.hero--sleeve .hero__inner { position: relative; z-index: 1; }
+
 .gt-sofar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1.2rem 0 1.4rem; }
 .gt-sofar > div { padding: 1.1rem 1.2rem; border-radius: 18px; background: #ddd2bd; }
 .gt-sofar > div:nth-child(1) { background: #e3c99f; }
@@ -463,6 +467,13 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 </style>
 
 <script>
+(() => {
+  const hero = document.querySelector('.hero--sleeve'); const imgs = document.querySelectorAll('.gt-art img'); if (!hero || !imgs.length) return;
+  const bg = document.createElement('div'); bg.className = 'gt-hero-bg'; bg.setAttribute('aria-hidden', 'true');
+  imgs.forEach((img) => { const sp = document.createElement('span'); sp.style.backgroundImage = 'url(' + (img.currentSrc || img.src) + ')'; bg.appendChild(sp); });
+  hero.prepend(bg);
+})();
+
 (() => {
   const art = document.querySelector('.gt-art'); if (!art) return;
   const bg = document.createElement('div'); bg.className = 'gt-art__bg'; bg.setAttribute('aria-hidden', 'true');
