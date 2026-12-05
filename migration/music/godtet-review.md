@@ -430,6 +430,7 @@ status: "new"
 </figure>
 
 <section class="gt-band gt-band--warm" data-gt-band>
+<div class="gt-band__bg" aria-hidden="true"><img src="/media/music/godtet-review/gary-crossey-autumn-leaves-branches-drawing-godtet-review.jpg" alt="" loading="lazy"></div>
 <div class="gt-band__in">
 <h2>GODTET side projects and collaborators</h2>
 <ul class="gt-threads">
@@ -444,6 +445,7 @@ status: "new"
 </section>
 
 <section class="gt-band gt-band--cool" data-gt-band>
+<div class="gt-band__bg" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-autumn-leaves-drawing-pan-godtet-review.mp4" poster="/media/music/godtet-review/gary-crossey-autumn-leaf-canopy-drawing-godtet-review.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
 <div class="gt-band__in">
 <h2>Where to listen to GODTET and read more</h2>
 <ul class="gt-links">
@@ -992,6 +994,15 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .gt-proof__list li s[data-v="keep"] { background: #c79d4f; color: #2a2622; }
 .gt-proof__list li s[data-v="cut"] { background: #a9503d; color: #ece4d3; }
 .gt-proof__card:nth-child(2) .gt-proof__list li s[data-v="maybe"] { background: rgba(236,228,211,.18); }
+.gt-band { position: relative; overflow: hidden; isolation: isolate; }
+.gt-band__in { position: relative; z-index: 1; }
+.gt-band__bg { position: absolute; z-index: 0; top: 0; right: 0; bottom: 0; width: min(62%, 820px); mix-blend-mode: multiply; opacity: .4; pointer-events: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 45%); mask-image: linear-gradient(90deg, transparent, #000 45%); }
+.gt-band__bg img, .gt-band__bg video { width: 100%; height: 100%; object-fit: cover; display: block; margin: 0 !important; border-radius: 0 !important; box-shadow: none !important; max-width: none !important; }
+.gt-band--warm .gt-band__bg img { transform-origin: 70% 100%; animation: gtLeafSway 9s ease-in-out infinite alternate; filter: saturate(1.15); }
+.gt-band--cool .gt-band__bg { opacity: .38; }
+.gt-band--cool .gt-band__bg video { filter: hue-rotate(-8deg) saturate(1.1); }
+@keyframes gtLeafSway { from { transform: scale(1.06) rotate(-1.2deg); } to { transform: scale(1.1) rotate(1.2deg) translateX(-1.5%); } }
+@media (max-width: 760px) { .gt-band__bg { width: 100%; opacity: .25; } }
 </style>
 
 <script>

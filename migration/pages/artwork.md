@@ -38,6 +38,21 @@ status: "new"
 </figure>
 
 <figure class="aw-card">
+<a href="/godtet-review/"><img src="/media/music/godtet-review/gary-crossey-autumn-leaves-branches-drawing-godtet-review.jpg" alt="Ink and coloured pencil drawing of autumn leaves on curving black branches against a pale blue sky. Drawing by Gary Crossey" width="1307" height="1400" loading="lazy"></a>
+<figcaption><b>Autumn branches</b><span>Ink, coloured pencil and wash · February 2021</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
+</figure>
+
+<figure class="aw-card">
+<a href="/godtet-review/"><img src="/media/music/godtet-review/gary-crossey-autumn-leaf-canopy-drawing-godtet-review.jpg" alt="Ink and coloured pencil drawing of an arching branch full of orange and red leaves. Drawing by Gary Crossey" width="1400" height="1214" loading="lazy"></a>
+<figcaption><b>Autumn canopy</b><span>Ink, coloured pencil and wash · February 2021</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
+</figure>
+
+<figure class="aw-card">
+<video src="/media/music/godtet-review/walk-cycles/gary-crossey-autumn-leaves-drawing-pan-godtet-review.mp4" poster="/media/music/godtet-review/gary-crossey-autumn-leaf-canopy-drawing-godtet-review.jpg" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<figcaption><b>Autumn leaves, panned</b><span>Short film across the autumn drawings · February 2021</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
+</figure>
+
+<figure class="aw-card">
 <video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-01.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-01.jpg" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
 <figcaption><b>Walk cycle 01</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
 </figure>
