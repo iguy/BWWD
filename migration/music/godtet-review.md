@@ -306,7 +306,7 @@ status: "new"
 .gt-wheel__score b { display: block; font-size: clamp(1.8rem, 6vw, 3rem); font-weight: 800; letter-spacing: -.04em; line-height: 1; }
 .gt-wheel__score span { font-size: .62rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #5a534a; }
 .gt-wheel__now { position: absolute; left: 50%; bottom: -1.6rem; transform: translateX(-50%); margin: 0; white-space: nowrap; font-size: .82rem; font-weight: 600; color: #5a534a; }
-.gt-wheel .gt-bubble { grid-area: bubble; position: relative; top: auto; margin-left: -70px; z-index: 2; }
+.gt-wheel .gt-bubble { grid-area: bubble; position: relative; top: auto; align-self: end; margin: 0 0 1.5rem -28px; z-index: 2; }
 @media (max-width: 760px) { .gt-wheel { grid-template-columns: 1fr; grid-template-areas: "modes" "stage" "bubble"; } .gt-wheel .gt-bubble { margin: 2.6rem 0 0; } }
 .gt-wheel__why { grid-column: 1 / -1; margin: 2.4rem 0 0; max-width: 60ch; font-size: .98rem; }
 .gt-howto { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.8rem 0 0; }
@@ -358,7 +358,7 @@ status: "new"
 .gt-log li b { margin-right: .4rem; }
 .gt-log li i { display: inline-block; min-width: 2.2rem; margin-right: .5rem; padding: .05rem .35rem; border: 2px solid #2a2622; font-style: normal; font-weight: 800; font-size: .8rem; text-align: center; }
 .gt-log--cut b { text-decoration: line-through; text-decoration-thickness: 2px; }
-.gt-art { display: grid; grid-template-columns: repeat(2, minmax(0, 380px)); justify-content: center; align-items: center; gap: clamp(.8rem, 2vw, 1.4rem); width: 100vw; margin: 3rem 0 3rem calc(50% - 50vw); padding: clamp(1.6rem, 5vw, 3.6rem) 1rem; background: #ddd2bd; box-sizing: border-box; }
+.gt-art { display: grid; grid-template-columns: repeat(2, minmax(0, 380px)); justify-content: center; align-items: center; gap: clamp(.8rem, 2vw, 1.4rem); margin: 3rem 0; padding: clamp(1.6rem, 5vw, 3.6rem) 1rem; background: #ddd2bd; box-sizing: border-box; }
 .article .gt-art { max-width: none; }
 .gt-art img { display: block; width: 100%; height: auto; aspect-ratio: 1; margin: 0 !important; border: 0 !important; border-radius: 11%; }
 .gt-threads { margin: 1rem 0 2rem; padding: 0; list-style: none; border-top: 3px solid #2a2622; }
@@ -378,6 +378,12 @@ status: "new"
 </style>
 
 <script>
+(() => {
+  const art = document.querySelector('.gt-art'); if (!art) return;
+  const fit = () => { art.style.marginLeft = '0px'; art.style.width = ''; const left = art.getBoundingClientRect().left; const w = document.documentElement.clientWidth; art.style.marginLeft = (-left) + 'px'; art.style.width = w + 'px'; };
+  fit(); addEventListener('resize', fit);
+})();
+
 (() => {
   const box = document.querySelector('[data-gt-wheel]'); if (!box) return;
   const tracks = [...document.querySelectorAll('.gt-keys li[data-cam]')].map((li, i) => ({ i, cam: li.dataset.cam, n: parseInt(li.dataset.cam, 10), l: li.dataset.cam.slice(-1), bpm: Number(li.dataset.bpm), name: li.querySelector('b').textContent, meta: li.querySelector('em').textContent, album: li.querySelector('em').textContent.split(' · ')[0] }));
