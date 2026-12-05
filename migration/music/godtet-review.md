@@ -394,6 +394,10 @@ status: "new"
 </div>
 
 <style>
+.gt-walkers { margin-top: -3.4rem !important; padding-top: 0 !important; }
+.gt-walkers__row { padding: 0 !important; }
+.gt-walkers__one video, .gt-art__walk video, .gt-how__walk video, .gt-who__vid video { filter: saturate(0) contrast(1.8) brightness(1.3) !important; }
+
 .gt-art { gap: 80px !important; }
 .article .gt-links > li a { display: block; font-weight: 800; }
 .gt-links li span { display: block; margin-top: .15rem; font-size: .92rem; color: #2a2622; }
@@ -1033,5 +1037,11 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   [1, 3, 6, 8, 9, 2].forEach((n, i) => { const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.poster = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.jpg'; v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = !still; v.setAttribute('preload', 'metadata'); v.addEventListener('loadedmetadata', () => { v.currentTime = (i * 0.7) % (v.duration || 5); }); strip.append(v); });
   const bg = art.querySelector('.gt-art__bg'); bg ? bg.after(strip) : art.prepend(strip);
+})();
+
+(() => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const go = () => document.querySelectorAll('video').forEach((v) => { if (v.closest('.aw-card')) return; v.muted = true; v.loop = true; v.playsInline = true; const p = v.play(); if (p && p.catch) p.catch(() => {}); });
+  go(); setTimeout(go, 800); document.addEventListener('visibilitychange', go);
 })();
 </script>
