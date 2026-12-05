@@ -90,13 +90,29 @@ status: "new"
 </div>
 
 <h3>Tempo check</h3>
-<p>Spotify's tempo data for the tracks I've played most so far. This isn't background jazz.</p>
+<p>Spotify's tempo for 21 of the 42 tracks so far, slowest to fastest. From "Hi" at 64 bpm to "Morocco" at 189, this is not background jazz. I'll add the rest as I go.</p>
 <ul class="gt-bpm">
-  <li data-bpm="116"><b>Ensueño</b><span>116 bpm</span></li>
-  <li data-bpm="131"><b>Take Off</b><span>131 bpm</span></li>
-  <li data-bpm="140"><b>Arp</b><span>140 bpm</span></li>
-  <li data-bpm="162"><b>Godtet</b><span>162 bpm</span></li>
-  <li data-bpm="180"><b>Womens Choir</b><span>180 bpm</span></li>
+  <li data-bpm="64"><b>Hi</b><em>Godtet</em><span>64 bpm</span></li>
+  <li data-bpm="76"><b>Always Bright (Live)</b><em>+SSO</em><span>76 bpm</span></li>
+  <li data-bpm="77"><b>Mens Choir</b><em>Suite</em><span>77 bpm</span></li>
+  <li data-bpm="80"><b>Comedy</b><em>Godtet</em><span>80 bpm</span></li>
+  <li data-bpm="84"><b>Deluge</b><em>Godtet</em><span>84 bpm</span></li>
+  <li data-bpm="87"><b>New Sun (Live)</b><em>+SSO</em><span>87 bpm</span></li>
+  <li data-bpm="92"><b>Blown Bamboo Pipes</b><em>II</em><span>92 bpm</span></li>
+  <li data-bpm="92"><b>Enumerating</b><em>II</em><span>92 bpm</span></li>
+  <li data-bpm="110"><b>Cantus (Live)</b><em>+SSO</em><span>110 bpm</span></li>
+  <li data-bpm="114"><b>Bliss Angels (Live)</b><em>+SSO</em><span>114 bpm</span></li>
+  <li data-bpm="116"><b>Ensueño</b><em>Godtet</em><span>116 bpm</span></li>
+  <li data-bpm="116"><b>The Fall Line (Live)</b><em>+SSO</em><span>116 bpm</span></li>
+  <li data-bpm="131"><b>Take Off</b><em>Godtet</em><span>131 bpm</span></li>
+  <li data-bpm="140"><b>Arp</b><em>Godtet</em><span>140 bpm</span></li>
+  <li data-bpm="145"><b>Struck Bamboo Pipes No.2</b><em>Suite</em><span>145 bpm</span></li>
+  <li data-bpm="162"><b>Godtet</b><em>Godtet</em><span>162 bpm</span></li>
+  <li data-bpm="162"><b>Stepper (Live)</b><em>+SSO</em><span>162 bpm</span></li>
+  <li data-bpm="176"><b>Moon</b><em>III</em><span>176 bpm</span></li>
+  <li data-bpm="180"><b>Cactus Dance</b><em>III</em><span>180 bpm</span></li>
+  <li data-bpm="180"><b>Womens Choir</b><em>Suite</em><span>180 bpm</span></li>
+  <li data-bpm="189"><b>Morocco</b><em>Suite</em><span>189 bpm</span></li>
 </ul>
 
 
@@ -106,6 +122,7 @@ status: "new"
 
 <ul class="gt-log">
   <li class="gt-log--keep"><span>Keep</span><b>Cantus (Live)</b> What an epic sound. I would completely cry hearing this live; that's what an orchestra and its control does. For the first two minutes it could belong in a Disney spell, then it lifts itself up with the drums and the rhythm. Even with the orchestra, GODTET's sound stays clear. By the end it's a complete wash away from the opening, and I couldn't tell you how we got here. I love the crowd's short burst; it confirms everyone in the room went through the same thing. Interstellar movement.</li>
+  <li class="gt-log--keep"><span>Keep</span><b>Struck Bamboo Pipes No.2</b> The sounds are amazing. I like that its tempo sits above that spa-like sound I mostly don't get into. I want to listen to these tunes.</li>
   <li class="gt-log--keep"><span>Keep</span><b>Film</b> Exciting. It has that film-score feel, and I love the wood in the percussion; it's warm. The piano is perfect. The bigger moments make it different: this is not spa background music or meditation. Then it stops dead, mid-beat. I'm still checking whether that's the record or the mix, but it felt a little unpolished on a track that had everything going for it. It stays.</li>
   <li class="gt-log--keep"><span>Keep</span><b>Ensueño</b> More energy. The percussion is the main character here, and I'm not sure I like it. GODTET's sound is so arranged it stays in its lane 99% of the time.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Maxlushcarlotta</b> I don't care for the opening.</li>
@@ -178,6 +195,7 @@ status: "new"
 .gt-bpm i { position: absolute; inset: 0 auto 0 0; background: #c79d4f; opacity: .55; }
 .gt-bpm b, .gt-bpm span { position: relative; }
 .gt-bpm span { font-variant-numeric: tabular-nums; font-weight: 700; }
+.gt-bpm em { position: relative; margin-left: auto; margin-right: 1rem; font-style: normal; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #5a534a; }
 
 .gt-count { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem .7rem; margin: 1rem 0 1.2rem; padding: 1rem 1.2rem; background: #2a2622; color: #ece4d3; }
 .gt-count b { font-size: 2.6rem; font-weight: 900; line-height: 1; letter-spacing: -.03em; }
