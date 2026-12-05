@@ -33,7 +33,7 @@ status: "new"
   <li><span>On the playlist</span>Five records, 2017 to 2025</li>
   <li><span>Start with</span>"Godtet", my 9.8</li>
 </ul>
-<p>GODTET is on my playlist right now. I've loaded every album, from the self-titled debut <a href="https://open.spotify.com/album/09VZWAXmXb3QmghmslhLBR"><em>Godtet</em></a> in 2017 through <a href="https://open.spotify.com/album/4sJkU42hL8LGeFiHmwOS6T"><em>II</em></a>, <a href="https://open.spotify.com/album/4wBRBbVgy4GIfl2TPwtFK3"><em>III</em></a>, <a href="https://open.spotify.com/album/5r4hIncpdqLihLyp1PlMqY"><em>Suite</em></a> and this year's <a href="https://open.spotify.com/album/6GlZFjbcRtT42ziA4W9efu">record with the Sydney Symphony Orchestra</a>, and sorted it by key with <a href="https://www.sortbytune.com/">Sort by Tune</a>, the way I'd build a DJ set. I'm working my way through and cutting as I listen. It's a process. Sometimes it's the timing, the place or the company that changes how a track sounds, so knowing when to stop is the best judge. This band has sat on my to-do list since 2024. Time to listen properly.</p>
+<p>GODTET is on my playlist right now. I've loaded every album, from the self-titled debut <a href="https://open.spotify.com/album/09VZWAXmXb3QmghmslhLBR"><em>Godtet</em></a> in 2017 through <a href="https://open.spotify.com/album/4sJkU42hL8LGeFiHmwOS6T"><em>II</em></a>, <a href="https://open.spotify.com/album/4wBRBbVgy4GIfl2TPwtFK3"><em>III</em></a>, <a href="https://open.spotify.com/album/5r4hIncpdqLihLyp1PlMqY"><em>Suite</em></a> and this year's <a href="https://open.spotify.com/album/6GlZFjbcRtT42ziA4W9efu">record with the Sydney Symphony Orchestra</a>, and sorted it by key with <a href="https://www.sortbytune.com/">Sort by Tune</a>, the way I'd build a DJ set. I'm working my way through and cutting as I listen. It's a process. Sometimes it's the timing, the place or the company that changes how a track sounds, so knowing when to stop is the best judge.</p>
 </div>
 <div class="gt-intro__listen">
 <div class="gt-player is-short" id="listen">
@@ -48,12 +48,20 @@ status: "new"
 <p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
 
+<h2>How GODTET got here</h2>
+<div class="gt-story">
+<p>This band sat on my to-do list since 2024. Yes, I task myself with listening to music. A band name goes on the list, and then it sits there.</p>
+<p>The past few days I've been building my own to-do app. It pulls in my task lists from the apps I've used over the past few years, completed history and all, and it brings things back up. Tasks like "listen to this band". GODTET resurfaced this week, and here we are. I couldn't even tell you where the recommendation came from. I tried to work it out and came up empty. I hadn't heard a note of them since I added the name.</p>
+<p>That tells you where my ears are. This isn't my normal corner of music, and I like that. It's exploring. And when I explore, I use tools to help me take it in, connect it to what I already know, and pull out what I like and can actually use.</p>
+<p>That's what this post is really about. Can I build a playlist I can trust to deliver, and not just another playlist I never play? So I'm running two against each other: dump everything in, or pick the best and cut the rest, with the cuts saved for another time. We'll see which one I actually go back to.</p>
+</div>
+
 <h2>The test</h2>
 <p>This is the point of the post. What's the best way to listen to this band? I'm not guessing. I'm using tools to work out why I like what I like, and why I don't like what I don't.</p>
 <ol class="gt-steps">
   <li><b>Play the albums as released.</b> All five records in the band's own order, track to track. That's the baseline.</li>
   <li><b>Run the Sort by Tune report.</b> Key, tempo and energy for every track, so I can see where the flow holds and where it breaks.</li>
-  <li><b>Cut by what can be measured.</b> Keep, Later or Cut, then check the tags behind my choices.</li>
+  <li><b>Cut by what can be measured.</b> Keep, Later or Cut, then check the tags behind my choices. Then the real test: the everything playlist against the cut one.</li>
 </ol>
 <div class="gt-verdict">
   <div><span>Albums as released</span><b>9/41</b><em>smooth key changes</em></div>
@@ -322,6 +330,9 @@ status: "new"
 </div>
 
 <style>
+.gt-story { max-width: 760px; margin: 0 0 2.6rem; padding-left: 1.4rem; border-left: 4px solid #c79d4f; }
+.gt-story p:first-child { font-size: 1.2rem; font-weight: 700; line-height: 1.4; }
+
 .gt-steps { list-style: none; counter-reset: st; margin: 1.2rem 0 1.6rem; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; }
 .article .gt-steps > li { counter-increment: st; position: relative; margin: 0; padding: 2.6rem 1.1rem 1.1rem !important; border-radius: 18px; background: #ddd2bd; font-size: .95rem; line-height: 1.45; }
 .article .gt-steps > li::before { content: counter(st) !important; position: absolute; left: 1.1rem; top: .8rem; width: 1.5rem; height: 1.5rem; display: grid; place-items: center; border-radius: 50%; background: #2a2622; color: #ece4d3; font-weight: 800; font-size: .8rem; }
