@@ -105,6 +105,7 @@ status: "new"
 <p>I'm giving every track a listen, then cutting down to my essentials. The ones I like but cut will go on a second playlist, picked by hand, not a full LP dump.</p>
 
 <ul class="gt-log">
+  <li class="gt-log--keep"><span>Keep</span><b>Cantus (Live)</b> What an epic sound. I would completely cry hearing this live; that's what an orchestra and its control does. For the first two minutes it could belong in a Disney spell, then it lifts itself up with the drums and the rhythm. Even with the orchestra, GODTET's sound stays clear.</li>
   <li class="gt-log--keep"><span>Keep</span><b>Film</b> Exciting. It has that film-score feel, and I love the wood in the percussion; it's warm. The piano is perfect. The bigger moments make it different: this is not spa background music or meditation. Then it stops dead, mid-beat. I'm still checking whether that's the record or the mix, but it felt a little unpolished on a track that had everything going for it. It stays.</li>
   <li class="gt-log--keep"><span>Keep</span><b>Ensueño</b> More energy. The percussion is the main character here, and I'm not sure I like it. GODTET's sound is so arranged it stays in its lane 99% of the time.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Maxlushcarlotta</b> I don't care for the opening.</li>
