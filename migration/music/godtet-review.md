@@ -82,6 +82,8 @@ status: "new"
 </div>
 <section class="gt-charts" data-gt-band data-gt-charts>
 <div class="gt-charts__in">
+<h2>GODTET listening test results: key, tempo and energy compared</h2>
+<p class="gt-charts__lede">Five ways to order the same tracks, measured the same way. Albums as released is the baseline.</p>
   <figure class="gt-chart">
     <figcaption><b>Smooth key changes</b><span>Share of track changes that sit well by key. Higher is smoother.</span></figcaption>
     <ul>
@@ -989,6 +991,9 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .gt-band__in { position: relative; z-index: 1; }
 .gt-lab { overflow: hidden; isolation: isolate; }
 .gt-lab__in { z-index: 1; }
+.article .gt-charts h2 { grid-column: 1 / -1; margin: 0; color: #fff6e6; }
+.gt-charts h2::before { background: #ece4d3 !important; color: #a9503d !important; }
+.gt-charts__lede { grid-column: 1 / -1; margin: -.6rem 0 0 !important; max-width: 36rem; color: #ece4d3; }
 </style>
 
 <script>
