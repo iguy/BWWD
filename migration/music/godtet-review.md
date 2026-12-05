@@ -51,7 +51,6 @@ status: "new"
     <div class="gt-wheel__score"><b>–</b><span>smooth changes</span></div>
     <p class="gt-wheel__now">Hover a dot</p>
   </div>
-  <p class="gt-wheel__why" aria-live="polite"></p>
   <aside class="gt-bubble">
     <p class="gt-bubble__q">What is a key mix?</p>
     <p>Every song sits in a musical key. DJs give each key a code on the Camelot wheel, like 8A or 3B. Move to the same code, one step round the wheel, or straight in or out, and the change sounds like it belongs. Jump across the wheel and the notes clash, even when the tempo matches. That's why I sort by key first: the playlist plays like one long set instead of a pile of albums.</p>
@@ -361,7 +360,7 @@ status: "new"
 .gt-art { display: grid; grid-template-columns: repeat(2, minmax(0, 380px)); justify-content: center; align-items: center; gap: clamp(.8rem, 2vw, 1.4rem); margin: 3rem 0; padding: clamp(1.6rem, 5vw, 3.6rem) 1rem; background: #ddd2bd; box-sizing: border-box; }
 .article .gt-art { max-width: none; }
 .gt-art { position: relative; overflow: hidden; isolation: isolate; }
-.gt-art img { position: relative; z-index: 1; display: block; width: 100%; height: auto; aspect-ratio: 1; margin: 0 !important; border: 10px solid #f6f1e7 !important; border-radius: 11%; box-sizing: border-box; box-shadow: 0 10px 28px -10px rgba(42,38,34,.45); }
+.gt-art img { position: relative; z-index: 1; display: block; width: 100%; height: auto; aspect-ratio: 1; margin: 0 !important; border: 10px solid #f6f1e7 !important; border-color: #fdfbf6 #f3ede1 #e6dccb #f3ede1 !important; border-radius: 11%; box-sizing: border-box; box-shadow: inset 0 0 0 1px rgba(42,38,34,.08), 0 1px 0 #ddd2bd, 0 2px 0 #d3c7b0, 0 3px 0 #c9bca2, 0 16px 30px -12px rgba(42,38,34,.55); }
 .gt-art__bg { position: absolute; inset: -40px; z-index: 0; display: grid; grid-template-columns: 1fr 1fr; filter: blur(28px) saturate(.9); opacity: .55; }
 .gt-art__bg span { background-size: cover; background-position: center; }
 .gt-threads { margin: 1rem 0 2rem; padding: 0; list-style: none; border-top: 3px solid #2a2622; }
@@ -439,7 +438,8 @@ status: "new"
     tracks.forEach((t) => { if (t !== o[0]) t.dot.setAttribute('r', 1.9); });
     score.textContent = ok + '/' + (o.length - 1);
     const why = { playlist: 'My order, straight from Sort by Tune. Mostly blue, with a few red jumps I still need to fix.', key: 'The best key path: start on Cantus and always take the safest next step. Almost all blue. This is where the playlist is heading.', tempo: 'Slowest to fastest. It feels logical, but look at the red: matching speed throws the keys all over the wheel.', album: 'Album by album, the way the band released them. Good records, but as one long listen the keys jump about.' };
-    box.querySelector('.gt-wheel__why').textContent = why[mode];
+    let whyEl = box.querySelector('.gt-wheel__why'); if (!whyEl) { whyEl = document.createElement('p'); whyEl.className = 'gt-wheel__why'; box.append(whyEl); }
+    whyEl.textContent = why[mode];
     now.textContent = 'Starts with ' + o[0].name;
   };
   box.querySelectorAll('[data-mode]').forEach((b) => b.addEventListener('click', () => { box.querySelectorAll('[data-mode]').forEach((x) => x.setAttribute('aria-pressed', x === b)); draw(b.dataset.mode); }));
