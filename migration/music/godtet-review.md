@@ -39,7 +39,7 @@ status: "new"
 
 <h2>Where GODTET sits</h2>
 
-<p>I've loved Every Noise at Once for years: <a href="/every-music-style/">I wrote about it here</a>. Spotify's genre map spread every style out on one page. GODTET doesn't really have a genre, so I mapped them the way I found them: through Spotify's related artists. The band sits in the middle. The closer a name is, the higher Spotify ranks it as related. The side projects and collaborators sit right next to the band.</p>
+<p>I've loved Every Noise at Once for years: <a href="/every-music-style/">I wrote about it here</a>. It spread every style out on one page, so you could see where a sound lives. GODTET doesn't fit one genre, so here's their corner of that world, built from the artists Spotify says GODTET fans also play. GODTET sits with the Australian jazz and beats crowd. Their lines reach out into London's jazz scene, cinematic library jazz, beat tapes and the European jazz and groove scene, where Spotify's two closest matches, Aver and Move 78, come from Berlin. That spread is the point: they belong to all of it a little. Placement is by ear, not by algorithm.</p>
 
 <div class="gt-map" data-gt-map>
   <div class="gt-map__field">
@@ -47,45 +47,42 @@ status: "new"
     <span class="gt-map__axis gt-map__axis--bottom">bouncier</span>
     <span class="gt-map__axis gt-map__axis--left">acoustic</span>
     <span class="gt-map__axis gt-map__axis--right">electronic</span>
+    <span class="gt-map__region gt-map__region--r1" data-x="4" data-y="6" data-w="40" data-h="38"><em>Cinematic &amp; library jazz</em></span>
+    <span class="gt-map__region gt-map__region--r2" data-x="56" data-y="6" data-w="40" data-h="44"><em>London jazz scene</em></span>
+    <span class="gt-map__region gt-map__region--r3" data-x="8" data-y="50" data-w="46" data-h="44"><em>Australian jazz &amp; beats</em></span>
+    <span class="gt-map__region gt-map__region--r4" data-x="50" data-y="64" data-w="20" data-h="30"><em>Beat tapes</em></span>
+    <span class="gt-map__region gt-map__region--r5" data-x="70" data-y="52" data-w="30" data-h="46"><em>European jazz &amp; groove</em></span>
     <ul class="gt-map__nodes">
-      <li data-x="50" data-y="50"><a class="gt-n gt-n--core" href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9" data-blurb="The band. Sydney, on La Sape Records. Every live set is different.">GODTET</a></li>
-
-      <li data-x="67" data-y="44"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL" data-blurb="Dave Rodriguez's own beat-maker name. GODTET started when he took his production back to a live band.">Godriguez</a></li>
-      <li data-x="61" data-y="62"><a class="gt-n gt-n--family" href="https://open.spotify.com/album/6GlZFjbcRtT42ziA4W9efu" data-blurb="The live album together: recorded at the Sydney Opera House in May 2024, out November 2025.">Sydney Symphony Orchestra</a></li>
-      <li data-x="41" data-y="63"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/43JlwunhXm1oqdKyOa2Z9Y" data-blurb="Simon Mavin of Hiatus Kaiyote played on II.">Hiatus Kaiyote</a></li>
-      <li data-x="32" data-y="52"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/2hmDAP9qrP22L93Pbq7FWM" data-blurb="Melbourne collective. Ziggy Zeitgeist played on II.">30/70</a></li>
-      <li data-x="43" data-y="36"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/7fw0E8WHdG3r9SuPBcGmWk" data-blurb="Godriguez produced Sampa the Great's 2015 debut, The Great Mixtape.">Sampa the Great</a></li>
-
-      <li data-x="59" data-y="25"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/0lBiVIJxGVqGyNkfjGuZKi" data-blurb="Spotify related artist #1: fans of GODTET also play Aver.">Aver</a></li>
-      <li data-x="73" data-y="39"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/3gmX5TSkgW4iu2dm71QzWr" data-blurb="Spotify related artist #2: fans of GODTET also play Move 78.">Move 78</a></li>
-      <li data-x="74" data-y="60"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/3JJR0ExBP5G8uyhcViM14W" data-blurb="Spotify related artist #3: fans of GODTET also play Gianni Brezzo.">Gianni Brezzo</a></li>
-      <li data-x="60" data-y="75"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/1V1TVU82iVw065XEKFS6z4" data-blurb="Spotify related artist #4: fans of GODTET also play I Am An Instrument.">I Am An Instrument</a></li>
-      <li data-x="41" data-y="75"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/2kjrM4RpZVRBHy3hjgJCr7" data-blurb="Spotify related artist #5: fans of GODTET also play Felbm.">Felbm</a></li>
-      <li data-x="27" data-y="61"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/3NF4EmZKXeCmMKLOAWzYjt" data-blurb="Spotify related artist #6: fans of GODTET also play Dal.">Dal</a></li>
-      <li data-x="26" data-y="40"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/6uYq0k8pis5LPGzdFRM5FJ" data-blurb="Spotify related artist #7: fans of GODTET also play Huw Marc Bennett.">Huw Marc Bennett</a></li>
-      <li data-x="40" data-y="25"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/7K64vyGna9ILfEEWnLKFEV" data-blurb="Spotify related artist #8: fans of GODTET also play Hector Plimmer.">Hector Plimmer</a></li>
-      <li data-x="73" data-y="25"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/6RxI3tCP0Olcb9dMar7e9e" data-blurb="Spotify related artist #9: fans of GODTET also play Arrangement.">Arrangement</a></li>
-      <li data-x="83" data-y="49"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/5EkOHfxgVoxfKQu1b89W7C" data-blurb="Spotify related artist #10: fans of GODTET also play Rachel Kitchlew.">Rachel Kitchlew</a></li>
-      <li data-x="74" data-y="74"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/1Sayx62gnPCTawjndMhbnb" data-blurb="Spotify related artist #11: fans of GODTET also play 40 Winks.">40 Winks</a></li>
-      <li data-x="51" data-y="85"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/4021zLPb2qcaNi2PD63QlL" data-blurb="Spotify related artist #12: fans of GODTET also play Papa Romeo.">Papa Romeo</a></li>
-      <li data-x="27" data-y="75"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/5MdvoiMcOaHXOAHKabtSpX" data-blurb="Spotify related artist #13: fans of GODTET also play Ciao Ciao Marigold.">Ciao Ciao Marigold</a></li>
-      <li data-x="17" data-y="51"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/2fQf2M7SkTwCv2MOEIP2Ly" data-blurb="Spotify related artist #14: fans of GODTET also play Sven Wunder.">Sven Wunder</a></li>
-      <li data-x="26" data-y="26"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/1BY3jPCSTYtgNJoqSnxt3f" data-blurb="Spotify related artist #15: fans of GODTET also play Maxwell Owin.">Maxwell Owin</a></li>
-      <li data-x="49" data-y="15"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/5mUcc8OOP4RuzrupeGYwW5" data-blurb="Spotify related artist #16: fans of GODTET also play Joe Armon-Jones.">Joe Armon-Jones</a></li>
-      <li data-x="87" data-y="32"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/0q4P4opctE6mHRUnm9PHD8" data-blurb="Spotify related artist #17: fans of GODTET also play Azamiah.">Azamiah</a></li>
-      <li data-x="88" data-y="65"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/5qRtt9DQNy64ig66kCWFjX" data-blurb="Spotify related artist #18: fans of GODTET also play Robohands.">Robohands</a></li>
-      <li data-x="67" data-y="89"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/14oHFzpCSWX1koQIlZbjFU" data-blurb="Spotify related artist #19: fans of GODTET also play Ebi Soda.">Ebi Soda</a></li>
-      <li data-x="35" data-y="90"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/4EmIrTN6q1uhLRL8hmhuHF" data-blurb="Spotify related artist #20: fans of GODTET also play Web Web.">Web Web</a></li>
-      <li data-x="13" data-y="68"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/6eWBxi3noFhe59k8qdPbzG" data-blurb="Spotify related artist #21: fans of GODTET also play Andrew Wasylyk.">Andrew Wasylyk</a></li>
-      <li data-x="12" data-y="35"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/7iKleRyjLc8sVDN551vyiX" data-blurb="Spotify related artist #22: fans of GODTET also play L&#39;Eclair.">L'Eclair</a></li>
-      <li data-x="33" data-y="11"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/5D1w6T6H7pnRDQZIrhwlxo" data-blurb="Spotify related artist #23: fans of GODTET also play Tenderlonious.">Tenderlonious</a></li>
-      <li data-x="65" data-y="10"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/20HVrU8f5rcNg2aZkMiSP0" data-blurb="Spotify related artist #24: fans of GODTET also play Greg Foat.">Greg Foat</a></li>
+      <li data-x="30" data-y="66"><a class="gt-n gt-n--core" href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9" data-blurb="The band. Sydney, on La Sape Records. Every live set is different.">GODTET</a></li>
+      <li data-x="20" data-y="76"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL" data-blurb="Dave Rodriguez's own beat-maker name. GODTET started when he took his production back to a live band.">Godriguez</a></li>
+      <li data-x="14" data-y="88"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/7fw0E8WHdG3r9SuPBcGmWk" data-blurb="Godriguez produced Sampa the Great's 2015 debut, The Great Mixtape.">Sampa the Great</a></li>
+      <li data-x="40" data-y="86"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/43JlwunhXm1oqdKyOa2Z9Y" data-blurb="Melbourne band. Simon Mavin of Hiatus Kaiyote played on II.">Hiatus Kaiyote</a></li>
+      <li data-x="46" data-y="74"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/2hmDAP9qrP22L93Pbq7FWM" data-blurb="Melbourne collective. Ziggy Zeitgeist played on II.">30/70</a></li>
+      <li data-x="22" data-y="40"><a class="gt-n gt-n--family" href="https://open.spotify.com/album/6GlZFjbcRtT42ziA4W9efu" data-blurb="The live album together: recorded at the Sydney Opera House in May 2024, out November 2025. It pulls GODTET up into the cinematic corner.">Sydney Symphony Orchestra</a></li>
+      <li data-x="80" data-y="72"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/3gmX5TSkgW4iu2dm71QzWr" data-blurb="Spotify related artist #2. Berlin band: improvised jazz cut up like hip hop, led by Aver.">Move 78</a></li>
+      <li data-x="76" data-y="60"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/0lBiVIJxGVqGyNkfjGuZKi" data-blurb="Spotify related artist #1, the closest match. Berlin producer behind Move 78.">Aver</a></li>
+      <li data-x="12" data-y="16"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/2fQf2M7SkTwCv2MOEIP2Ly" data-blurb="Spotify related artist #14.">Sven Wunder</a></li>
+      <li data-x="30" data-y="12"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/6eWBxi3noFhe59k8qdPbzG" data-blurb="Spotify related artist #21.">Andrew Wasylyk</a></li>
+      <li data-x="16" data-y="30"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/2kjrM4RpZVRBHy3hjgJCr7" data-blurb="Spotify related artist #5.">Felbm</a></li>
+      <li data-x="60" data-y="42"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/7K64vyGna9ILfEEWnLKFEV" data-blurb="Spotify related artist #8. Sits on the edge of the London scene, closest to GODTET.">Hector Plimmer</a></li>
+      <li data-x="70" data-y="14"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/5mUcc8OOP4RuzrupeGYwW5" data-blurb="Spotify related artist #16.">Joe Armon-Jones</a></li>
+      <li data-x="86" data-y="20"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/1BY3jPCSTYtgNJoqSnxt3f" data-blurb="Spotify related artist #15.">Maxwell Owin</a></li>
+      <li data-x="66" data-y="28"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/14oHFzpCSWX1koQIlZbjFU" data-blurb="Spotify related artist #19.">Ebi Soda</a></li>
+      <li data-x="84" data-y="34"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/5D1w6T6H7pnRDQZIrhwlxo" data-blurb="Spotify related artist #23.">Tenderlonious</a></li>
+      <li data-x="62" data-y="10"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/20HVrU8f5rcNg2aZkMiSP0" data-blurb="Spotify related artist #24.">Greg Foat</a></li>
+      <li data-x="78" data-y="44"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/5qRtt9DQNy64ig66kCWFjX" data-blurb="Spotify related artist #18.">Robohands</a></li>
+      <li data-x="90" data-y="9"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/0q4P4opctE6mHRUnm9PHD8" data-blurb="Spotify related artist #17.">Azamiah</a></li>
+      <li data-x="62" data-y="72"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/1Sayx62gnPCTawjndMhbnb" data-blurb="Spotify related artist #11.">40 Winks</a></li>
+      <li data-x="63" data-y="86"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/21hln04kMnbpNlZHQfEu76" data-blurb="Spotify related artist.">Don Leisure</a></li>
+      <li data-x="92" data-y="62"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/3JJR0ExBP5G8uyhcViM14W" data-blurb="Spotify related artist #3.">Gianni Brezzo</a></li>
+      <li data-x="92" data-y="80"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/4EmIrTN6q1uhLRL8hmhuHF" data-blurb="Spotify related artist #20.">Web Web</a></li>
+      <li data-x="82" data-y="88"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/7iKleRyjLc8sVDN551vyiX" data-blurb="Spotify related artist #22.">L&#39;Eclair</a></li>
     </ul>
   </div>
   <aside class="gt-map__info" aria-live="polite">
     <p class="gt-map__kicker">Hover or tap a name</p>
     <p class="gt-map__name">GODTET</p>
-    <p class="gt-map__desc">Every name opens on Spotify. The lines show how each one connects to GODTET; the closer the name, the closer Spotify says the match is. Hover or tap a name to see why.</p>
+    <p class="gt-map__desc">Every name opens on Spotify. The shaded areas are the scenes; the lines show where GODTET reaches into each one. Hover or tap a name to see why.</p>
     <ul class="gt-map__key">
       <li><i class="k-core"></i>The band</li>
       <li><i class="k-alike"></i>Spotify related artists</li>
@@ -139,6 +136,7 @@ status: "new"
 <aside class="gt-bubble">
 <p class="gt-bubble__q">What is a key mix?</p>
 <p>Every song sits in a musical key. DJs give each key a code on the Camelot wheel, like 8A or 3B. Play two songs whose codes are the same, one number apart, or the same number with the letter switched, and the change sounds like it belongs. Jump across the wheel and the notes clash, even when the tempo matches. So I sort by key first: the playlist flows like one long set instead of a pile of albums.</p>
+<p class="gt-bubble__more">Read more: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a> · <a href="https://www.sortbytune.com/">Sort by Tune</a>, the tool I used.</p>
 </aside>
 </div>
 
@@ -231,6 +229,14 @@ status: "new"
 .gt-map__axis--left { left: .4rem; top: 50%; transform: rotate(-90deg) translateX(-50%); transform-origin: left top; }
 .gt-map__axis--right { right: .4rem; top: 50%; transform: rotate(90deg) translateX(50%); transform-origin: right top; }
 .gt-map__genre { position: absolute; transform: translate(-50%, -50%); font-size: clamp(.9rem, 2.4vw, 1.6rem); font-weight: 800; letter-spacing: -.02em; color: #2a2622; opacity: .07; white-space: nowrap; pointer-events: none; }
+
+.gt-map__region { position: absolute; border-radius: 40%; pointer-events: none; }
+.gt-map__region em { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font-style: normal; font-weight: 800; font-size: clamp(.8rem, 2vw, 1.35rem); letter-spacing: -.01em; line-height: 1; text-align: center; color: #2a2622; opacity: .16; white-space: nowrap; }
+.gt-map__region--r1 { background: radial-gradient(closest-side, rgba(68,89,111,.16), transparent); }
+.gt-map__region--r2 { background: radial-gradient(closest-side, rgba(199,157,79,.22), transparent); }
+.gt-map__region--r3 { background: radial-gradient(closest-side, rgba(169,80,61,.18), transparent); }
+.gt-map__region--r4 { background: radial-gradient(closest-side, rgba(90,83,74,.14), transparent); }
+.gt-map__region--r5 { background: radial-gradient(closest-side, rgba(68,89,111,.12), transparent); }
 .gt-map__nodes { list-style: none; margin: 0; padding: 0; }
 .article .gt-map ul > li::before, .article .gt-bpm > li::before { content: none; }
 .article .gt-map__nodes > li { position: absolute !important; transform: translate(-50%, -50%); margin: 0; padding: 0 !important; }
@@ -280,6 +286,8 @@ status: "new"
 .k-ok { color: #44596f; } .k-jump { color: #a9503d; } .k-start { color: #5a534a; }
 .gt-bubble { position: sticky; top: 5rem; padding: 1.1rem 1.2rem; background: #2a2622; color: #ece4d3; border-radius: 22px 22px 22px 4px; font-size: .92rem; line-height: 1.5; box-shadow: 0 6px 18px -6px rgba(42,38,34,.45); }
 .gt-bubble p { margin: 0; }
+.gt-bubble__more { margin-top: .8rem !important; font-size: .8rem; }
+.gt-bubble a { color: #c79d4f; }
 .gt-bubble__q { font-weight: 800; color: #c79d4f; margin-bottom: .5rem !important; }
 @media (max-width: 760px) { .gt-keywrap { grid-template-columns: 1fr; } .gt-bubble { position: static; } .gt-keys em { display: none; } }
 .gt-bpm { list-style: none; margin: 1rem 0 2.4rem; padding: 0; display: grid; gap: .45rem; }
@@ -345,37 +353,31 @@ status: "new"
   });
   const map = document.querySelector('[data-gt-map]');
   if (!map) return;
-  map.querySelectorAll('[data-x]').forEach((el) => { el.style.left = el.dataset.x + '%'; el.style.top = el.dataset.y + '%'; });
+  map.querySelectorAll('[data-x]').forEach((el) => { el.style.left = el.dataset.x + '%'; el.style.top = el.dataset.y + '%'; if (el.dataset.w) { el.style.width = el.dataset.w + '%'; el.style.height = el.dataset.h + '%'; } });
   const field = map.querySelector('.gt-map__field');
   const name = map.querySelector('.gt-map__name');
   const desc = map.querySelector('.gt-map__desc');
   const kicker = map.querySelector('.gt-map__kicker');
   // How everything connects: [from, to, type, why]
   const edges = [
-    ['GODTET', 'Aver', 'alike', 'Spotify related artist #1'],
-    ['GODTET', 'Move 78', 'alike', 'Spotify related artist #2'],
-    ['GODTET', 'Gianni Brezzo', 'alike', 'Spotify related artist #3'],
-    ['GODTET', 'I Am An Instrument', 'alike', 'Spotify related artist #4'],
-    ['GODTET', 'Felbm', 'alike', 'Spotify related artist #5'],
-    ['GODTET', 'Dal', 'alike', 'Spotify related artist #6'],
-    ['GODTET', 'Huw Marc Bennett', 'alike', 'Spotify related artist #7'],
-    ['GODTET', 'Hector Plimmer', 'alike', 'Spotify related artist #8'],
-    ['GODTET', 'Arrangement', 'alike', 'Spotify related artist #9'],
-    ['GODTET', 'Rachel Kitchlew', 'alike', 'Spotify related artist #10'],
-    ['GODTET', '40 Winks', 'alike', 'Spotify related artist #11'],
-    ['GODTET', 'Papa Romeo', 'alike', 'Spotify related artist #12'],
-    ['GODTET', 'Ciao Ciao Marigold', 'alike', 'Spotify related artist #13'],
-    ['GODTET', 'Sven Wunder', 'alike', 'Spotify related artist #14'],
-    ['GODTET', 'Maxwell Owin', 'alike', 'Spotify related artist #15'],
-    ['GODTET', 'Joe Armon-Jones', 'alike', 'Spotify related artist #16'],
-    ['GODTET', 'Azamiah', 'alike', 'Spotify related artist #17'],
-    ['GODTET', 'Robohands', 'alike', 'Spotify related artist #18'],
-    ['GODTET', 'Ebi Soda', 'alike', 'Spotify related artist #19'],
-    ['GODTET', 'Web Web', 'alike', 'Spotify related artist #20'],
-    ['GODTET', 'Andrew Wasylyk', 'alike', 'Spotify related artist #21'],
-    ['GODTET', "L'Eclair", 'alike', 'Spotify related artist #22'],
-    ['GODTET', 'Tenderlonious', 'alike', 'Spotify related artist #23'],
-    ['GODTET', 'Greg Foat', 'alike', 'Spotify related artist #24'],
+    ['GODTET', 'Move 78', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Aver', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Sven Wunder', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Andrew Wasylyk', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Felbm', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Hector Plimmer', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Joe Armon-Jones', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Maxwell Owin', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Ebi Soda', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Tenderlonious', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Greg Foat', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Robohands', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Azamiah', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', '40 Winks', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Don Leisure', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Gianni Brezzo', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', 'Web Web', 'alike', 'Spotify says fans of GODTET also play them'],
+    ['GODTET', "L'Eclair", 'alike', 'Spotify says fans of GODTET also play them'],
     ['GODTET', 'Godriguez', 'family', "Dave Rodriguez's solo name. GODTET is his band"],
     ['Godriguez', 'Sampa the Great', 'family', 'Godriguez produced The Great Mixtape (2015)'],
     ['GODTET', 'Hiatus Kaiyote', 'family', 'Simon Mavin of Hiatus Kaiyote played on II'],
