@@ -42,7 +42,7 @@ status: "new"
 <div class="gt-intro__text">
 <div class="gt-status"><span>Live test</span> Still cutting · updated Sat 5 Dec 2026, 2:45 PM ET</div>
 <p class="gt-intro__lede">This is how I listen to new music so it doesn't disappear.</p>
-<p>When I find a band, I don't just press play. I run it through a system: listen to everything, sort it, cut it down, and file it so I can find it again later. Records can get lost in the sorting too, but digital is worse. If it isn't organised, it's gone. This time the band is GODTET, an instrumental group from Sydney I'd never heard before.</p>
+<p>Usually I just jump in. I play a band, work out which songs I like, and mostly forget about them. GODTET, an instrumental group from Sydney I'd never heard before, had something about them that made me want to build a playlist. So this time I ran them through a system: listen to everything, sort it, cut it down, and file it so I can find it again later. Records can get lost in the sorting too, but digital is worse. If it isn't organised, it's gone.</p>
 <p>One thing I measure is key, the musical home note each song sits in. Played in the band's own album order, only 22% of the changes from one track to the next sit well together. Sorted by key, it's 95%. Here's how I got there, and what the numbers say about what my ear wants.</p>
 <ul class="gt-facts">
   <li><span>Sound</span>Jazz, beats, dub, ambient, orchestral</li>
