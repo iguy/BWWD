@@ -149,6 +149,8 @@ status: "new"
 </div>
 <p>So far the numbers back up my ears. I keep the calmer tracks: lower energy, a little slower, and more of them in major keys. The tracks I cut run hotter and darker. That's a pattern I can test against the next 19 tracks.</p>
 
+<section class="gt-keyband" data-gt-band>
+<div class="gt-keyband__in">
 <h2>GODTET on the Camelot wheel: the key path</h2>
 <p>This whole page is me using tools to work out why I like what I like, and why I don't like what I don't. Key is one of those tools. Every track sits on the Camelot wheel below, and the line follows the playing order. It starts on the albums as released.</p>
 <p><b>Blue lines</b> are smooth changes: the next track is in a key that sits well with the last one. <b>Red dashed lines</b> are key jumps, where the change clashes and you feel it, even if you can't say why. The goal for the final mix is simple: get the red lines down to as close to zero as I can.</p>
@@ -166,7 +168,8 @@ status: "new"
     <p class="gt-wheel__now">Hover a dot</p>
   </div>
 </div>
-
+</div>
+</section>
 <section class="gt-lab" data-gt-band>
 <div class="gt-lab__in">
 <p class="gt-lab__kicker">★ The science bit ★</p>
@@ -391,6 +394,11 @@ status: "new"
 </div>
 
 <style>
+.gt-keyband { padding: clamp(2.6rem, 6vw, 4.4rem) clamp(16px, 4vw, 48px) clamp(1.6rem, 4vw, 3rem); background: #dfe4e2; box-sizing: border-box; }
+.gt-keyband__in { max-width: 1180px; margin: 0 auto; padding-inline: clamp(16px, 3vw, 32px); box-sizing: border-box; }
+.gt-keyband__in > p { max-width: 760px; }
+.gt-keyband h2 { margin-top: 0; }
+
 .gt-how { position: relative; overflow: hidden; isolation: isolate; }
 .gt-how__in { position: relative; z-index: 1; }
 .gt-how__walk { position: absolute; z-index: 0; left: 0; bottom: 0; height: 70%; display: flex; gap: 6vw; opacity: .28; pointer-events: none; animation: gtHowCross 60s linear infinite; }
@@ -505,8 +513,8 @@ status: "new"
 .gt-band ul { margin: 0; columns: 2 320px; column-gap: 2.6rem; }
 .article .gt-band ul > li { break-inside: avoid; }
 .gt-band a { font-weight: 700; }
-.gt-band--warm { background: linear-gradient(90deg, #e9d3b0, #e3c99f); margin-top: 3rem !important; }
-.gt-band--cool { background: linear-gradient(90deg, #c9d3d6, #bfcbd0); margin-bottom: 3rem !important; }
+.gt-band--warm { background: linear-gradient(90deg, #e9d3b0, #e3c99f); }
+.gt-band--cool { background: linear-gradient(90deg, #c9d3d6, #bfcbd0); }
 
 .gt-story { max-width: 36rem; margin: 0 auto 3rem; text-align: left; }
 
