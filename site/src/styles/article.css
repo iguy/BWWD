@@ -224,7 +224,8 @@
   .tags { max-width: var(--text); margin: 3rem auto 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
   .tags span { border: 2px solid var(--ink); padding: 0.15rem 0.6rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
   .pager { max-width: var(--text); margin: 4rem auto 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; border-top: 10px solid var(--ink); padding-top: 1.4rem; }
-  .pager a { text-decoration: none; color: var(--ink); font-weight: 700; font-size: 1.15rem; line-height: 1.2; }
+  .pager a { display: block; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 1.15rem; line-height: 1.2; }
   .pager a:hover { color: var(--red); }
-  .pager a span { display: inline-block; margin-bottom: 0.5rem; padding: 0.15rem 0.5rem; background: var(--ink); color: var(--paper); font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; }
+  .pager a span { display: table; margin-bottom: 0.7rem; padding: 0.15rem 0.5rem; background: var(--ink); color: var(--paper); font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; }
   .pager .older { text-align: right; }
+  .pager .older span { margin-left: auto; }
