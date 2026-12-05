@@ -126,6 +126,51 @@ status: "new"
     <h3>GODTET albums as released</h3>
     <p>Every album as released, all 43 tracks, nothing cut. The baseline.</p>
     <p class="gt-proof__stat"><b>9/41</b> smooth key changes</p>
+    <details class="gt-proof__list"><summary>See all 43 tracks</summary><ol>
+      <li><b>Arp</b><em>Godtet · 10A</em><s data-v="keep">Keep</s></li>
+      <li><b>Hekkaz</b><em>Godtet · 3B</em><s data-v="cut">Cut</s></li>
+      <li><b>Ensueño</b><em>Godtet · 6B</em><s data-v="keep">Keep</s></li>
+      <li><b>Hi</b><em>Godtet · 4B</em></li>
+      <li><b>Comedy</b><em>Godtet · 1A</em><s data-v="cut">Cut</s></li>
+      <li><b>Deluge</b><em>Godtet · 12A</em><s data-v="maybe">Later</s></li>
+      <li><b>Maxlushcarlotta</b><em>Godtet</em></li>
+      <li><b>Take Off</b><em>Godtet · 5A</em><s data-v="keep">Keep</s></li>
+      <li><b>Jani Bangs!</b><em>Godtet · 7A</em></li>
+      <li><b>Hahahhahah</b><em>Godtet · 7A</em></li>
+      <li><b>Magnibro</b><em>Godtet · 3B</em></li>
+      <li><b>Godtet</b><em>Godtet · 4B</em><s data-v="keep">Keep</s></li>
+      <li><b>Max Lush</b><em>II · 7A</em></li>
+      <li><b>Blown Bamboo Pipes</b><em>II · 12A</em></li>
+      <li><b>Enumerating</b><em>II · 3B</em></li>
+      <li><b>Alice</b><em>II · 1A</em><s data-v="cut">Cut</s></li>
+      <li><b>Oubladi</b><em>II · 5B</em></li>
+      <li><b>Zawinul</b><em>II · 10A</em><s data-v="cut">Cut</s></li>
+      <li><b>Christ Gat God</b><em>II · 4A</em></li>
+      <li><b>Magnibro</b><em>II · 3B</em></li>
+      <li><b>Struck Bamboo Pipes</b><em>II · 8B</em></li>
+      <li><b>Intro</b><em>III · 9B</em></li>
+      <li><b>Neon</b><em>III · 10A</em><s data-v="maybe">Later</s></li>
+      <li><b>Sun</b><em>III · 8B</em></li>
+      <li><b>Cactus Dance</b><em>III · 3B</em><s data-v="cut">Cut</s></li>
+      <li><b>Moon</b><em>III · 3B</em><s data-v="keep">Keep</s></li>
+      <li><b>Film</b><em>III · 6A</em><s data-v="keep">Keep</s></li>
+      <li><b>Doof</b><em>III · 7B</em></li>
+      <li><b>Love Story</b><em>III · 8A</em></li>
+      <li><b>Mens Choir</b><em>Suite · 10B</em><s data-v="keep">Keep</s></li>
+      <li><b>Struck Bamboo Pipes No.2</b><em>Suite · 1A</em><s data-v="keep">Keep</s></li>
+      <li><b>Dub Horn</b><em>Suite · 1A</em><s data-v="cut">Cut</s></li>
+      <li><b>Caribbean</b><em>Suite · 1A</em></li>
+      <li><b>Morocco</b><em>Suite · 8A</em></li>
+      <li><b>Womens Choir</b><em>Suite · 6A</em></li>
+      <li><b>Mouth Harp</b><em>Suite · 5A</em><s data-v="cut">Cut</s></li>
+      <li><b>New Sun</b><em>+SSO · 8B</em></li>
+      <li><b>Stepper</b><em>+SSO · 10A</em><s data-v="cut">Cut</s></li>
+      <li><b>The Fall Line</b><em>+SSO · 5A</em><s data-v="keep">Keep</s></li>
+      <li><b>Dub Angels</b><em>+SSO · 12A</em><s data-v="keep">Keep</s></li>
+      <li><b>Cantus</b><em>+SSO · 1B</em><s data-v="keep">Keep</s></li>
+      <li><b>Bliss Angels</b><em>+SSO · 3A</em></li>
+      <li><b>Always Bright</b><em>+SSO · 3A</em><s data-v="cut">Cut</s></li>
+    </ol></details>
   </article>
   <article class="gt-proof__card">
     <span class="gt-proof__no">2</span>
@@ -134,13 +179,72 @@ status: "new"
     <p>The same tracks sorted by key in Sort by Tune. This is the playlist on this page, and I'm cutting as I go.</p>
     <p class="gt-proof__stat"><b>31/41</b> smooth key changes</p>
     <a href="https://open.spotify.com/playlist/1odRZmkTcqoTLkwRCKvhJd">Open on Spotify →</a>
+    <details class="gt-proof__list"><summary>See all 42 tracks</summary><ol>
+      <li><b>Cantus (Live)</b><em>+SSO · 1B · 69 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Struck Bamboo Pipes No.2</b><em>Suite · 1A · 106 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Blown Bamboo Pipes</b><em>II · 12A · 92 bpm</em></li>
+      <li><b>Deluge</b><em>Godtet · 12A · 82 bpm</em><s data-v="maybe">Later</s></li>
+      <li><b>Comedy</b><em>Godtet · 1A · 80 bpm</em><s data-v="cut">Cut</s></li>
+      <li><b>Always Bright (Live)</b><em>+SSO · 3A · 83 bpm</em><s data-v="cut">Cut</s></li>
+      <li><b>Enumerating</b><em>II · 3B · 93 bpm</em></li>
+      <li><b>Moon</b><em>III · 3B · 89 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Cactus Dance</b><em>III · 3B · 90 bpm</em><s data-v="cut">Cut</s></li>
+      <li><b>Hi</b><em>Godtet · 4B · 95 bpm</em></li>
+      <li><b>Mens Choir</b><em>Suite · 10B · 85 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Godtet</b><em>Godtet · 4B · 99 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Oubladi</b><em>II · 5B · 105 bpm</em></li>
+      <li><b>The Fall Line (Live)</b><em>+SSO · 5A · 112 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Alice</b><em>II · 1A · 128 bpm</em><s data-v="cut">Cut</s></li>
+      <li><b>Arp</b><em>Godtet · 10A · 120 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Zawinul</b><em>II · 10A · 120 bpm</em><s data-v="cut">Cut</s></li>
+      <li><b>Stepper (Live)</b><em>+SSO · 10A · 161 bpm</em><s data-v="cut">Cut</s></li>
+      <li><b>Neon</b><em>III · 10A · 90 bpm</em><s data-v="maybe">Later</s></li>
+      <li><b>Dub Angels (Live)</b><em>+SSO · 12A · 80 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Dub Horn</b><em>Suite · 1A · 148 bpm</em><s data-v="cut">Cut</s></li>
+      <li><b>Caribbean</b><em>Suite · 1A · 88 bpm</em></li>
+      <li><b>Mouth Harp</b><em>Suite · 5A · 76 bpm</em><s data-v="cut">Cut</s></li>
+      <li><b>Take Off</b><em>Godtet · 5A · 122 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Bliss Angels (Live)</b><em>+SSO · 3A · 118 bpm</em></li>
+      <li><b>Christ Gat God</b><em>II · 4A · 79 bpm</em></li>
+      <li><b>Hekkaz</b><em>Godtet · 3B · 166 bpm</em><s data-v="cut">Cut</s></li>
+      <li><b>Magnibro</b><em>Godtet · 3B · 71 bpm</em><s data-v="cut">Cut</s></li>
+      <li><b>Magnibro</b><em>II · 3B · 150 bpm</em></li>
+      <li><b>Intro</b><em>III · 9B · 90 bpm</em></li>
+      <li><b>Struck Bamboo Pipes</b><em>II · 8B · 93 bpm</em></li>
+      <li><b>New Sun (Live)</b><em>+SSO · 8B · 86 bpm</em></li>
+      <li><b>Sun</b><em>III · 8B · 87 bpm</em></li>
+      <li><b>Love Story</b><em>III · 8A · 116 bpm</em></li>
+      <li><b>Morocco</b><em>Suite · 8A · 117 bpm</em></li>
+      <li><b>Max Lush</b><em>II · 7A · 115 bpm</em></li>
+      <li><b>Doof</b><em>III · 7B · 129 bpm</em></li>
+      <li><b>Ensueño</b><em>Godtet · 6B · 116 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Film</b><em>III · 6A · 141 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Jani Bangs!</b><em>Godtet · 7A · 73 bpm</em></li>
+      <li><b>Womens Choir</b><em>Suite · 6A · 171 bpm</em></li>
+      <li><b>Hahahhahah</b><em>Godtet · 7A · 65 bpm</em></li>
+    </ol></details>
   </article>
   <article class="gt-proof__card">
     <span class="gt-proof__no">3</span>
-    <p class="gt-proof__state is-todo">When I've finished cutting</p>
+    <p class="gt-proof__state is-todo">The cut so far</p>
     <h3>The final GODTET playlist</h3>
     <p>Only what my ear wants to listen to, on the best key path. The one I hope I'll actually go back to.</p>
-    <p class="gt-proof__stat"><b>9/12</b> so far, from 11 keeps and 2 Laters</p>
+    <p class="gt-proof__stat"><b>9/12</b> smooth key changes, 11 keeps and 2 Laters</p>
+    <details class="gt-proof__list"><summary>See all 13 tracks</summary><ol>
+      <li><b>Ensueño</b><em>Godtet · 6B · 116 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Film</b><em>III · 6A · 141 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Take Off</b><em>Godtet · 5A · 122 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>The Fall Line (Live)</b><em>+SSO · 5A · 112 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Godtet</b><em>Godtet · 4B · 99 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Moon</b><em>III · 3B · 89 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Cantus (Live)</b><em>+SSO · 1B · 69 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Struck Bamboo Pipes No.2</b><em>Suite · 1A · 106 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Deluge</b><em>Godtet · 12A · 82 bpm</em><s data-v="maybe">Later</s></li>
+      <li><b>Dub Angels (Live)</b><em>+SSO · 12A · 80 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Arp</b><em>Godtet · 10A · 120 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Neon</b><em>III · 10A · 90 bpm</em><s data-v="maybe">Later</s></li>
+      <li><b>Mens Choir</b><em>Suite · 10B · 85 bpm</em><s data-v="keep">Keep</s></li>
+    </ol></details>
   </article>
 </div>
 
@@ -877,6 +981,17 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .gt-chart__key { grid-column: 1 / -1; display: flex; gap: 1.4rem; flex-wrap: wrap; margin: .2rem 0 0; font-size: .8rem; color: #ece4d3; }
 .gt-chart__key span::before { content: ""; display: inline-block; width: 22px; height: 10px; border-radius: 999px; margin-right: .45rem; vertical-align: middle; background: var(--c); }
 @media (max-width: 900px) { .gt-charts__in { grid-template-columns: 1fr; } }
+.gt-proof__list { margin-top: .9rem; border-top: 1px solid rgba(42,38,34,.18); padding-top: .7rem; }
+.gt-proof__card:nth-child(2) .gt-proof__list { border-color: rgba(236,228,211,.2); }
+.gt-proof__list summary { cursor: pointer; font-weight: 800; font-size: .9rem; }
+.article .gt-proof__list ol { margin: .7rem 0 0; padding: 0 0 0 1.6rem; max-height: 22rem; overflow: auto; font-size: .82rem; }
+.article .gt-proof__list li { border: 0 !important; display: grid; grid-template-columns: 1fr auto; gap: 0 .5rem; margin: 0 0 .4rem; padding: 0; }
+.article .gt-proof__list li::before { content: none !important; }
+.gt-proof__list li em { grid-column: 1; font-style: normal; opacity: .7; font-size: .75rem; }
+.gt-proof__list li s { grid-column: 2; grid-row: 1 / span 2; align-self: center; text-decoration: none; font-size: .62rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; padding: .15rem .5rem; border-radius: 999px; background: rgba(42,38,34,.12); }
+.gt-proof__list li s[data-v="keep"] { background: #c79d4f; color: #2a2622; }
+.gt-proof__list li s[data-v="cut"] { background: #a9503d; color: #ece4d3; }
+.gt-proof__card:nth-child(2) .gt-proof__list li s[data-v="maybe"] { background: rgba(236,228,211,.18); }
 </style>
 
 <script>
