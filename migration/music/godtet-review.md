@@ -277,6 +277,19 @@ status: "new"
 </div>
 
 <style>
+.gt-wheel__card { position: absolute; z-index: 3; width: 240px; transform: translate(-50%, 14px); padding: .8rem .95rem; border-radius: 16px; background: #2a2622; color: #ece4d3; box-shadow: 0 10px 26px -10px rgba(42,38,34,.6); font-size: .82rem; line-height: 1.35; }
+.gt-wheel__card.is-up { transform: translate(-50%, calc(-100% - 14px)); }
+.gt-wheel__card b { display: block; font-size: 1rem; }
+.gt-wheel__card em { display: block; font-style: normal; color: #c9bea8; margin: .15rem 0 .4rem; }
+.gt-wheel__card i { display: inline-block; font-style: normal; font-size: .62rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #c79d4f; margin-bottom: .35rem; }
+.gt-wheel__card span { display: block; font-size: .78rem; }
+.gt-wheel__card span.ok { color: #a9bccd; } .gt-wheel__card span.jump { color: #e39a86; }
+.gt-wheel__card button { margin-top: .55rem; border: 0; border-radius: 999px; padding: .35rem .8rem; background: #c79d4f; color: #2a2622; font: 800 .7rem/1 Jost, sans-serif; cursor: pointer; }
+.gt-pill { display: inline-block; vertical-align: middle; min-width: 2.4rem; margin: 0 .45rem 0 0; padding: .22rem .45rem; border: 0; border-radius: 999px; background: #2a2622; color: #ece4d3; font: 800 .7rem/1 Jost, sans-serif; letter-spacing: .02em; cursor: pointer; }
+.gt-pill:hover, .gt-pill:focus-visible { background: #c79d4f; color: #2a2622; outline: none; }
+.gt-faq .gt-pill { margin: 0 .1rem; }
+.gt-log > li.is-lit { background: #e3c99f; transition: background .3s; border-radius: 8px; }
+
 .gt-todo { margin: 1.6rem 0 2.4rem; }
 .gt-todo summary { cursor: pointer; list-style: none; display: inline-flex; gap: .6rem; align-items: center; padding: .6rem 1.2rem; border-radius: 999px; background: #44596f; color: #ece4d3; font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
 .gt-todo summary::-webkit-details-marker { display: none; }
@@ -556,17 +569,43 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
   const path = el('g', {}); svg.append(path);
   const dots = el('g', {}); svg.append(dots);
   const now = box.querySelector('.gt-wheel__now');
-  tracks.forEach((t) => { const c = el('circle', { cx: t.x, cy: t.y, r: 1.9, fill: '#2a2622', tabindex: 0 }); c.style.cursor = 'pointer'; const tip = el('title', {}); tip.textContent = t.name; c.append(tip); const say = () => { now.textContent = t.cam + ' · ' + t.name + ' · ' + t.meta; }; c.addEventListener('mouseenter', say); c.addEventListener('focus', say); t.dot = c; dots.append(c); });
+  const scores = {};
+  document.querySelectorAll('.gt-log > li').forEach((li) => { const b = li.querySelector('b'); if (b) scores[b.textContent.trim()] = { li, score: (li.querySelector('i') || {}).textContent, verdict: (li.querySelector('span') || {}).textContent }; });
+  const byName = {}; tracks.forEach((t) => { byName[t.name] = t; });
+  const stage = box.querySelector('.gt-wheel__stage');
+  const card = document.createElement('div'); card.className = 'gt-wheel__card'; card.hidden = true; stage.append(card);
+  let segs = [], picked = null;
+  const select = (t, scroll) => {
+    picked = t;
+    tracks.forEach((x) => { x.dot.setAttribute('stroke', x === t ? '#c79d4f' : 'none'); x.dot.setAttribute('stroke-width', x === t ? 1.2 : 0); });
+    segs.forEach((sg) => { const on = sg.a === t || sg.b === t; sg.el.setAttribute('stroke-width', on ? (sg.good ? 2 : 1.4) : (sg.good ? .9 : .6)); sg.el.setAttribute('opacity', on ? 1 : (sg.good ? .85 : .7)); });
+    const sc = scores[t.name];
+    const ix = segs.findIndex((sg) => sg.b === t), prev = ix > -1 ? segs[ix] : null, next = segs.find((sg) => sg.a === t);
+    const step = (sg, word, other) => sg ? '<span class="' + (sg.good ? 'ok' : 'jump') + '">' + word + ' ' + other.name + ' (' + other.cam + '): ' + (sg.good ? 'smooth' : 'key jump') + '</span>' : '';
+    card.innerHTML = '<b>' + t.name + '</b><em>' + t.album + ' · ' + t.cam + ' · ' + t.bpm + ' bpm' + (sc && sc.score && sc.score !== '–' ? ' · ' + sc.score : '') + '</em>' + (sc ? '<i>' + sc.verdict + '</i>' : '<i>Still to listen</i>') + step(prev, 'From', prev && prev.a) + step(next, 'Into', next && next.b) + (sc ? '<button type="button">Read my notes ↓</button>' : '');
+    const bt = card.querySelector('button'); if (bt) bt.onclick = () => { sc.li.scrollIntoView({ behavior: 'smooth', block: 'center' }); sc.li.classList.add('is-lit'); setTimeout(() => sc.li.classList.remove('is-lit'), 1800); };
+    card.style.left = Math.min(Math.max((t.x + 6) / 112 * 100, 20), 80) + '%'; card.style.top = ((t.y + 6) / 112 * 100) + '%'; card.classList.toggle('is-up', t.y > 55); card.hidden = false;
+    now.textContent = t.cam + ' · ' + t.name;
+    if (scroll) stage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  };
+  tracks.forEach((t) => { const c = el('circle', { cx: t.x, cy: t.y, r: 1.9, fill: '#2a2622', tabindex: 0, role: 'button', 'aria-label': t.name + ', ' + t.cam }); c.style.cursor = 'pointer'; c.addEventListener('mouseenter', () => select(t)); c.addEventListener('focus', () => select(t)); c.addEventListener('click', () => select(t)); t.dot = c; dots.append(c); });
+  const callouts = el('g', { 'pointer-events': 'none' }); svg.append(callouts);
+  const tag = (t, text, dy) => { if (!t) return; const g = el('text', { x: t.x, y: t.y + dy, 'text-anchor': 'middle', 'font-size': 2.6, 'font-weight': 800, fill: '#a9503d', 'letter-spacing': .3 }); g.textContent = text; callouts.append(g); };
+  tag(byName['Cantus (Live)'], 'START', -3.6);
+  tag(byName['Godtet'], 'TOP TRACK 9.8', 4.8);
   box.querySelector('.gt-wheel__disc').append(svg);
   const score = box.querySelector('.gt-wheel__score b');
   const draw = (mode) => {
-    path.replaceChildren();
+    path.replaceChildren(); segs = [];
+    [...callouts.querySelectorAll('.clash')].forEach((n) => n.remove());
     const o = orders[mode](); let ok = 0;
     for (let k = 1; k < o.length; k++) {
       const a = o[k - 1], b = o[k], good = smooth(a, b); if (good) ok++;
       const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2, pull = good ? 0.15 : 0.55;
       const cx = mx + (50 - mx) * pull, cy = my + (50 - my) * pull;
-      path.append(el('path', { d: `M${a.x},${a.y} Q${cx},${cy} ${b.x},${b.y}`, fill: 'none', stroke: good ? '#44596f' : '#a9503d', 'stroke-width': good ? .9 : .6, 'stroke-dasharray': good ? '' : '1.4 1.2', opacity: good ? .85 : .7 }));
+      const pe = el('path', { d: `M${a.x},${a.y} Q${cx},${cy} ${b.x},${b.y}`, fill: 'none', stroke: good ? '#44596f' : '#a9503d', 'stroke-width': good ? .9 : .6, 'stroke-dasharray': good ? '' : '1.4 1.2', opacity: good ? .85 : .7 });
+      path.append(pe); segs.push({ a, b, good, el: pe });
+      if (mode === 'playlist' && a.name === 'Hi' && b.name === 'Mens Choir') { const lt = el('text', { class: 'clash', x: cx, y: cy - 1.5, 'text-anchor': 'middle', 'font-size': 2.6, 'font-weight': 800, fill: '#a9503d' }); lt.textContent = 'BIGGEST CLASH 4B → 10B'; callouts.append(lt); }
     }
     o[0].dot.setAttribute('r', 2.8);
     tracks.forEach((t) => { if (t !== o[0]) t.dot.setAttribute('r', 1.9); });
@@ -578,6 +617,11 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
   };
   box.querySelectorAll('[data-mode]').forEach((b) => b.addEventListener('click', () => { box.querySelectorAll('[data-mode]').forEach((x) => x.setAttribute('aria-pressed', x === b)); draw(b.dataset.mode); }));
   draw('playlist');
+  // Camelot pills next to every track name, two-way with the wheel
+  const pill = (t) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'gt-pill'; b.textContent = t.cam; b.title = 'Show ' + t.name + ' on the wheel'; b.addEventListener('click', () => select(t, true)); return b; };
+  document.querySelectorAll('.gt-log > li').forEach((li) => { const b = li.querySelector('b'); const t = b && byName[b.textContent.trim()]; if (t) b.before(pill(t)); });
+  document.querySelectorAll('.gt-keys li, .gt-todo__list li').forEach((li) => { const b = li.querySelector('b'), c = li.querySelector('code'); const t = b && byName[b.textContent.trim()]; if (t && c) { const p = pill(t); c.replaceWith(p); } });
+  document.querySelectorAll('.gt-faq p').forEach((p) => { p.innerHTML = p.innerHTML.replace(/([A-Z][\w ]+?) \((\d{1,2}[AB])\)/g, (m, name, cam) => byName[name.trim()] ? name + ' <button type="button" class="gt-pill" data-n="' + name.trim() + '">' + cam + '</button>' : m); p.querySelectorAll('.gt-pill[data-n]').forEach((b) => b.addEventListener('click', () => select(byName[b.dataset.n], true))); });
 })();
 
 (function(){
