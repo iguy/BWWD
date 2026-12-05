@@ -375,7 +375,7 @@ status: "new"
 
 <style>
 .gt-how { margin: 0 0 3rem !important; padding: clamp(3rem, 7vw, 5rem) clamp(16px, 4vw, 48px); background: #a9503d; color: #ece4d3; box-sizing: border-box; }
-.gt-how__in { max-width: 36rem; margin: 0 auto; text-align: center; }
+.gt-how__in { max-width: 36rem; margin: 0 auto; text-align: left; }
 .gt-how h2 { color: #ece4d3; margin-top: 0; }
 .gt-how h2::before { background: #ece4d3 !important; color: #a9503d !important; }
 .gt-how a { color: #f3d9a6; }
@@ -436,7 +436,7 @@ status: "new"
 .gt-band--warm { background: linear-gradient(90deg, #e9d3b0, #e3c99f); margin-top: 3rem !important; }
 .gt-band--cool { background: linear-gradient(90deg, #c9d3d6, #bfcbd0); margin-bottom: 3rem !important; }
 
-.gt-story { max-width: 36rem; margin: 0 auto 3rem; text-align: center; }
+.gt-story { max-width: 36rem; margin: 0 auto 3rem; text-align: left; }
 
 .gt-story p:first-child { font-size: 1.2rem; font-weight: 700; line-height: 1.4; }
 
@@ -445,11 +445,11 @@ status: "new"
 .article .gt-steps > li::before { content: counter(st) !important; position: absolute; left: 1.1rem; top: .8rem; width: 1.5rem; height: 1.5rem; display: grid; place-items: center; border-radius: 50%; background: #2a2622; color: #ece4d3; font-weight: 800; font-size: .8rem; }
 .gt-steps b { display: block; margin-bottom: .25rem; }
 .gt-verdict { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; margin: 0 0 2.6rem; padding: 1.4rem; border-radius: 22px; background: linear-gradient(90deg, #e3c99f, #c9d3d6); }
-.gt-verdict div { text-align: center; }
+.gt-verdict div { text-align: left; }
 .gt-verdict span { display: block; font-size: .66rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #5a534a; }
 .gt-verdict b { display: block; font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; letter-spacing: -.04em; line-height: 1.05; }
 .gt-verdict em { font-style: normal; font-size: .8rem; color: #5a534a; }
-.gt-verdict p { grid-column: 1 / -1; margin: .4rem auto 0; max-width: 62ch; text-align: center; }
+.gt-verdict p { grid-column: 1 / -1; margin: .4rem 0 0; max-width: 62ch; text-align: left; }
 .gt-table { overflow-x: auto; margin: .8rem 0 1.6rem; }
 .gt-table table { width: 100%; border-collapse: collapse; font-size: .92rem; }
 .gt-table th, .gt-table td { padding: .6rem .7rem; text-align: left; border-bottom: 1px solid #cfc4ad; white-space: nowrap; }
@@ -514,7 +514,7 @@ status: "new"
 .gt-wheel__modes { justify-content: center; }
 .gt-wheel__stage { max-width: 760px !important; margin: 0 auto; }
 .gt-wheel__disc circle[tabindex] { transition: r .2s; }
-.gt-wheel__why { text-align: center; margin: 2.6rem auto 0 !important; }
+.gt-wheel__why { text-align: left; margin: 2.6rem 0 0 !important; }
 .gt-faq { max-width: 760px; margin: 0 0 3rem; display: grid; gap: .6rem; }
 .gt-faq details { border-radius: 16px; background: #ddd2bd; padding: .9rem 1.2rem; }
 .gt-faq summary { cursor: pointer; list-style: none; font-weight: 800; font-size: 1.05rem; display: flex; justify-content: space-between; gap: 1rem; }
