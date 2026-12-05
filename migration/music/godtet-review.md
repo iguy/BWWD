@@ -90,7 +90,7 @@ status: "new"
 </div>
 
 <h3>Tempo check</h3>
-<p>All 37 tracks still on the playlist, slowest to fastest (six shown, open the full list below), with key and energy from <a href="https://www.sortbytune.com/">Sort by Tune</a>, which I used to sequence the playlist by key. From "Hahahhahah" at 65 bpm to "Womens Choir" at 171, this is not background jazz.</p>
+<p>All 36 tracks still on the playlist, slowest to fastest (six shown, open the full list below), with key and energy from <a href="https://www.sortbytune.com/">Sort by Tune</a>, which I used to sequence the playlist by key. From "Hahahhahah" at 65 bpm to "Womens Choir" at 171, this is not background jazz.</p>
 <ul class="gt-bpm is-collapsed">
   <li class="is-pick" data-bpm="65" data-energy="17"><b>Hahahhahah</b><em>Godtet · Dm · 17% energy</em><span>65 bpm</span></li>
   <li data-bpm="69" data-energy="28"><b>Cantus (Live)</b><em>+SSO · B · 28% energy</em><span>69 bpm</span></li>
@@ -106,8 +106,8 @@ status: "new"
   <li data-bpm="88" data-energy="19"><b>Caribbean</b><em>Suite · G#m · 19% energy</em><span>88 bpm</span></li>
   <li data-bpm="89" data-energy="48"><b>Moon</b><em>III · D♭ · 48% energy</em><span>89 bpm</span></li>
   <li data-bpm="90" data-energy="61"><b>Neon</b><em>III · Bm · 61% energy</em><span>90 bpm</span></li>
-  <li data-bpm="90" data-energy="63"><b>Intro</b><em>III · G · 63% energy</em><span>90 bpm</span></li>
-  <li class="is-pick" data-bpm="92" data-energy="33"><b>Blown Bamboo Pipes</b><em>II · D♭m · 33% energy</em><span>92 bpm</span></li>
+  <li class="is-pick" data-bpm="90" data-energy="63"><b>Intro</b><em>III · G · 63% energy</em><span>90 bpm</span></li>
+  <li data-bpm="92" data-energy="33"><b>Blown Bamboo Pipes</b><em>II · D♭m · 33% energy</em><span>92 bpm</span></li>
   <li data-bpm="93" data-energy="39"><b>Enumerating</b><em>II · D♭ · 39% energy</em><span>93 bpm</span></li>
   <li data-bpm="93" data-energy="65"><b>Struck Bamboo Pipes</b><em>II · C · 65% energy</em><span>93 bpm</span></li>
   <li data-bpm="95" data-energy="23"><b>Hi</b><em>Godtet · A♭ · 23% energy</em><span>95 bpm</span></li>
@@ -121,20 +121,19 @@ status: "new"
   <li data-bpm="117" data-energy="44"><b>Morocco</b><em>Suite · Am · 44% energy</em><span>117 bpm</span></li>
   <li data-bpm="118" data-energy="6"><b>Bliss Angels (Live)</b><em>+SSO · B♭m · 6% energy</em><span>118 bpm</span></li>
   <li data-bpm="120" data-energy="52"><b>Arp</b><em>Godtet · Bm · 52% energy</em><span>120 bpm</span></li>
-  <li data-bpm="122" data-energy="75"><b>Take Off</b><em>Godtet · Cm · 75% energy</em><span>122 bpm</span></li>
-  <li class="is-pick" data-bpm="129" data-energy="47"><b>Doof</b><em>III · F · 47% energy</em><span>129 bpm</span></li>
+  <li class="is-pick" data-bpm="122" data-energy="75"><b>Take Off</b><em>Godtet · Cm · 75% energy</em><span>122 bpm</span></li>
+  <li data-bpm="129" data-energy="47"><b>Doof</b><em>III · F · 47% energy</em><span>129 bpm</span></li>
   <li data-bpm="141" data-energy="19"><b>Film</b><em>III · Gm · 19% energy</em><span>141 bpm</span></li>
   <li data-bpm="148" data-energy="27"><b>Dub Horn</b><em>Suite · G#m · 27% energy</em><span>148 bpm</span></li>
   <li data-bpm="150" data-energy="67"><b>Magnibro</b><em>II · D♭ · 67% energy</em><span>150 bpm</span></li>
-  <li data-bpm="161" data-energy="57"><b>Stepper (Live)</b><em>+SSO · Bm · 57% energy</em><span>161 bpm</span></li>
   <li data-bpm="166" data-energy="86"><b>Hekkaz</b><em>Godtet · D♭ · 86% energy</em><span>166 bpm</span></li>
   <li class="is-pick" data-bpm="171" data-energy="17"><b>Womens Choir</b><em>Suite · Gm · 17% energy</em><span>171 bpm</span></li>
 </ul>
-<button type="button" class="gt-more" data-gt-more>Show all 37 tracks</button>
+<button type="button" class="gt-more" data-gt-more>Show all 36 tracks</button>
 
 
 <h2>Listening log</h2>
-<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>37</b><span>and counting</span></div>
+<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>36</b><span>and counting</span></div>
 <p>I'm giving every track a listen, then cutting down to my essentials. The ones I like but cut will go on a second playlist, picked by hand, not a full LP dump.</p>
 
 <ul class="gt-log">
@@ -148,6 +147,7 @@ status: "new"
   <li class="gt-log--keep"><span>Keep</span><b>Film</b><i>–</i> Exciting. It has that film-score feel, and I love the wood in the percussion; it's warm. The piano is perfect. The bigger moments make it different: this is not spa background music or meditation. Then it stops dead, mid-beat. It felt a little unpolished on a track that had everything going for it. It stays.</li>
   <li class="gt-log--keep"><span>Keep</span><b>Ensueño</b><i>–</i> More energy. The percussion is the main character here, and I'm not sure I like it.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Always Bright (Live)</b><i>4</i> An opening like Swan Lake, and the orchestra holds its own at 1:13. Then the switch at the two-minute mark, the same as Cantus. Beautiful, but it feels like a formula, and I lose interest. Four minutes in, I don't feel I should have to listen to the end.</li>
+  <li class="gt-log--cut"><span>Cut</span><b>Stepper (Live)</b><i>3.4</i> Something about it sounds like it's from a 1970s episode of Charlie's Angels. That's not a bad thing, just not what I'm after.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Comedy</b><i>5</i> Like sitting in a bar while a band jams off to the side. No one is quite listening, not to the band and not to one another.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Cactus Dance</b><i>4</i> Not doing it for me, and I don't like the ending at all.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Alice</b><i>3.4</i> A miss for me. Maybe I just like harp.</li>
@@ -266,7 +266,7 @@ status: "new"
   const bpm = document.querySelector('.gt-bpm');
   if (more && bpm) more.addEventListener('click', () => {
     const open = bpm.classList.toggle('is-collapsed') === false;
-    more.textContent = open ? 'Show fewer' : 'Show all 37 tracks';
+    more.textContent = open ? 'Show fewer' : 'Show all 36 tracks';
   });
   const map = document.querySelector('[data-gt-map]');
   if (!map) return;
