@@ -43,11 +43,18 @@ status: "new"
 </div>
 </section>
 
-<div class="gt-answer">
-<p class="gt-answer__q">The band</p>
+<section class="gt-who" data-gt-band>
+<div class="gt-who__in">
+<div class="gt-who__text">
+<h2>The band</h2>
 <p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
+<figure class="gt-who__img"></figure>
+</div>
+</section>
 
+<section class="gt-how" data-gt-band>
+<div class="gt-how__in">
 <h2>How GODTET got here</h2>
 <div class="gt-story">
 <p>This band sat on my to-do list since 2024. Yes, I task myself with listening to music. A band name goes on the list, and then it sits there.</p>
@@ -55,6 +62,8 @@ status: "new"
 <p>That tells you where my ears are. This isn't my normal corner of music, and I like that. It's exploring. And when I explore, I use tools to help me take it in, connect it to what I already know, and pull out what I like and can actually use.</p>
 <p>That's what this post is really about. Can I build a playlist I can trust to deliver, and not just another playlist I never play? So I'm running two against each other: dump everything in, or pick the best and cut the rest, with the cuts saved for another time. We'll see which one I actually go back to.</p>
 </div>
+</div>
+</section>
 
 <h2>The test</h2>
 <p>This post is about proving a method. Can tools help me find the best way to listen to a band I don't know, and work out why I like what I like, and why I don't like what I don't? I'm not guessing. Three playlists, measured the same way, and my ears get the final say.</p>
@@ -365,6 +374,20 @@ status: "new"
 </div>
 
 <style>
+.gt-how { margin: 0 0 3rem !important; padding: clamp(3rem, 7vw, 5rem) clamp(16px, 4vw, 48px); background: #a9503d; color: #ece4d3; box-sizing: border-box; }
+.gt-how__in { max-width: 36rem; margin: 0 auto; text-align: center; }
+.gt-how h2 { color: #ece4d3; margin-top: 0; }
+.gt-how h2::before { background: #ece4d3 !important; color: #a9503d !important; }
+.gt-how a { color: #f3d9a6; }
+.gt-how .gt-story { max-width: none; margin: 0; }
+.gt-who { margin: 2rem 0 3rem !important; padding: clamp(2.4rem, 5vw, 4rem) clamp(16px, 4vw, 48px); background: #ddd2bd; box-sizing: border-box; }
+.gt-who__in { max-width: 1180px; margin: 0 auto; padding-inline: clamp(16px, 3vw, 32px); box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(1.6rem, 4vw, 4rem); align-items: center; }
+.gt-who h2 { margin-top: 0; }
+.gt-who__text p { font-size: 1.08rem; line-height: 1.65; }
+.gt-who__img { margin: 0; aspect-ratio: 4 / 5; border-radius: 22px; background: linear-gradient(135deg, #e3c99f, #c9d3d6); overflow: hidden; border: 10px solid #f6f1e7; box-shadow: 0 1px 0 #ddd2bd, 0 2px 0 #d3c7b0, 0 3px 0 #c9bca2, 0 16px 30px -12px rgba(42,38,34,.55); }
+.gt-who__img img { display: block; width: 100%; height: 100%; object-fit: cover; margin: 0 !important; border: 0 !important; }
+@media (max-width: 900px) { .gt-who__in { grid-template-columns: 1fr; } }
+
 .gt-lab { position: relative; overflow: hidden; isolation: isolate; margin: 1rem 0 3rem !important; padding: clamp(3rem, 7vw, 5.5rem) clamp(16px, 4vw, 48px); box-sizing: border-box; background: #ddd2bd; }
 .gt-lab__bg { position: absolute; inset: -60px; z-index: -3; display: grid; grid-template-columns: 1fr 1fr; filter: blur(26px) sepia(.35) saturate(.8); opacity: .55; }
 .gt-lab__bg span { background-size: cover; background-position: center; }
@@ -413,7 +436,8 @@ status: "new"
 .gt-band--warm { background: linear-gradient(90deg, #e9d3b0, #e3c99f); margin-top: 3rem !important; }
 .gt-band--cool { background: linear-gradient(90deg, #c9d3d6, #bfcbd0); margin-bottom: 3rem !important; }
 
-.gt-story { max-width: 760px; margin: 0 0 2.6rem; padding-left: 1.4rem; border-left: 4px solid #c79d4f; }
+.gt-story { max-width: 36rem; margin: 0 auto 3rem; text-align: center; }
+
 .gt-story p:first-child { font-size: 1.2rem; font-weight: 700; line-height: 1.4; }
 
 .gt-steps { list-style: none; counter-reset: st; margin: 1.2rem 0 1.6rem; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; }
