@@ -80,6 +80,43 @@ status: "new"
   <div><span>Best key path</span><b>39/41</b><em>smooth key changes</em></div>
   <p>Played as released, only 22% of GODTET's track changes sit well together by key. Sorted by key, it's 95%. The albums are built to be played on their own, not as one long set, and that's what I'm testing.</p>
 </div>
+<section class="gt-charts" data-gt-band data-gt-charts>
+<div class="gt-charts__in">
+  <figure class="gt-chart">
+    <figcaption><b>Smooth key changes</b><span>Share of track changes that sit well by key. Higher is smoother.</span></figcaption>
+    <ul>
+      <li class="is-base" data-v="22" data-max="100" data-unit="%"><span>Albums as released</span><i></i><em>22%</em></li>
+      <li data-v="76" data-max="100" data-unit="%"><span>Sort by Tune</span><i></i><em>76%</em></li>
+      <li data-v="95" data-max="100" data-unit="%"><span>Best key path</span><i></i><em>95%</em></li>
+      <li data-v="20" data-max="100" data-unit="%"><span>By tempo</span><i></i><em>20%</em></li>
+      <li class="is-final" data-v="75" data-max="100" data-unit="%"><span>Final cut so far</span><i></i><em>75%</em></li>
+    </ul>
+    <p>Sorting by key does the most work. Sorting by tempo is no better than the albums.</p>
+  </figure>
+  <figure class="gt-chart">
+    <figcaption><b>Average tempo jump</b><span>BPM change from one track to the next. Lower is smoother.</span></figcaption>
+    <ul>
+      <li class="is-base" data-v="30" data-max="32"><span>Albums as released</span><i></i><em>30 bpm</em></li>
+      <li data-v="29" data-max="32"><span>Sort by Tune</span><i></i><em>29 bpm</em></li>
+      <li data-v="19" data-max="32"><span>Best key path</span><i></i><em>19 bpm</em></li>
+      <li data-v="3" data-max="32"><span>By tempo</span><i></i><em>3 bpm</em></li>
+      <li class="is-final" data-v="15" data-max="32"><span>Final cut so far</span><i></i><em>15 bpm</em></li>
+    </ul>
+    <p>Tempo order wins here, but it wrecks the keys. The final cut halves the jump without that cost.</p>
+  </figure>
+  <figure class="gt-chart">
+    <figcaption><b>Average energy jump</b><span>Change in energy from one track to the next. Lower is smoother.</span></figcaption>
+    <ul>
+      <li class="is-base" data-v="20" data-max="26"><span>Albums as released</span><i></i><em>20</em></li>
+      <li data-v="17" data-max="26"><span>Sort by Tune</span><i></i><em>17</em></li>
+      <li data-v="22" data-max="26"><span>Best key path</span><i></i><em>22</em></li>
+      <li data-v="24" data-max="26"><span>By tempo</span><i></i><em>24</em></li>
+      <li class="is-final" data-v="19" data-max="26"><span>Final cut so far</span><i></i><em>19</em></li>
+    </ul>
+    <p>Energy barely moves whatever the order. That one comes down to which tracks I keep.</p>
+  </figure>
+</div>
+</section>
 
 <h2>Three GODTET playlists, measured</h2>
 <div class="gt-proof">
@@ -821,9 +858,32 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
   .gt-n { font-size: .62rem; }
 }
 @media (prefers-reduced-motion: reduce) { .gt-n { transition: none; } }
+.gt-charts { margin: 0 0 3rem !important; padding: clamp(3rem, 6vw, 4.5rem) 0; background: #a9503d; box-sizing: border-box; }
+.gt-charts__in { max-width: 1180px; margin: 0 auto; padding-inline: clamp(16px, 3vw, 32px); box-sizing: border-box; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.2rem; }
+.gt-chart { margin: 0; padding: 1.5rem 1.4rem 1.3rem; border-radius: 22px; background: #1f1b18; color: #ece4d3; box-shadow: 0 18px 40px -18px rgba(0,0,0,.55); }
+.article .gt-chart figcaption b { display: block; font-size: 1.25rem; letter-spacing: -.01em; color: #fff6e6 !important; }
+.gt-chart figcaption span { display: block; font-size: .82rem; color: #b9ad98; margin: .25rem 0 1.1rem; }
+.gt-chart ul { list-style: none; margin: 0; padding: 0; }
+.article .gt-chart li { display: grid; grid-template-columns: 7.2rem 1fr 3.6rem; align-items: center; gap: .6rem; margin: 0 0 .55rem; padding: 0; font-size: .82rem; cursor: default; }
+.article .gt-chart li::before { content: none !important; display: none !important; }
+.gt-chart li i { position: relative; display: block; height: 18px; border-radius: 999px; background: rgba(236,228,211,.08); overflow: hidden; }
+.gt-chart li i::after { content: ""; position: absolute; inset: 0 auto 0 0; width: var(--w, 0%); border-radius: 999px; background: linear-gradient(90deg, #e0a646, #f6cf73); transition: width 1s cubic-bezier(.2,.8,.2,1); }
+.gt-chart li.is-base i::after { background: #7d7468; }
+.gt-chart li.is-final i::after { background: linear-gradient(90deg, #e8664b, #ff8f6b); }
+.gt-chart li.is-base span { color: #b9ad98; }
+.gt-chart li em { font-style: normal; font-weight: 800; text-align: right; color: #fff6e6; }
+.gt-chart li:hover i { background: rgba(236,228,211,.16); }
+.gt-chart > p { margin: 1rem 0 0; padding-top: .9rem; border-top: 1px solid rgba(236,228,211,.14); font-size: .9rem; color: #ece4d3; }
+.gt-chart__key { grid-column: 1 / -1; display: flex; gap: 1.4rem; flex-wrap: wrap; margin: .2rem 0 0; font-size: .8rem; color: #ece4d3; }
+.gt-chart__key span::before { content: ""; display: inline-block; width: 22px; height: 10px; border-radius: 999px; margin-right: .45rem; vertical-align: middle; background: var(--c); }
+@media (max-width: 900px) { .gt-charts__in { grid-template-columns: 1fr; } }
 </style>
 
 <script>
+(() => { const box = document.querySelector('[data-gt-charts]'); if (!box) return;
+  const fill = () => box.querySelectorAll('li[data-v]').forEach((li) => { const v = +li.dataset.v, m = +li.dataset.max || 100; li.querySelector('i').style.setProperty('--w', Math.max(2, v / m * 100) + '%'); li.title = li.querySelector('span').textContent + ': ' + li.querySelector('em').textContent; });
+  if ('IntersectionObserver' in window) { const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { fill(); io.disconnect(); } }, { threshold: .2 }); io.observe(box); } else fill();
+})();
 (() => {
   const how = document.querySelector('.gt-how'); if (!how) return;
   const strip = document.createElement('div'); strip.className = 'gt-how__walk'; strip.setAttribute('aria-hidden', 'true');
