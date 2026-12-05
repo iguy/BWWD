@@ -51,7 +51,7 @@ status: "new"
 <h2>Who GODTET are: Sydney's instrumental jazz band</h2>
 <p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
-<figure class="gt-who__img gt-who__vid" data-gt-cycle><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.jpg" class="is-on" autoplay muted loop playsinline preload="metadata" aria-label="Walk cycles of the cat-eared figure from Gary Crossey's 2011 sketch"></video><figcaption>Walk cycles from a 2011 sketch by <a href="/artwork/">Gary Crossey</a></figcaption></figure>
+<figure class="gt-who__img gt-who__vid" data-gt-cycle><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4?v=2" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.jpg?v=2" class="is-on" autoplay muted loop playsinline preload="metadata" aria-label="Walk cycles of the cat-eared figure from Gary Crossey's 2011 sketch"></video><figcaption>Walk cycles from a 2011 sketch by <a href="/artwork/">Gary Crossey</a></figcaption></figure>
 </div>
 </section>
 
@@ -301,9 +301,9 @@ status: "new"
 <p class="gt-lab__kicker">The science bit</p>
 <h2>Harmonic mixing explained: how a key mix works</h2>
 <div class="gt-lab__bubbles">
-  <div class="gt-lab__bubble"><div class="gt-lab__fig" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.jpg" muted loop playsinline autoplay preload="metadata"></video></div><h3>Every song has a key</h3><p>Think of a key as a song's home colour. Songs in the same key, or a key next door, get along. DJs gave every key a number and a letter, 1A to 12B, and laid them out round a wheel like a clock. It's called the Camelot wheel.</p><p class="gt-lab__more">More: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a></p></div>
-  <div class="gt-lab__bubble"><div class="gt-lab__fig" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.jpg" muted loop playsinline autoplay preload="metadata"></video></div><h3>How to read the Camelot wheel</h3><p>The big outside ring is the brighter, major keys (B). The small inside ring is the moodier, minor keys (A). Each dot on the wheel above is one GODTET track. Played as released, Arp (10A) starts us off. In my key arrangement it's Cantus (1B), right at the top.</p></div>
-  <div class="gt-lab__bubble"><div class="gt-lab__fig gt-lab__fig--pair" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.jpg" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.jpg" muted loop playsinline autoplay preload="metadata"></video></div><h3>Which key changes work, and which clash</h3><p>Stay on the same number. Step one number round the clock. Or hop straight in or out between the rings. Moon (3B) into Hi (4B): friends. Hi (4B) into Mens Choir (10B): right across the wheel, and they clash.</p></div>
+  <div class="gt-lab__bubble"><div class="gt-lab__fig" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.mp4?v=2" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div><h3>Every song has a key</h3><p>Think of a key as a song's home colour. Songs in the same key, or a key next door, get along. DJs gave every key a number and a letter, 1A to 12B, and laid them out round a wheel like a clock. It's called the Camelot wheel.</p><p class="gt-lab__more">More: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a></p></div>
+  <div class="gt-lab__bubble"><div class="gt-lab__fig" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4?v=2" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div><h3>How to read the Camelot wheel</h3><p>The big outside ring is the brighter, major keys (B). The small inside ring is the moodier, minor keys (A). Each dot on the wheel above is one GODTET track. Played as released, Arp (10A) starts us off. In my key arrangement it's Cantus (1B), right at the top.</p></div>
+  <div class="gt-lab__bubble"><div class="gt-lab__fig gt-lab__fig--pair" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.mp4?v=2" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.mp4?v=2" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.jpg?v=2" muted loop playsinline autoplay preload="metadata"></video></div><h3>Which key changes work, and which clash</h3><p>Stay on the same number. Step one number round the clock. Or hop straight in or out between the rings. Moon (3B) into Hi (4B): friends. Hi (4B) into Mens Choir (10B): right across the wheel, and they clash.</p></div>
 </div>
 </div>
 </section>
@@ -525,8 +525,8 @@ status: "new"
 .gt-who__vid video { position: absolute; inset: 0; opacity: 0; transition: opacity 1.6s ease; }
 .gt-who__vid video.is-on { opacity: 1; }
 .gt-how__walk { left: 0 !important; bottom: 0 !important; height: 62% !important; gap: 0 !important; display: flex !important; width: max-content; opacity: .55 !important; mix-blend-mode: multiply; filter: sepia(.6) saturate(1.4) hue-rotate(-20deg) contrast(1.2); animation: gtHowMarquee 70s linear infinite !important; }
-.gt-how__walk video { transform: scaleX(-1); height: 100%; width: auto; margin-right: -2.5vw; filter: saturate(0) brightness(1.5) contrast(2.4) !important; }
-@keyframes gtHowMarquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.gt-how__walk video { height: 100%; width: auto; margin-right: -2.5vw; filter: saturate(0) brightness(1.5) contrast(2.4) !important; }
+@keyframes gtHowMarquee { from { transform: translateX(-50%); } to { transform: translateX(0); } }
 
 .hero--sleeve .gt-hero-walk { top: 0 !important; bottom: 0 !important; height: 100% !important; align-items: center !important; }
 .hero--sleeve .gt-hero-walk video { object-position: center !important; height: 100% !important; }
@@ -999,7 +999,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 (() => {
   const how = document.querySelector('.gt-how'); if (!how) return;
   const strip = document.createElement('div'); strip.className = 'gt-how__walk'; strip.setAttribute('aria-hidden', 'true');
-  [2, 7, 4, 9, 1, 6, 2, 7, 4, 9, 1, 6].forEach((n) => { const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = !matchMedia('(prefers-reduced-motion: reduce)').matches; v.setAttribute('preload', 'metadata'); strip.append(v); });
+  [2, 7, 4, 9, 1, 6, 2, 7, 4, 9, 1, 6].forEach((n) => { const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4?v=2'; v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = !matchMedia('(prefers-reduced-motion: reduce)').matches; v.setAttribute('preload', 'metadata'); strip.append(v); });
   how.prepend(strip);
 })();
 
@@ -1204,7 +1204,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
   const art = document.querySelector('.gt-art'); if (!art) return;
   const strip = document.createElement('div'); strip.className = 'gt-art__walk'; strip.setAttribute('aria-hidden', 'true');
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  [1, 3, 6, 8, 9, 2].forEach((n, i) => { const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.poster = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.jpg'; v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = !still; v.setAttribute('preload', 'metadata'); v.addEventListener('loadedmetadata', () => { v.currentTime = (i * 0.7) % (v.duration || 5); }); strip.append(v); });
+  [1, 3, 6, 8, 9, 2].forEach((n, i) => { const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4?v=2'; v.poster = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.jpg?v=2'; v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = !still; v.setAttribute('preload', 'metadata'); v.addEventListener('loadedmetadata', () => { v.currentTime = (i * 0.7) % (v.duration || 5); }); strip.append(v); });
   const bg = art.querySelector('.gt-art__bg'); bg ? bg.after(strip) : art.prepend(strip);
 })();
 
@@ -1212,14 +1212,14 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 (() => {
   const hero = document.querySelector('.hero--sleeve'); if (!hero) return;
   const w = document.createElement('div'); w.className = 'gt-hero-walk'; w.setAttribute('aria-hidden', 'true');
-  for (let n = 1; n <= 9; n++) { const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.poster = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.jpg'; v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('preload', 'metadata'); w.append(v); }
+  for (let n = 1; n <= 9; n++) { const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4?v=2'; v.poster = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.jpg?v=2'; v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('preload', 'metadata'); w.append(v); }
   const bg = hero.querySelector('.gt-hero-bg'); bg ? bg.after(w) : hero.prepend(w);
 })();
 
 (() => {
   const fig = document.querySelector('[data-gt-cycle]'); if (!fig) return;
   const first = fig.querySelector('video'); const vids = [first];
-  for (let n = 1; n <= 9; n++) { if (n === 5) continue; const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('preload', 'auto'); v.setAttribute('aria-hidden', 'true'); fig.insertBefore(v, fig.querySelector('figcaption')); vids.push(v); }
+  for (let n = 1; n <= 9; n++) { if (n === 5) continue; const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4?v=2'; v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('preload', 'auto'); v.setAttribute('aria-hidden', 'true'); fig.insertBefore(v, fig.querySelector('figcaption')); vids.push(v); }
   let i = 0;
   setInterval(() => { const cur = vids[i]; i = (i + 1) % vids.length; const nx = vids[i]; nx.currentTime = 0; const p = nx.play(); if (p && p.catch) p.catch(() => {}); nx.classList.add('is-on'); cur.classList.remove('is-on'); }, 5200);
 })();
