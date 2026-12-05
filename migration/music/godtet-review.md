@@ -298,12 +298,12 @@ status: "new"
 </section>
 <section class="gt-lab" data-gt-band>
 <div class="gt-lab__in">
-<p class="gt-lab__kicker">★ The science bit ★</p>
+<p class="gt-lab__kicker">The science bit</p>
 <h2>Harmonic mixing explained: how a key mix works</h2>
 <div class="gt-lab__bubbles">
-  <div class="gt-lab__bubble"><span class="gt-lab__icon">♪</span><h3>Every song has a key</h3><p>Think of a key as a song's home colour. Songs in the same key, or a key next door, get along. DJs gave every key a number and a letter, 1A to 12B, and laid them out round a wheel like a clock. It's called the Camelot wheel.</p><p class="gt-lab__more">More: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a></p></div>
-  <div class="gt-lab__bubble"><span class="gt-lab__icon">◎</span><h3>How to read the Camelot wheel</h3><p>The big outside ring is the brighter, major keys (B). The small inside ring is the moodier, minor keys (A). Each dot on the wheel above is one GODTET track. Played as released, Arp (10A) starts us off. In my key arrangement it's Cantus (1B), right at the top.</p></div>
-  <div class="gt-lab__bubble"><span class="gt-lab__icon">⇄</span><h3>Which key changes work, and which clash</h3><p>Stay on the same number. Step one number round the clock. Or hop straight in or out between the rings. Moon (3B) into Hi (4B): friends. Hi (4B) into Mens Choir (10B): right across the wheel, and they clash.</p></div>
+  <div class="gt-lab__bubble"><div class="gt-lab__fig" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.jpg" muted loop playsinline autoplay preload="metadata"></video></div><h3>Every song has a key</h3><p>Think of a key as a song's home colour. Songs in the same key, or a key next door, get along. DJs gave every key a number and a letter, 1A to 12B, and laid them out round a wheel like a clock. It's called the Camelot wheel.</p><p class="gt-lab__more">More: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a></p></div>
+  <div class="gt-lab__bubble"><div class="gt-lab__fig" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.jpg" muted loop playsinline autoplay preload="metadata"></video></div><h3>How to read the Camelot wheel</h3><p>The big outside ring is the brighter, major keys (B). The small inside ring is the moodier, minor keys (A). Each dot on the wheel above is one GODTET track. Played as released, Arp (10A) starts us off. In my key arrangement it's Cantus (1B), right at the top.</p></div>
+  <div class="gt-lab__bubble"><div class="gt-lab__fig gt-lab__fig--pair" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.jpg" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.jpg" muted loop playsinline autoplay preload="metadata"></video></div><h3>Which key changes work, and which clash</h3><p>Stay on the same number. Step one number round the clock. Or hop straight in or out between the rings. Moon (3B) into Hi (4B): friends. Hi (4B) into Mens Choir (10B): right across the wheel, and they clash.</p></div>
 </div>
 </div>
 </section>
@@ -645,29 +645,22 @@ status: "new"
 @media (prefers-reduced-motion: reduce) { .gt-who__img img { animation: none; } }
 @media (max-width: 900px) { .gt-who__in { grid-template-columns: 1fr; } }
 
-.gt-lab { position: relative; overflow: hidden; isolation: isolate; margin: 1rem 0 3rem !important; padding: clamp(3rem, 7vw, 5.5rem) clamp(16px, 4vw, 48px); box-sizing: border-box; background: #ddd2bd; }
-.gt-lab__bg { position: absolute; inset: -60px; z-index: -3; display: grid; grid-template-columns: 1fr 1fr; filter: blur(26px) sepia(.35) saturate(.8); opacity: .55; }
-.gt-lab__bg span { background-size: cover; background-position: center; }
-.gt-lab__orb { position: absolute; z-index: -2; border-radius: 50%; mix-blend-mode: multiply; opacity: .35; animation: gtDrift 60s ease-in-out infinite alternate; }
-.gt-lab__sym { position: absolute; z-index: -1; font-weight: 800; line-height: 1; color: #2a2622; opacity: .18; animation: gtFloat 40s ease-in-out infinite alternate; pointer-events: none; user-select: none; }
-@keyframes gtDrift { from { transform: translate(0, 0) scale(1); } to { transform: translate(6vw, -4vw) scale(1.15); } }
-@keyframes gtFloat { from { transform: translate(0, 0) rotate(0deg); } to { transform: translate(-3vw, 3vw) rotate(25deg); } }
-@media (prefers-reduced-motion: reduce) { .gt-lab__orb, .gt-lab__sym { animation: none; } }
+.gt-lab { position: relative; margin: 0 !important; padding: clamp(3rem, 7vw, 5rem) clamp(16px, 4vw, 48px); box-sizing: border-box; background: #ece4d3; }
 .gt-lab__in { position: relative; max-width: 1180px; margin: 0 auto; padding-inline: clamp(16px, 3vw, 32px); box-sizing: border-box; }
 .gt-lab__kicker { margin: 0 0 .4rem; font-size: .72rem; font-weight: 800; letter-spacing: .3em; text-transform: uppercase; color: #a9503d; }
 .gt-lab h2 { margin: 0 0 2rem; font-size: clamp(1.8rem, 4vw, 3rem); letter-spacing: -.03em; }
-.gt-lab__bubbles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.4vw, 2rem); align-items: start; }
-.gt-lab__bubble { position: relative; padding: 2.6rem 1.5rem 1.5rem; border-radius: 48% 52% 46% 54% / 18% 18% 14% 14%; background: #f6f1e7; border: 3px solid #2a2622; box-shadow: 8px 8px 0 #a9503d; }
-.gt-lab__bubble:nth-child(2) { margin-top: 2.4rem; box-shadow: 8px 8px 0 #44596f; }
-.gt-lab__bubble:nth-child(3) { margin-top: 1rem; box-shadow: 8px 8px 0 #c79d4f; }
-.gt-lab__bubble::after { content: ""; position: absolute; left: 22%; bottom: -18px; width: 26px; height: 26px; background: #f6f1e7; border-right: 3px solid #2a2622; border-bottom: 3px solid #2a2622; transform: rotate(45deg) skew(10deg, 10deg); }
-.gt-lab__icon { position: absolute; top: -26px; left: 1.2rem; width: 52px; height: 52px; display: grid; place-items: center; border-radius: 50%; background: #a9503d; color: #f6f1e7; font-size: 1.6rem; border: 3px solid #2a2622; }
-.gt-lab__bubble:nth-child(2) .gt-lab__icon { background: #44596f; }
-.gt-lab__bubble:nth-child(3) .gt-lab__icon { background: #c79d4f; color: #2a2622; }
+.gt-lab__bubbles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; align-items: stretch; }
+.gt-lab__bubble { position: relative; padding: 0 1.4rem 1.4rem; border-radius: 22px; background: #f6f1e7; box-shadow: 0 6px 18px -8px rgba(42,38,34,.35); overflow: hidden; }
+.gt-lab__fig { display: flex; justify-content: center; align-items: flex-end; gap: 0; height: 190px; margin: 0 -1.4rem 1.1rem; background: linear-gradient(180deg, #e3c99f, #f6f1e7); mix-blend-mode: normal; }
+.gt-lab__bubble:nth-child(2) .gt-lab__fig { background: linear-gradient(180deg, #c9d3d6, #f6f1e7); }
+.gt-lab__bubble:nth-child(3) .gt-lab__fig { background: linear-gradient(180deg, #e7b3a6, #f6f1e7); }
+.gt-lab__fig { isolation: isolate; }
+.gt-lab__fig video { height: 100%; width: auto; max-width: none !important; margin: 0 !important; border-radius: 0 !important; box-shadow: none !important; mix-blend-mode: multiply; filter: saturate(0) contrast(1.8) brightness(1.35) !important; }
+.gt-lab__fig--pair video { height: 92%; margin: 0 -.6rem !important; }
 .gt-lab__bubble h3 { margin: 0 0 .6rem; font-size: 1.15rem; }
 .gt-lab__bubble p { margin: 0 0 .6rem; font-size: .96rem; line-height: 1.55; }
 .gt-lab__more { font-size: .82rem !important; }
-@media (max-width: 900px) { .gt-lab__bubbles { grid-template-columns: 1fr; } .gt-lab__bubble:nth-child(n) { margin-top: 1.6rem; } }
+@media (max-width: 900px) { .gt-lab__bubbles { grid-template-columns: 1fr; } }
 
 .gt-proof { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.2rem; margin: 1.2rem 0 3rem; }
 .gt-proof__card { position: relative; padding: 1.4rem 1.3rem 1.3rem; border-radius: 22px; background: #ddd2bd; box-shadow: 0 6px 18px -8px rgba(42,38,34,.35); }
@@ -1019,16 +1012,6 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 
 (() => { if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('.gt-walkers video, .gt-who__vid video').forEach((v) => { v.removeAttribute('autoplay'); v.pause(); }); })();
 
-(() => {
-  const lab = document.querySelector('.gt-lab'); const imgs = document.querySelectorAll('.gt-art img'); if (!lab) return;
-  const bg = document.createElement('div'); bg.className = 'gt-lab__bg'; bg.setAttribute('aria-hidden', 'true');
-  imgs.forEach((img) => { const sp = document.createElement('span'); sp.style.backgroundImage = 'url(' + (img.currentSrc || img.src) + ')'; bg.appendChild(sp); });
-  lab.prepend(bg);
-  const cols = ['#a9503d', '#44596f', '#c79d4f', '#5a534a'];
-  [[8, 12, 34], [70, 6, 26], [42, 60, 40], [86, 64, 22], [18, 78, 18]].forEach(([x, y, w], i) => { const o = document.createElement('span'); o.className = 'gt-lab__orb'; o.setAttribute('aria-hidden', 'true'); o.style.cssText = 'left:' + x + '%;top:' + y + '%;width:' + w + 'vw;height:' + w + 'vw;background:' + cols[i % 4] + ';animation-delay:-' + (i * 11) + 's'; lab.append(o); });
-  const syms = ['♪', '♫', '♩', '♬', '♭', '♯', '★', '✦', '⚛', '◎', '⇄', '↻', '△', '◐', '✶', '∿', '⊕', '☉', '♮', '𝄞'];
-  for (let i = 0; i < 46; i++) { const sp = document.createElement('span'); sp.className = 'gt-lab__sym'; sp.setAttribute('aria-hidden', 'true'); sp.textContent = syms[i % syms.length]; const size = 1 + ((i * 37) % 30) / 10; sp.style.cssText = 'left:' + ((i * 53) % 100) + '%;top:' + ((i * 29 + 7) % 100) + '%;font-size:' + size + 'rem;color:' + cols[i % 4] + ';animation-duration:' + (30 + (i % 7) * 6) + 's;animation-delay:-' + (i * 3) + 's'; lab.append(sp); }
-})();
 
 (() => {
   const hero = document.querySelector('.hero--sleeve'); const imgs = document.querySelectorAll('.gt-art img'); if (!hero || !imgs.length) return;
