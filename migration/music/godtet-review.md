@@ -1,5 +1,5 @@
 ---
-title: "GODTET Review: Sydney's Genre-Free Jazz Band, Album by Album"
+title: "GODTET Review in Progress: Sydney's Genre-Free Jazz Band, Track by Track"
 listTitle: "GODTET"
 slug: "godtet-review"
 oldUrl: "https://betterworldwithdesign.com/godtet-review/"
@@ -44,9 +44,17 @@ status: "new"
 </section>
 
 <div class="gt-answer">
-<p class="gt-answer__q">What kind of music is GODTET?</p>
+<p class="gt-answer__q">The band</p>
 <p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
+
+<h2>Where I've landed so far</h2>
+<div class="gt-sofar">
+<div><b>The blend</b><p>Blown Bamboo Pipes is the one that got me. That sound is so solid I'm not picking the instruments out one by one, and that's the point I'm slowly getting to. A lot of bands have one player hitting it a bit harder than the rest. Here they're a unit.</p></div>
+<div><b>The debut still wins</b><p>The first record is harder and more unique than what came after. "Godtet" is my 9.8, "Arp" is close behind, and "Take Off" is messy in a good way.</p></div>
+<div><b>The orchestra record has a formula</b><p>Big opening, then the switch at the two-minute mark. "Cantus" gets away with it. "Always Bright" doesn't. "The Fall Line" is the one where the band and the orchestra actually blend.</p></div>
+</div>
+<p>Openings are their strength. Endings are where they lose me: tracks that stop dead mid-beat, or ones I don't feel I should have to sit through to the end. The full album-by-album review comes once I've finished cutting.</p>
 
 <h2>The key path</h2>
 <p>Every track on the playlist sits on the Camelot wheel, and the line follows the playing order. Switch the order and watch what happens: blue steps flow, red ones clash.</p>
@@ -65,9 +73,9 @@ status: "new"
 </div>
 
 <div class="gt-faq">
-<details><summary>What is a key mix?</summary><p>Every song sits in a musical key. DJs give each key a code on the Camelot wheel, like 8A or 3B. Move to the same code, one step round the wheel, or straight in or out, and the change sounds like it belongs. Jump across the wheel and the notes clash, even when the tempo matches. That's why I sort by key first: the playlist plays like one long set instead of a pile of albums.</p><p>More: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a>.</p></details>
-<details><summary>How do I read the wheel?</summary><p>Outer ring is major keys, inner ring is minor. Each dot is a track. Cantus (Live) opens the playlist at 1B, top of the outer ring.</p></details>
-<details><summary>What are the safe moves?</summary><p>Same number, one number either way, or straight across between the rings. Moon (3B) into Hi (4B) works. Hi (4B) into Mens Choir (10B) is a jump, and you can hear it.</p></details>
+<details><summary>Key mixing, the short version</summary><p>I go by key. Every song has one, and DJs number them on something called the Camelot wheel, so you get codes like 8A or 3B instead of music theory. If the next track sits on the same code, one step round, or straight across to the other ring, it slides in like it was meant to be there. Jump to the far side of the wheel and something feels off, even when the tempo lines up, and most people couldn't tell you why. That's what I'm trying to avoid, so the whole thing plays like one long set rather than a pile of albums.</p><p>More: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a>.</p></details>
+<details><summary>Reading the wheel</summary><p>Outer ring is major keys, inner ring is minor. Each dot is a track. Cantus (Live) opens the playlist at 1B, top of the outer ring.</p></details>
+<details><summary>Moves that work, and one that doesn't</summary><p>Same number, one number either way, or straight across between the rings. Moon (3B) into Hi (4B) works. Hi (4B) into Mens Choir (10B) is a jump, and you can hear it.</p></details>
 </div>
 
 <h2>How I sorted it</h2>
@@ -146,7 +154,7 @@ status: "new"
 </ul>
 
 <div class="gt-answer">
-<p class="gt-answer__q">Is GODTET a jam band?</p>
+<p class="gt-answer__q">Jam band? Not quite.</p>
 <p>Not in the Grateful Dead sense. They improvise like one (every live set is different, and nobody is told what to play), but the sound is arranged and disciplined. Still, if I hit the right bar on the right night, this gang could be tossing down a set, wings getting served and more expensive wine being drunk.</p>
 </div>
 
@@ -243,6 +251,14 @@ status: "new"
 </div>
 
 <style>
+.gt-sofar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1.2rem 0 1.4rem; }
+.gt-sofar > div { padding: 1.1rem 1.2rem; border-radius: 18px; background: #ddd2bd; }
+.gt-sofar > div:nth-child(1) { background: #e3c99f; }
+.gt-sofar > div:nth-child(3) { background: #c9d3d6; }
+.gt-sofar b { display: block; margin-bottom: .4rem; font-size: 1.05rem; }
+.gt-sofar p { margin: 0; font-size: .95rem; line-height: 1.5; }
+@media (max-width: 900px) { .gt-sofar { grid-template-columns: 1fr; } }
+
 .gt-two { position: relative; padding: clamp(2rem, 5vw, 3.6rem) clamp(16px, 4vw, 48px); margin: 3rem 0 !important; background: linear-gradient(90deg, #e9d3b0 0%, #e3c99f 50%, #c9d3d6 50%, #bfcbd0 100%); box-sizing: border-box; }
 .gt-two > div { position: relative; z-index: 1; }
 .gt-two > div:first-child { padding-right: clamp(0px, 2vw, 24px); }
