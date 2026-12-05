@@ -734,7 +734,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 
 (() => {
   document.querySelectorAll('.gt-art, [data-gt-band]').forEach((art) => {
-    const fit = () => { art.style.marginLeft = '0px'; art.style.width = ''; const left = art.getBoundingClientRect().left; const w = document.documentElement.clientWidth; art.style.marginLeft = (-left) + 'px'; art.style.width = w + 'px'; };
+    const fit = () => { art.style.setProperty('margin-left', '0px', 'important'); art.style.width = ''; const left = art.getBoundingClientRect().left; const w = document.documentElement.clientWidth; art.style.setProperty('margin-left', (-left) + 'px', 'important'); art.style.setProperty('width', w + 'px', 'important'); art.style.setProperty('max-width', 'none', 'important'); };
     fit(); addEventListener('resize', fit);
   });
 })();
