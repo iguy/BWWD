@@ -68,18 +68,18 @@ status: "new"
       <li data-x="76" data-y="44"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/1Sayx62gnPCTawjndMhbnb" data-blurb="Spotify says GODTET listeners play this too.">40 Winks</a></li>
       <li data-x="47" data-y="58"><a class="gt-n gt-n--alike" href="https://open.spotify.com/artist/1V1TVU82iVw065XEKFS6z4" data-blurb="Spotify says GODTET listeners play this too.">I Am An Instrument</a></li>
 
-      <li data-x="68" data-y="52"><a class="gt-n gt-n--family" href="https://open.spotify.com/search/Godriguez" data-blurb="Dave Rodriguez's own beat-maker name. GODTET started when he took his production back to a live band.">Godriguez</a></li>
-      <li data-x="70" data-y="80"><a class="gt-n gt-n--family" href="https://open.spotify.com/search/Sampa%20the%20Great%20The%20Great%20Mixtape" data-blurb="Godriguez produced Sampa the Great's 2015 debut, The Great Mixtape.">Sampa the Great</a></li>
-      <li data-x="44" data-y="72"><a class="gt-n gt-n--family" href="https://open.spotify.com/search/Hiatus%20Kaiyote" data-blurb="Simon Mavin of Hiatus Kaiyote has played in the GODTET line-up.">Hiatus Kaiyote</a></li>
-      <li data-x="56" data-y="76"><a class="gt-n gt-n--family" href="https://open.spotify.com/search/30%2F70" data-blurb="Melbourne collective. Ziggy Zeitgeist has played with GODTET.">30/70</a></li>
-      <li data-x="20" data-y="25"><a class="gt-n gt-n--family" href="https://open.spotify.com/search/GODTET%20Sydney%20Symphony%20Orchestra" data-blurb="Recorded live at the Sydney Opera House in May 2024, arranged by Novak Manojlovic and conducted by Nicholas Buc. Out November 2025.">Sydney Symphony Orchestra</a></li>
+      <li data-x="68" data-y="52"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL" data-blurb="Dave Rodriguez's own beat-maker name. GODTET started when he took his production back to a live band.">Godriguez</a></li>
+      <li data-x="70" data-y="80"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/7fw0E8WHdG3r9SuPBcGmWk" data-blurb="Godriguez produced Sampa the Great's 2015 debut, The Great Mixtape.">Sampa the Great</a></li>
+      <li data-x="44" data-y="72"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/43JlwunhXm1oqdKyOa2Z9Y" data-blurb="Simon Mavin of Hiatus Kaiyote has played in the GODTET line-up.">Hiatus Kaiyote</a></li>
+      <li data-x="56" data-y="76"><a class="gt-n gt-n--family" href="https://open.spotify.com/artist/2hmDAP9qrP22L93Pbq7FWM" data-blurb="Melbourne collective. Ziggy Zeitgeist has played with GODTET.">30/70</a></li>
+      <li data-x="20" data-y="25"><a class="gt-n gt-n--family" href="https://open.spotify.com/album/6GlZFjbcRtT42ziA4W9efu" data-blurb="Recorded live at the Sydney Opera House in May 2024, arranged by Novak Manojlovic and conducted by Nicholas Buc. Out November 2025.">Sydney Symphony Orchestra</a></li>
 
-      <li data-x="55" data-y="16"><a class="gt-n gt-n--scene" href="https://open.spotify.com/search/Alfa%20Mist" data-blurb="From Every Noise's UK contemporary jazz map.">Alfa Mist</a></li>
-      <li data-x="72" data-y="26"><a class="gt-n gt-n--scene" href="https://open.spotify.com/search/Kamaal%20Williams" data-blurb="From Every Noise's UK contemporary jazz map.">Kamaal Williams</a></li>
-      <li data-x="84" data-y="34"><a class="gt-n gt-n--scene" href="https://open.spotify.com/search/Blue%20Lab%20Beats" data-blurb="From Every Noise's UK contemporary jazz map.">Blue Lab Beats</a></li>
-      <li data-x="47" data-y="20"><a class="gt-n gt-n--scene" href="https://open.spotify.com/search/Nubya%20Garcia" data-blurb="From Every Noise's UK contemporary jazz map.">Nubya Garcia</a></li>
-      <li data-x="50" data-y="84"><a class="gt-n gt-n--scene" href="https://open.spotify.com/search/Ezra%20Collective" data-blurb="From Every Noise's UK contemporary jazz map.">Ezra Collective</a></li>
-      <li data-x="62" data-y="8"><a class="gt-n gt-n--scene" href="https://open.spotify.com/search/Matthew%20Halsall" data-blurb="From Every Noise's UK contemporary jazz map.">Matthew Halsall</a></li>
+      <li data-x="55" data-y="16"><a class="gt-n gt-n--scene" href="https://open.spotify.com/artist/2i1CPudyCUjL50Wqjv8AMI" data-blurb="From Every Noise's UK contemporary jazz map.">Alfa Mist</a></li>
+      <li data-x="72" data-y="26"><a class="gt-n gt-n--scene" href="https://open.spotify.com/artist/01mXk9IDlVczWwZvVHAiIS" data-blurb="From Every Noise's UK contemporary jazz map.">Kamaal Williams</a></li>
+      <li data-x="84" data-y="34"><a class="gt-n gt-n--scene" href="https://open.spotify.com/artist/4YLUMAgNyttwx4hUHgtBtR" data-blurb="From Every Noise's UK contemporary jazz map.">Blue Lab Beats</a></li>
+      <li data-x="47" data-y="20"><a class="gt-n gt-n--scene" href="https://open.spotify.com/artist/6O5k8LLRfDK8v9jj1GazAQ" data-blurb="From Every Noise's UK contemporary jazz map.">Nubya Garcia</a></li>
+      <li data-x="50" data-y="84"><a class="gt-n gt-n--scene" href="https://open.spotify.com/artist/5BRAUN0yN8557PLRZIr02W" data-blurb="From Every Noise's UK contemporary jazz map.">Ezra Collective</a></li>
+      <li data-x="62" data-y="8"><a class="gt-n gt-n--scene" href="https://open.spotify.com/artist/0Cioop2zjxXxtcPUme7R46" data-blurb="From Every Noise's UK contemporary jazz map.">Matthew Halsall</a></li>
 
       <li data-x="16" data-y="9"><a class="gt-n gt-n--mine" href="https://open.spotify.com/artist/7w29UYBi0qsHi5RTcv3lmA" data-blurb="In my recent plays: Björk live with the Hamrahlíð Choir. It sits right next to GODTET's 'Womens Choir'.">Björk &amp; Hamrahlíð Choir</a></li>
       <li data-x="12" data-y="39"><a class="gt-n gt-n--mine" href="https://open.spotify.com/artist/3MKCzCnpzw3TjUYs2v7vDA" data-blurb="In my recent plays: Romeo and Juliet. It's the orchestral side of my listening, and why the Sydney Symphony record caught me.">Tchaikovsky</a></li>
@@ -90,13 +90,17 @@ status: "new"
   <aside class="gt-map__info" aria-live="polite">
     <p class="gt-map__kicker">Hover or tap a name</p>
     <p class="gt-map__name">GODTET</p>
-    <p class="gt-map__desc">Every name opens on Spotify. Names are placed by ear, not by algorithm.</p>
+    <p class="gt-map__desc">Every name opens on Spotify. The lines show how each one connects to GODTET. Hover or tap a name to see why.</p>
     <ul class="gt-map__key">
       <li><i class="k-core"></i>The band</li>
       <li><i class="k-alike"></i>Spotify: sounds like</li>
       <li><i class="k-family"></i>Side projects &amp; family</li>
       <li><i class="k-scene"></i>UK contemporary jazz</li>
       <li><i class="k-mine"></i>What I was playing</li>
+      <li><b class="l-alike"></b>Fans also play</li>
+      <li><b class="l-family"></b>Played or produced together</li>
+      <li><b class="l-scene"></b>Same scene</li>
+      <li><b class="l-mine"></b>My listening</li>
     </ul>
   </aside>
 </div>
@@ -183,10 +187,10 @@ status: "new"
 
 <h2>Side projects I'm checking out</h2>
 <ul class="gt-threads">
-  <li><b><a href="https://en.wikipedia.org/wiki/Sampa_the_Great">Sampa the Great</a>, <a href="https://open.spotify.com/search/Sampa%20the%20Great%20The%20Great%20Mixtape"><em>The Great Mixtape</em></a> (2015).</b> Godriguez (Dave Rodriguez) produced it. Start with "Blue Boss".</li>
-  <li><b><a href="https://open.spotify.com/search/Godriguez">Godriguez</a>, <em>Vol. 1 '14–'18</em>.</b> His beat tape from before the band, pressed on just 150 LPs.</li>
-  <li><b><a href="https://open.spotify.com/search/Hiatus%20Kaiyote">Hiatus Kaiyote</a>.</b> Simon Mavin has played in the GODTET line-up.</li>
-  <li><b><a href="https://open.spotify.com/search/30%2F70">30/70</a>.</b> The Melbourne collective Ziggy Zeitgeist comes from.</li>
+  <li><b><a href="https://en.wikipedia.org/wiki/Sampa_the_Great">Sampa the Great</a>, <a href="https://open.spotify.com/artist/7fw0E8WHdG3r9SuPBcGmWk"><em>The Great Mixtape</em></a> (2015).</b> Godriguez (Dave Rodriguez) produced it. Start with "Blue Boss".</li>
+  <li><b><a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Godriguez</a>, <em>Vol. 1 '14–'18</em>.</b> His beat tape from before the band, pressed on just 150 LPs.</li>
+  <li><b><a href="https://open.spotify.com/artist/43JlwunhXm1oqdKyOa2Z9Y">Hiatus Kaiyote</a>.</b> Simon Mavin has played in the GODTET line-up.</li>
+  <li><b><a href="https://open.spotify.com/artist/2hmDAP9qrP22L93Pbq7FWM">30/70</a>.</b> The Melbourne collective Ziggy Zeitgeist comes from.</li>
   <li><b><a href="https://open.spotify.com/artist/3m2QbQV4vmNLDSCbQlBkJB">Novak Manojlovic</a>.</b> GODTET's long-time collaborator, who composed and arranged the orchestra album, with <a href="https://open.spotify.com/artist/6urvbTw4Mi2tGEEyBVXgMo">the Sydney Symphony Orchestra</a> conducted by Nicholas Buc.</li>
   <li><b>GODTET <em>+Strings</em></b> and <b><em>Meditations &amp; Suite</em>.</b> Two records in the catalogue I haven't reached yet.</li>
 </ul>
@@ -245,6 +249,24 @@ status: "new"
 .gt-map__desc { margin: 0 0 1rem; font-size: .98rem; line-height: 1.5; }
 .gt-map__key { list-style: none; margin: 0; padding: .8rem 0 0; border-top: 1px solid #c9bea8; font-size: .76rem; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; display: flex; flex-wrap: wrap; gap: .45rem 1.2rem; }
 .gt-map__key li { display: flex; align-items: center; gap: .5rem; margin: 0; padding: 0 !important; }
+
+.gt-map__lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.gt-map__lines line { stroke-width: 1.6; vector-effect: non-scaling-stroke; opacity: .45; transition: opacity .2s, stroke-width .2s; }
+.gt-map__lines .e-alike { stroke: #44596f; stroke-dasharray: 5 4; }
+.gt-map__lines .e-family { stroke: #a9503d; stroke-width: 2.4; }
+.gt-map__lines .e-scene { stroke: #c79d4f; stroke-dasharray: 1 4; stroke-linecap: round; stroke-width: 2.4; }
+.gt-map__lines .e-mine { stroke: #5a534a; stroke-dasharray: 8 3 1 3; }
+.gt-map__field.dim .gt-map__lines line { opacity: .1; }
+.gt-map__field.dim .gt-map__lines line.on { opacity: 1; stroke-width: 3.2; }
+.article .gt-map__nodes > li { z-index: 1; }
+.gt-map__links { list-style: none; margin: 0 0 1rem; padding: 0; font-size: .9rem; line-height: 1.4; }
+.article .gt-map__links li { margin: 0 0 .35rem; padding: 0 0 0 1.3rem !important; position: relative; }
+.article .gt-map__links li::before { content: "↔" !important; position: absolute; left: 0; color: #a9503d; font-weight: 700; }
+.gt-map__key b { width: 22px; height: 0; display: inline-block; border-top: 3px solid #44596f; }
+.gt-map__key .l-alike { border-top-style: dashed; }
+.gt-map__key .l-family { border-color: #a9503d; }
+.gt-map__key .l-scene { border-color: #c79d4f; border-top-style: dotted; }
+.gt-map__key .l-mine { border-color: #5a534a; border-top-style: dashed; }
 .gt-map__key i { width: 14px; height: 14px; display: inline-block; border: 2px solid #2a2622; }
 .k-core { background: #a9503d; } .k-alike { background: #44596f; } .k-family { background: #e3c2b8; } .k-scene { background: #c79d4f; } .k-mine { background: #ece4d3; border-style: dashed !important; }
 
@@ -321,6 +343,48 @@ status: "new"
   const name = map.querySelector('.gt-map__name');
   const desc = map.querySelector('.gt-map__desc');
   const kicker = map.querySelector('.gt-map__kicker');
+  // How everything connects: [from, to, type, why]
+  const edges = [
+    ['GODTET', 'Hector Plimmer', 'alike', 'Spotify fans of GODTET also play him'],
+    ['GODTET', 'Gianni Brezzo', 'alike', 'Spotify fans of GODTET also play him'],
+    ['GODTET', 'Aver', 'alike', 'Spotify fans of GODTET also play Aver'],
+    ['GODTET', 'Move 78', 'alike', 'Spotify fans of GODTET also play Move 78'],
+    ['GODTET', 'The Kimba Unit', 'alike', 'Spotify fans of GODTET also play them'],
+    ['GODTET', 'Sven Wunder', 'alike', 'Spotify fans of GODTET also play him'],
+    ['GODTET', 'Don Leisure', 'alike', 'Spotify fans of GODTET also play him'],
+    ['GODTET', 'Felbm', 'alike', 'Spotify fans of GODTET also play Felbm'],
+    ['GODTET', '40 Winks', 'alike', 'Spotify fans of GODTET also play 40 Winks'],
+    ['GODTET', 'I Am An Instrument', 'alike', 'Spotify fans of GODTET also play them'],
+    ['GODTET', 'Godriguez', 'family', "Dave Rodriguez's solo name. GODTET is his band"],
+    ['Godriguez', 'Sampa the Great', 'family', 'Godriguez produced The Great Mixtape (2015)'],
+    ['GODTET', 'Hiatus Kaiyote', 'family', 'Simon Mavin of Hiatus Kaiyote played on II'],
+    ['GODTET', '30/70', 'family', 'Ziggy Zeitgeist of 30/70 played on II'],
+    ['GODTET', 'Sydney Symphony Orchestra', 'family', 'Live album together, out November 2025'],
+    ['Hector Plimmer', 'Alfa Mist', 'scene', 'Hector Plimmer is on the UK contemporary jazz map too: the bridge between the scenes'],
+    ['Alfa Mist', 'Kamaal Williams', 'scene', 'London jazz scene'],
+    ['Alfa Mist', 'Blue Lab Beats', 'scene', 'London jazz scene'],
+    ['Alfa Mist', 'Nubya Garcia', 'scene', 'London jazz scene'],
+    ['Nubya Garcia', 'Ezra Collective', 'scene', 'London jazz scene'],
+    ['Nubya Garcia', 'Matthew Halsall', 'scene', 'UK spiritual jazz'],
+    ['GODTET', 'Björk & Hamrahlíð Choir', 'mine', "Choirs: in my plays next to GODTET's Mens Choir"],
+    ['Sydney Symphony Orchestra', 'Tchaikovsky', 'mine', 'The orchestral side of my listening'],
+    ['Don Leisure', 'oskar med k', 'mine', 'Where my week goes from beats into house'],
+    ['oskar med k', 'Make A Dance', 'mine', 'More house in my plays'],
+  ];
+  const svgNS = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(svgNS, 'svg');
+  svg.setAttribute('class', 'gt-map__lines'); svg.setAttribute('viewBox', '0 0 100 100'); svg.setAttribute('preserveAspectRatio', 'none'); svg.setAttribute('aria-hidden', 'true');
+  field.insertBefore(svg, field.querySelector('.gt-map__nodes'));
+  const pos = {};
+  map.querySelectorAll('.gt-map__nodes > li').forEach((li) => { pos[li.textContent.trim()] = [Number(li.dataset.x), Number(li.dataset.y)]; });
+  const lines = edges.filter(([a, b]) => pos[a] && pos[b]).map(([a, b, type, why]) => {
+    const el = document.createElementNS(svgNS, 'line');
+    el.setAttribute('x1', pos[a][0]); el.setAttribute('y1', pos[a][1]); el.setAttribute('x2', pos[b][0]); el.setAttribute('y2', pos[b][1]);
+    el.setAttribute('class', 'e-' + type); svg.appendChild(el);
+    return { a, b, why, el };
+  });
+  const list = document.createElement('ul'); list.className = 'gt-map__links';
+  desc.after(list);
   const labels = { core: 'The band', alike: 'Spotify: sounds like', family: 'Side project & family', scene: 'UK contemporary jazz', mine: 'What I was playing' };
   const show = (a) => {
     field.classList.add('dim');
@@ -330,6 +394,11 @@ status: "new"
     kicker.textContent = labels[kind] || '';
     name.textContent = a.textContent;
     desc.textContent = a.dataset.blurb || '';
+    const who = a.textContent.trim();
+    lines.forEach((l) => l.el.classList.toggle('on', l.a === who || l.b === who));
+    const mine = lines.filter((l) => l.a === who || l.b === who);
+    list.innerHTML = '';
+    mine.forEach((l) => { const li = document.createElement('li'); li.textContent = (l.a === who ? l.b : l.a) + ': ' + l.why; list.appendChild(li); });
   };
   map.querySelectorAll('.gt-n').forEach((a) => {
     a.target = '_blank';
@@ -337,6 +406,6 @@ status: "new"
     a.addEventListener('mouseenter', () => show(a));
     a.addEventListener('focus', () => show(a));
   });
-  field.addEventListener('mouseleave', () => { field.classList.remove('dim'); map.querySelectorAll('.gt-n.on').forEach((n) => n.classList.remove('on')); });
+  field.addEventListener('mouseleave', () => { field.classList.remove('dim'); map.querySelectorAll('.gt-n.on').forEach((n) => n.classList.remove('on')); lines.forEach((l) => l.el.classList.remove('on')); });
 })();
 </script>
