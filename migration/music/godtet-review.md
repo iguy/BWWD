@@ -5,7 +5,7 @@ slug: "godtet-review"
 oldUrl: "https://betterworldwithdesign.com/godtet-review/"
 oldPath: "/godtet-review/"
 pubDate: "2026-12-05"
-description: "GODTET is on my playlist right now: every album in release order, from the 2017 debut to the 2025 record with the Sydney Symphony Orchestra. Here's the listening map while I write the full review."
+description: "GODTET is on my playlist right now: every album, from the 2017 debut to the 2025 record with the Sydney Symphony Orchestra, sequenced as a Spotify Mix. Here's the listening map while I write the full review."
 cover: "./images/godtet-review/gary-crossey-summer-winter-forest-sun-pair-cover-godtet-review.jpg"
 coverAlt: "Two forest photographs by Gary Crossey: summer sunrise bursting through a green canopy, and winter sun through foggy bare trees"
 categories: ["Music Discovery & Reviews"]
@@ -16,7 +16,7 @@ status: "new"
 
 <div class="gt-status"><span>Review in progress</span> Listening now · full review and rating coming soon</div>
 
-<p>GODTET is on my playlist right now. I've loaded every album in release order, from the self-titled debut in 2017 through <em>II</em>, <em>III</em>, <em>Suite</em> and this year's record with the Sydney Symphony Orchestra, and I'm working my way through before I write the full review. This band has sat on my to-do list since 2024. Time to listen properly.</p>
+<p>GODTET is on my playlist right now. I've loaded every album, from the self-titled debut in 2017 through <em>II</em>, <em>III</em>, <em>Suite</em> and this year's record with the Sydney Symphony Orchestra, and sequenced it with Spotify's Mix by key and tempo, the way I'd build a DJ set. I'm working my way through before I write the full review. This band has sat on my to-do list since 2024. Time to listen properly.</p>
 
 <p align="center"><iframe loading="lazy" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1odRZmkTcqoTLkwRCKvhJd?utm_source=generator" width="100%" height="720" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="GODTET Review listening guide on Spotify"></iframe></p>
 
