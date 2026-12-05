@@ -94,51 +94,62 @@ status: "new"
 </div>
 
 <h3>Key check</h3>
-<div class="gt-keywrap">
-<div>
-<p>I sorted the playlist by key with <a href="https://www.sortbytune.com/">Sort by Tune</a>, a quick way to organise a playlist by key, energy or tempo. Here are all 32 tracks still on it, in playlist order, with each track's key on the Camelot wheel. 22 of the 31 changes are smooth; the rest are key jumps I'll fix once the final selection is in.</p>
-<ul class="gt-keys is-collapsed">
-  <li class="is-pick" data-cam="1B"><code>1B</code><b>Cantus (Live)</b><em>+SSO · B · 69 bpm</em><s class="k-start">start</s></li>
-  <li class="is-pick" data-cam="1A"><code>1A</code><b>Struck Bamboo Pipes No.2</b><em>Suite · A♭m · 106 bpm</em><s class="k-ok">smooth</s></li>
-  <li class="is-pick" data-cam="12A"><code>12A</code><b>Blown Bamboo Pipes</b><em>II · D♭m · 92 bpm</em><s class="k-ok">smooth</s></li>
-  <li class="is-pick" data-cam="12A"><code>12A</code><b>Deluge</b><em>Godtet · D♭m · 82 bpm</em><s class="k-ok">smooth</s></li>
-  <li class="is-pick" data-cam="3B"><code>3B</code><b>Enumerating</b><em>II · D♭ · 93 bpm</em><s class="k-jump">key jump</s></li>
-  <li class="is-pick" data-cam="3B"><code>3B</code><b>Moon</b><em>III · D♭ · 89 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="4B"><code>4B</code><b>Hi</b><em>Godtet · A♭ · 95 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="10B"><code>10B</code><b>Mens Choir</b><em>Suite · D · 85 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="4B"><code>4B</code><b>Godtet</b><em>Godtet · A♭ · 99 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="5B"><code>5B</code><b>Oubladi</b><em>II · E♭ · 105 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="5A"><code>5A</code><b>The Fall Line (Live)</b><em>+SSO · Cm · 112 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="10A"><code>10A</code><b>Arp</b><em>Godtet · Bm · 120 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="10A"><code>10A</code><b>Neon</b><em>III · Bm · 90 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="12A"><code>12A</code><b>Dub Angels (Live)</b><em>+SSO · D♭m · 80 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="1A"><code>1A</code><b>Caribbean</b><em>Suite · G#m · 88 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="5A"><code>5A</code><b>Take Off</b><em>Godtet · Cm · 122 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="3A"><code>3A</code><b>Bliss Angels (Live)</b><em>+SSO · B♭m · 118 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="4A"><code>4A</code><b>Christ Gat God</b><em>II · Fm · 79 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="3B"><code>3B</code><b>Magnibro</b><em>II · D♭ · 150 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="9B"><code>9B</code><b>Intro</b><em>III · G · 90 bpm</em><s class="k-jump">key jump</s></li>
-  <li data-cam="8B"><code>8B</code><b>Struck Bamboo Pipes</b><em>II · C · 93 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="8B"><code>8B</code><b>New Sun (Live)</b><em>+SSO · C · 86 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="8B"><code>8B</code><b>Sun</b><em>III · C · 87 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="8A"><code>8A</code><b>Love Story</b><em>III · Am · 116 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="8A"><code>8A</code><b>Morocco</b><em>Suite · Am · 117 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="7A"><code>7A</code><b>Max Lush</b><em>II · Dm · 115 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="7B"><code>7B</code><b>Doof</b><em>III · F · 129 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="6B"><code>6B</code><b>Ensueño</b><em>Godtet · B♭ · 116 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="6A"><code>6A</code><b>Film</b><em>III · Gm · 141 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="7A"><code>7A</code><b>Jani Bangs!</b><em>Godtet · Dm · 73 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="6A"><code>6A</code><b>Womens Choir</b><em>Suite · Gm · 171 bpm</em><s class="k-ok">smooth</s></li>
-  <li data-cam="7A"><code>7A</code><b>Hahahhahah</b><em>Godtet · Dm · 65 bpm</em><s class="k-ok">smooth</s></li>
+<p>I sorted the playlist by key with <a href="https://www.sortbytune.com/">Sort by Tune</a>, a quick way to organise a playlist by key, energy or tempo. Below, every track on the playlist sits on the Camelot wheel, and the line follows the playing order. Switch between orders to hear the difference on paper: the blue steps flow, the red ones clash.</p>
+<div class="gt-wheel" data-gt-wheel>
+  <div class="gt-wheel__modes" role="tablist" aria-label="Order the playlist by">
+    <button type="button" data-mode="playlist" aria-pressed="true">My order</button>
+    <button type="button" data-mode="key" aria-pressed="false">Best key path</button>
+    <button type="button" data-mode="tempo" aria-pressed="false">By tempo</button>
+    <button type="button" data-mode="album" aria-pressed="false">Album by album</button>
+  </div>
+  <div class="gt-wheel__stage">
+    <div class="gt-wheel__disc"></div>
+    <div class="gt-wheel__score"><b>–</b><span>smooth changes</span></div>
+    <p class="gt-wheel__now">Hover a dot</p>
+  </div>
+  <aside class="gt-bubble">
+    <p class="gt-bubble__q">What is a key mix?</p>
+    <p>Every song sits in a musical key. DJs give each key a code on the Camelot wheel, like 8A or 3B. Move to the same code, one step round the wheel, or straight in or out, and the change sounds like it belongs. Jump across the wheel and the notes clash, even when the tempo matches. That's why I sort by key first: the playlist plays like one long set instead of a pile of albums.</p>
+    <p class="gt-bubble__more">Read more: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a>. Want this for your own playlist? Paste it into <a href="https://www.sortbytune.com/">Sort by Tune</a>.</p>
+  </aside>
+</div>
+<details class="gt-tracks">
+<summary>All 32 tracks, in my order</summary>
+<ul class="gt-keys">
+  <li class="is-pick" data-cam="1B" data-bpm="69"><code>1B</code><b>Cantus (Live)</b><em>+SSO · B · 69 bpm</em><s class="k-start">start</s></li>
+  <li class="is-pick" data-cam="1A" data-bpm="106"><code>1A</code><b>Struck Bamboo Pipes No.2</b><em>Suite · A♭m · 106 bpm</em><s class="k-ok">smooth</s></li>
+  <li class="is-pick" data-cam="12A" data-bpm="92"><code>12A</code><b>Blown Bamboo Pipes</b><em>II · D♭m · 92 bpm</em><s class="k-ok">smooth</s></li>
+  <li class="is-pick" data-cam="12A" data-bpm="82"><code>12A</code><b>Deluge</b><em>Godtet · D♭m · 82 bpm</em><s class="k-ok">smooth</s></li>
+  <li class="is-pick" data-cam="3B" data-bpm="93"><code>3B</code><b>Enumerating</b><em>II · D♭ · 93 bpm</em><s class="k-jump">key jump</s></li>
+  <li class="is-pick" data-cam="3B" data-bpm="89"><code>3B</code><b>Moon</b><em>III · D♭ · 89 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="4B" data-bpm="95"><code>4B</code><b>Hi</b><em>Godtet · A♭ · 95 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="10B" data-bpm="85"><code>10B</code><b>Mens Choir</b><em>Suite · D · 85 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="4B" data-bpm="99"><code>4B</code><b>Godtet</b><em>Godtet · A♭ · 99 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="5B" data-bpm="105"><code>5B</code><b>Oubladi</b><em>II · E♭ · 105 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="5A" data-bpm="112"><code>5A</code><b>The Fall Line (Live)</b><em>+SSO · Cm · 112 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="10A" data-bpm="120"><code>10A</code><b>Arp</b><em>Godtet · Bm · 120 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="10A" data-bpm="90"><code>10A</code><b>Neon</b><em>III · Bm · 90 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="12A" data-bpm="80"><code>12A</code><b>Dub Angels (Live)</b><em>+SSO · D♭m · 80 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="1A" data-bpm="88"><code>1A</code><b>Caribbean</b><em>Suite · G#m · 88 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="5A" data-bpm="122"><code>5A</code><b>Take Off</b><em>Godtet · Cm · 122 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="3A" data-bpm="118"><code>3A</code><b>Bliss Angels (Live)</b><em>+SSO · B♭m · 118 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="4A" data-bpm="79"><code>4A</code><b>Christ Gat God</b><em>II · Fm · 79 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="3B" data-bpm="150"><code>3B</code><b>Magnibro</b><em>II · D♭ · 150 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="9B" data-bpm="90"><code>9B</code><b>Intro</b><em>III · G · 90 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="8B" data-bpm="93"><code>8B</code><b>Struck Bamboo Pipes</b><em>II · C · 93 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="8B" data-bpm="86"><code>8B</code><b>New Sun (Live)</b><em>+SSO · C · 86 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="8B" data-bpm="87"><code>8B</code><b>Sun</b><em>III · C · 87 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="8A" data-bpm="116"><code>8A</code><b>Love Story</b><em>III · Am · 116 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="8A" data-bpm="117"><code>8A</code><b>Morocco</b><em>Suite · Am · 117 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="7A" data-bpm="115"><code>7A</code><b>Max Lush</b><em>II · Dm · 115 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="7B" data-bpm="129"><code>7B</code><b>Doof</b><em>III · F · 129 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="6B" data-bpm="116"><code>6B</code><b>Ensueño</b><em>Godtet · B♭ · 116 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="6A" data-bpm="141"><code>6A</code><b>Film</b><em>III · Gm · 141 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="7A" data-bpm="73"><code>7A</code><b>Jani Bangs!</b><em>Godtet · Dm · 73 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="6A" data-bpm="171"><code>6A</code><b>Womens Choir</b><em>Suite · Gm · 171 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="7A" data-bpm="65"><code>7A</code><b>Hahahhahah</b><em>Godtet · Dm · 65 bpm</em><s class="k-ok">smooth</s></li>
 </ul>
-<button type="button" class="gt-more" data-gt-more>Show all 32 tracks</button>
-</div>
-<aside class="gt-bubble">
-<p class="gt-bubble__q">What is a key mix?</p>
-<p>Every song sits in a musical key. DJs give each key a code on the Camelot wheel, like 8A or 3B. Play two songs whose codes are the same, one number apart, or the same number with the letter switched, and the change sounds like it belongs. Jump across the wheel and the notes clash, even when the tempo matches. So I sort by key first: the playlist flows like one long set instead of a pile of albums.</p>
-<p class="gt-bubble__more">Read more: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a> · <a href="https://www.sortbytune.com/">Sort by Tune</a>, the tool I used.</p>
-</aside>
-</div>
+</details>
 
 
 <h2>Listening log</h2>
@@ -275,6 +286,25 @@ status: "new"
 .gt-map__key i { width: 14px; height: 14px; display: inline-block; border: 2px solid #2a2622; }
 .k-core { background: #a9503d; } .k-alike { background: #44596f; } .k-family { background: #e3c2b8; } .k-scene { background: #c79d4f; } .k-mine { background: #ece4d3; border-style: dashed !important; }
 
+
+.gt-wheel { position: relative; margin: 1.6rem 0 1.4rem; display: grid; grid-template-columns: minmax(0, 1fr) 250px; grid-template-areas: "modes modes" "stage bubble"; align-items: center; }
+.gt-wheel__modes { grid-area: modes; display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1rem; }
+.gt-wheel__modes button { border: 0; border-radius: 999px; padding: .5rem 1rem; background: #ddd2bd; color: #2a2622; font: 700 .72rem/1 Jost, sans-serif; letter-spacing: .12em; text-transform: uppercase; cursor: pointer; }
+.gt-wheel__modes button[aria-pressed="true"] { background: #2a2622; color: #ece4d3; }
+.gt-wheel__stage { grid-area: stage; position: relative; aspect-ratio: 1; max-width: 520px; width: 100%; }
+.gt-wheel__disc { position: absolute; inset: 0; }
+.gt-wheel__disc svg { width: 100%; height: 100%; overflow: visible; }
+.gt-wheel__score { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); text-align: center; pointer-events: none; }
+.gt-wheel__score b { display: block; font-size: clamp(1.8rem, 6vw, 3rem); font-weight: 800; letter-spacing: -.04em; line-height: 1; }
+.gt-wheel__score span { font-size: .62rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #5a534a; }
+.gt-wheel__now { position: absolute; left: 50%; bottom: -1.6rem; transform: translateX(-50%); margin: 0; white-space: nowrap; font-size: .82rem; font-weight: 600; color: #5a534a; }
+.gt-wheel .gt-bubble { grid-area: bubble; position: relative; top: auto; margin-left: -70px; z-index: 2; }
+@media (max-width: 760px) { .gt-wheel { grid-template-columns: 1fr; grid-template-areas: "modes" "stage" "bubble"; } .gt-wheel .gt-bubble { margin: 2.6rem 0 0; } }
+.gt-tracks { margin: 2.6rem 0 2.4rem; }
+.gt-tracks summary { cursor: pointer; display: inline-block; padding: .55rem 1.1rem; border-radius: 999px; background: #ddd2bd; font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.gt-tracks summary::-webkit-details-marker { display: none; }
+.gt-tracks[open] summary { background: #2a2622; color: #ece4d3; }
+.article .gt-keys > li { background: transparent; border-radius: 0; border-bottom: 1px solid #cfc4ad; }
 .gt-keywrap { display: grid; grid-template-columns: 1fr 240px; gap: 1.6rem; align-items: start; margin: 1rem 0 2.4rem; }
 .gt-keys { list-style: none; margin: 1rem 0 .8rem; padding: 0; display: grid; gap: .4rem; }
 .article .gt-keys > li { display: flex; align-items: center; gap: .7rem; margin: 0; padding: .45rem .7rem !important; font-size: .9rem; background: #ddd2bd; border-radius: 10px; }
@@ -333,6 +363,56 @@ status: "new"
 </style>
 
 <script>
+(() => {
+  const box = document.querySelector('[data-gt-wheel]'); if (!box) return;
+  const tracks = [...document.querySelectorAll('.gt-keys li[data-cam]')].map((li, i) => ({ i, cam: li.dataset.cam, n: parseInt(li.dataset.cam, 10), l: li.dataset.cam.slice(-1), bpm: Number(li.dataset.bpm), name: li.querySelector('b').textContent, meta: li.querySelector('em').textContent, album: li.querySelector('em').textContent.split(' · ')[0] }));
+  const dist = (a, b) => { if (a.cam === b.cam) return 0; const d = Math.min((a.n - b.n + 12) % 12, (b.n - a.n + 12) % 12); if (d === 0) return 1; if (d === 1 && a.l === b.l) return 1; return 2 + d; };
+  const smooth = (a, b) => dist(a, b) <= 1;
+  const orders = {
+    playlist: () => tracks.slice(),
+    tempo: () => tracks.slice().sort((a, b) => a.bpm - b.bpm),
+    album: () => { const rank = ['Godtet', 'II', 'III', 'Suite', '+SSO']; return tracks.slice().sort((a, b) => rank.indexOf(a.album) - rank.indexOf(b.album) || a.i - b.i); },
+    key: () => { const left = tracks.slice(1), out = [tracks[0]]; while (left.length) { const cur = out[out.length - 1]; left.sort((a, b) => dist(cur, a) - dist(cur, b) || Math.abs(cur.bpm - a.bpm) - Math.abs(cur.bpm - b.bpm)); out.push(left.shift()); } return out; },
+  };
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  const svg = el('svg', { viewBox: '-6 -6 112 112', 'aria-label': 'Camelot wheel with the playlist drawn on it' });
+  const ang = (n) => (n - 1) * Math.PI / 6 - Math.PI / 2;
+  const R = { B: 41, A: 29 };
+  // rings: soft overlapping discs
+  svg.append(el('circle', { cx: 50, cy: 50, r: 47, fill: '#ddd2bd' }), el('circle', { cx: 50, cy: 50, r: 35, fill: '#e6dcc8' }), el('circle', { cx: 50, cy: 50, r: 22, fill: '#ece4d3' }));
+  for (let n = 1; n <= 12; n++) {
+    const a = ang(n);
+    svg.append(el('line', { x1: 50 + 22 * Math.cos(a - Math.PI / 12), y1: 50 + 22 * Math.sin(a - Math.PI / 12), x2: 50 + 47 * Math.cos(a - Math.PI / 12), y2: 50 + 47 * Math.sin(a - Math.PI / 12), stroke: '#ece4d3', 'stroke-width': .5 }));
+    for (const l of ['A', 'B']) { const t = el('text', { x: 50 + (R[l] + (l === 'B' ? 9.5 : -9.5)) * Math.cos(a), y: 50 + (R[l] + (l === 'B' ? 9.5 : -9.5)) * Math.sin(a) + 1.1, 'text-anchor': 'middle', 'font-size': 3, 'font-weight': 700, fill: '#8a8174' }); t.textContent = n + l; svg.append(t); }
+  }
+  // dot positions (stack repeats inward/outward)
+  const seen = {};
+  tracks.forEach((t) => { const k = seen[t.cam] = (seen[t.cam] || 0) + 1; const a = ang(t.n) + ((k % 2 ? 1 : -1) * Math.floor(k / 2)) * 0.09; const r = R[t.l] + ((k - 1) % 2 ? 2.6 : 0) * (t.l === 'B' ? 1 : -1); t.x = 50 + r * Math.cos(a); t.y = 50 + r * Math.sin(a); });
+  const path = el('g', {}); svg.append(path);
+  const dots = el('g', {}); svg.append(dots);
+  const now = box.querySelector('.gt-wheel__now');
+  tracks.forEach((t) => { const c = el('circle', { cx: t.x, cy: t.y, r: 1.9, fill: '#2a2622', tabindex: 0 }); c.style.cursor = 'pointer'; const tip = el('title', {}); tip.textContent = t.name; c.append(tip); const say = () => { now.textContent = t.cam + ' · ' + t.name + ' · ' + t.meta; }; c.addEventListener('mouseenter', say); c.addEventListener('focus', say); t.dot = c; dots.append(c); });
+  box.querySelector('.gt-wheel__disc').append(svg);
+  const score = box.querySelector('.gt-wheel__score b');
+  const draw = (mode) => {
+    path.replaceChildren();
+    const o = orders[mode](); let ok = 0;
+    for (let k = 1; k < o.length; k++) {
+      const a = o[k - 1], b = o[k], good = smooth(a, b); if (good) ok++;
+      const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2, pull = good ? 0.15 : 0.55;
+      const cx = mx + (50 - mx) * pull, cy = my + (50 - my) * pull;
+      path.append(el('path', { d: `M${a.x},${a.y} Q${cx},${cy} ${b.x},${b.y}`, fill: 'none', stroke: good ? '#44596f' : '#a9503d', 'stroke-width': good ? .9 : .6, 'stroke-dasharray': good ? '' : '1.4 1.2', opacity: good ? .85 : .7 }));
+    }
+    o[0].dot.setAttribute('r', 2.8);
+    tracks.forEach((t) => { if (t !== o[0]) t.dot.setAttribute('r', 1.9); });
+    score.textContent = ok + '/' + (o.length - 1);
+    now.textContent = 'Starts with ' + o[0].name;
+  };
+  box.querySelectorAll('[data-mode]').forEach((b) => b.addEventListener('click', () => { box.querySelectorAll('[data-mode]').forEach((x) => x.setAttribute('aria-pressed', x === b)); draw(b.dataset.mode); }));
+  draw('playlist');
+})();
+
 (function(){
   var box = document.querySelector('.gt-player'); if (!box) return;
   var f = box.querySelector('iframe'), b = box.querySelector('[data-gt-player]');
@@ -345,12 +425,6 @@ status: "new"
 })();
 
 (() => {
-  const more = document.querySelector('[data-gt-more]');
-  const bpm = document.querySelector('.gt-keys');
-  if (more && bpm) more.addEventListener('click', () => {
-    const open = bpm.classList.toggle('is-collapsed') === false;
-    more.textContent = open ? 'Show fewer' : 'Show all 32 tracks';
-  });
   const map = document.querySelector('[data-gt-map]');
   if (!map) return;
   map.querySelectorAll('[data-x]').forEach((el) => { el.style.left = el.dataset.x + '%'; el.style.top = el.dataset.y + '%'; if (el.dataset.w) { el.style.width = el.dataset.w + '%'; el.style.height = el.dataset.h + '%'; } });
