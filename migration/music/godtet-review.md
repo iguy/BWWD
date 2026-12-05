@@ -109,11 +109,17 @@ status: "new"
     <div class="gt-wheel__score"><b>–</b><span>smooth changes</span></div>
     <p class="gt-wheel__now">Hover a dot</p>
   </div>
+  <p class="gt-wheel__why" aria-live="polite"></p>
   <aside class="gt-bubble">
     <p class="gt-bubble__q">What is a key mix?</p>
     <p>Every song sits in a musical key. DJs give each key a code on the Camelot wheel, like 8A or 3B. Move to the same code, one step round the wheel, or straight in or out, and the change sounds like it belongs. Jump across the wheel and the notes clash, even when the tempo matches. That's why I sort by key first: the playlist plays like one long set instead of a pile of albums.</p>
     <p class="gt-bubble__more">Read more: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a>. Want this for your own playlist? Paste it into <a href="https://www.sortbytune.com/">Sort by Tune</a>.</p>
   </aside>
+</div>
+<div class="gt-howto">
+<div><b>Reading the wheel</b><p>Twelve slots, like a clock. The outer ring is major keys (B), the inner ring is minor keys (A). Every dot is a track on the playlist.</p></div>
+<div><b>The three safe moves</b><p>Stay on the same code. Step one slot round the clock. Or hop straight in or out between rings. Any of those and the next track sounds like it belongs.</p></div>
+<div><b>Why bother</b><p>Tempo you can fix by ear. A key clash you feel before you can name it: the set suddenly sounds wrong. With a band that crosses genres the way GODTET does, key is the thread that keeps it all one listen.</p></div>
 </div>
 <details class="gt-tracks">
 <summary>All 32 tracks, in my order</summary>
@@ -302,6 +308,13 @@ status: "new"
 .gt-wheel__now { position: absolute; left: 50%; bottom: -1.6rem; transform: translateX(-50%); margin: 0; white-space: nowrap; font-size: .82rem; font-weight: 600; color: #5a534a; }
 .gt-wheel .gt-bubble { grid-area: bubble; position: relative; top: auto; margin-left: -70px; z-index: 2; }
 @media (max-width: 760px) { .gt-wheel { grid-template-columns: 1fr; grid-template-areas: "modes" "stage" "bubble"; } .gt-wheel .gt-bubble { margin: 2.6rem 0 0; } }
+.gt-wheel__why { grid-column: 1 / -1; margin: 2.4rem 0 0; max-width: 60ch; font-size: .98rem; }
+.gt-howto { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.8rem 0 0; }
+.gt-howto > div { padding: 1rem 1.1rem; border-radius: 18px; background: #ddd2bd; }
+.gt-howto > div:nth-child(2) { background: #e6dcc8; transform: translateY(14px); }
+.gt-howto b { display: block; margin-bottom: .35rem; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: #a9503d; }
+.gt-howto p { margin: 0; font-size: .92rem; line-height: 1.5; }
+@media (max-width: 760px) { .gt-howto { grid-template-columns: 1fr; } .gt-howto > div:nth-child(2) { transform: none; } }
 .gt-tracks { margin: 2.6rem 0 2.4rem; }
 .gt-tracks summary { cursor: pointer; display: inline-block; padding: .55rem 1.1rem; border-radius: 999px; background: #ddd2bd; font-size: .74rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
 .gt-tracks summary::-webkit-details-marker { display: none; }
@@ -345,8 +358,8 @@ status: "new"
 .gt-log li b { margin-right: .4rem; }
 .gt-log li i { display: inline-block; min-width: 2.2rem; margin-right: .5rem; padding: .05rem .35rem; border: 2px solid #2a2622; font-style: normal; font-weight: 800; font-size: .8rem; text-align: center; }
 .gt-log--cut b { text-decoration: line-through; text-decoration-thickness: 2px; }
-.gt-art { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin: 2.6rem 0; padding: 1.6rem; background: #ece4d3; }
-.gt-art img:first-child { transform: translateY(-10px); }
+.gt-art { display: grid; grid-template-columns: repeat(2, minmax(0, 380px)); justify-content: center; align-items: center; gap: clamp(.8rem, 2vw, 1.4rem); width: 100vw; margin: 3rem 0 3rem calc(50% - 50vw); padding: clamp(1.6rem, 5vw, 3.6rem) 1rem; background: #ddd2bd; box-sizing: border-box; }
+.article .gt-art { max-width: none; }
 .gt-art img { display: block; width: 100%; height: auto; aspect-ratio: 1; margin: 0 !important; border: 0 !important; border-radius: 11%; }
 .gt-threads { margin: 1rem 0 2rem; padding: 0; list-style: none; border-top: 3px solid #2a2622; }
 .gt-threads li { margin: 0; padding: .8rem 0 .8rem 1.6rem !important; border-bottom: 1px solid #c9bea8; position: relative; line-height: 1.5; }
@@ -409,6 +422,8 @@ status: "new"
     o[0].dot.setAttribute('r', 2.8);
     tracks.forEach((t) => { if (t !== o[0]) t.dot.setAttribute('r', 1.9); });
     score.textContent = ok + '/' + (o.length - 1);
+    const why = { playlist: 'My order, straight from Sort by Tune. Mostly blue, with a few red jumps I still need to fix.', key: 'The best key path: start on Cantus and always take the safest next step. Almost all blue. This is where the playlist is heading.', tempo: 'Slowest to fastest. It feels logical, but look at the red: matching speed throws the keys all over the wheel.', album: 'Album by album, the way the band released them. Good records, but as one long listen the keys jump about.' };
+    box.querySelector('.gt-wheel__why').textContent = why[mode];
     now.textContent = 'Starts with ' + o[0].name;
   };
   box.querySelectorAll('[data-mode]').forEach((b) => b.addEventListener('click', () => { box.querySelectorAll('[data-mode]').forEach((x) => x.setAttribute('aria-pressed', x === b)); draw(b.dataset.mode); }));
