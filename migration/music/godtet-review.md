@@ -6,7 +6,7 @@ oldUrl: "https://betterworldwithdesign.com/godtet-review/"
 oldPath: "/godtet-review/"
 pubDate: "2026-12-05"
 updated: "2026-12-05"
-description: "GODTET is on my playlist right now: every album, from the 2017 debut to the 2025 record with the Sydney Symphony Orchestra, sequenced as a Spotify Mix. Here's the listening map while I write the full review."
+description: "GODTET is on my playlist right now: every album, from the 2017 debut to the 2025 record with the Sydney Symphony Orchestra, sorted by key like a DJ set. Here's the listening map while I write the full review."
 cover: "./images/godtet-review/gary-crossey-summer-winter-forest-sun-pair-cover-godtet-review.jpg"
 coverAlt: "Two forest suns side by side: a summer sunburst through green leaves and a winter sun through foggy bare trees. Photography by Gary Crossey"
 categories: ["Music Discovery & Reviews"]
@@ -17,7 +17,7 @@ bandGenres: ["Jazz", "Nu jazz", "Instrumental hip hop", "Dub", "Ambient", "Orche
 bandMembers: ["Dave Rodriguez (Godriguez)", "Dom Kirk", "Jan Bangma", "Tully Ryan", "Andrew Bruce"]
 bandSameAs: ["https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9", "https://godtet.bandcamp.com/", "https://soundcloud.com/godtet", "https://www.nts.live/artists/83763-godtet"]
 playlist: "https://open.spotify.com/playlist/1odRZmkTcqoTLkwRCKvhJd"
-playlistName: "GODTET Review"
+playlistName: "GODTET Review, sorted by key"
 playlistTracks: 32
 wpId: 900001
 status: "new"
@@ -25,7 +25,7 @@ status: "new"
 
 <div class="gt-status"><span>Review in progress</span> Listening now · full review and rating coming soon</div>
 
-<p>GODTET is on my playlist right now. I've loaded every album, from the self-titled debut in 2017 through <em>II</em>, <em>III</em>, <em>Suite</em> and this year's record with the Sydney Symphony Orchestra, and sequenced it with Spotify's Mix by key and tempo, the way I'd build a DJ set. I'm working my way through before I write the full review. This band has sat on my to-do list since 2024. Time to listen properly.</p>
+<p>GODTET is on my playlist right now. I've loaded every album, from the self-titled debut in 2017 through <em>II</em>, <em>III</em>, <em>Suite</em> and this year's record with the Sydney Symphony Orchestra, and sorted it by key with Sort by Tune, the way I'd build a DJ set. Once the selection is final I may try Spotify's Mix for the transitions. I'm working my way through before I write the full review. This band has sat on my to-do list since 2024. Time to listen properly.</p>
 
 <div class="gt-player is-short" id="listen">
 <iframe loading="lazy" style="border-radius:16px" src="https://open.spotify.com/embed/playlist/1odRZmkTcqoTLkwRCKvhJd?utm_source=generator&theme=0" width="100%" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="GODTET Review playlist on Spotify, sequenced by key and tempo"></iframe>
@@ -34,7 +34,7 @@ status: "new"
 
 <div class="gt-answer">
 <p class="gt-answer__q">What kind of music is GODTET?</p>
-<p>GODTET is an instrumental band from Sydney led by producer and guitarist Dave Rodriguez (Godriguez). Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
+<p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
 
 <h2>Where GODTET sits</h2>
@@ -105,43 +105,51 @@ status: "new"
   </aside>
 </div>
 
-<h3>Tempo check</h3>
-<p>All 32 tracks still on the playlist, slowest to fastest (six shown, open the full list below), with key and energy from <a href="https://www.sortbytune.com/">Sort by Tune</a>, which I used to sequence the playlist by key. From "Hahahhahah" at 65 bpm to "Womens Choir" at 171, this is not background jazz.</p>
-<ul class="gt-bpm is-collapsed">
-  <li class="is-pick" data-bpm="65" data-energy="17"><b>Hahahhahah</b><em>Godtet · Dm · 17% energy</em><span>65 bpm</span></li>
-  <li data-bpm="69" data-energy="28"><b>Cantus (Live)</b><em>+SSO · B · 28% energy</em><span>69 bpm</span></li>
-  <li data-bpm="73" data-energy="17"><b>Jani Bangs!</b><em>Godtet · Dm · 17% energy</em><span>73 bpm</span></li>
-  <li data-bpm="79" data-energy="75"><b>Christ Gat God</b><em>II · Fm · 75% energy</em><span>79 bpm</span></li>
-  <li data-bpm="80" data-energy="10"><b>Dub Angels (Live)</b><em>+SSO · D♭m · 10% energy</em><span>80 bpm</span></li>
-  <li data-bpm="82" data-energy="36"><b>Deluge</b><em>Godtet · D♭m · 36% energy</em><span>82 bpm</span></li>
-  <li class="is-pick" data-bpm="85" data-energy="9"><b>Mens Choir</b><em>Suite · D · 9% energy</em><span>85 bpm</span></li>
-  <li data-bpm="86" data-energy="26"><b>New Sun (Live)</b><em>+SSO · C · 26% energy</em><span>86 bpm</span></li>
-  <li data-bpm="87" data-energy="21"><b>Sun</b><em>III · C · 21% energy</em><span>87 bpm</span></li>
-  <li data-bpm="88" data-energy="19"><b>Caribbean</b><em>Suite · G#m · 19% energy</em><span>88 bpm</span></li>
-  <li data-bpm="89" data-energy="48"><b>Moon</b><em>III · D♭ · 48% energy</em><span>89 bpm</span></li>
-  <li data-bpm="90" data-energy="61"><b>Neon</b><em>III · Bm · 61% energy</em><span>90 bpm</span></li>
-  <li data-bpm="90" data-energy="63"><b>Intro</b><em>III · G · 63% energy</em><span>90 bpm</span></li>
-  <li class="is-pick" data-bpm="92" data-energy="33"><b>Blown Bamboo Pipes</b><em>II · D♭m · 33% energy</em><span>92 bpm</span></li>
-  <li data-bpm="93" data-energy="39"><b>Enumerating</b><em>II · D♭ · 39% energy</em><span>93 bpm</span></li>
-  <li data-bpm="93" data-energy="65"><b>Struck Bamboo Pipes</b><em>II · C · 65% energy</em><span>93 bpm</span></li>
-  <li data-bpm="95" data-energy="23"><b>Hi</b><em>Godtet · A♭ · 23% energy</em><span>95 bpm</span></li>
-  <li data-bpm="99" data-energy="56"><b>Godtet</b><em>Godtet · A♭ · 56% energy</em><span>99 bpm</span></li>
-  <li data-bpm="105" data-energy="66"><b>Oubladi</b><em>II · E♭ · 66% energy</em><span>105 bpm</span></li>
-  <li class="is-pick" data-bpm="106" data-energy="31"><b>Struck Bamboo Pipes No.2</b><em>Suite · A♭m · 31% energy</em><span>106 bpm</span></li>
-  <li data-bpm="112" data-energy="46"><b>The Fall Line (Live)</b><em>+SSO · Cm · 46% energy</em><span>112 bpm</span></li>
-  <li data-bpm="115" data-energy="67"><b>Max Lush</b><em>II · Dm · 67% energy</em><span>115 bpm</span></li>
-  <li data-bpm="116" data-energy="24"><b>Love Story</b><em>III · Am · 24% energy</em><span>116 bpm</span></li>
-  <li data-bpm="116" data-energy="33"><b>Ensueño</b><em>Godtet · B♭ · 33% energy</em><span>116 bpm</span></li>
-  <li data-bpm="117" data-energy="44"><b>Morocco</b><em>Suite · Am · 44% energy</em><span>117 bpm</span></li>
-  <li data-bpm="118" data-energy="6"><b>Bliss Angels (Live)</b><em>+SSO · B♭m · 6% energy</em><span>118 bpm</span></li>
-  <li class="is-pick" data-bpm="120" data-energy="52"><b>Arp</b><em>Godtet · Bm · 52% energy</em><span>120 bpm</span></li>
-  <li data-bpm="122" data-energy="75"><b>Take Off</b><em>Godtet · Cm · 75% energy</em><span>122 bpm</span></li>
-  <li data-bpm="129" data-energy="47"><b>Doof</b><em>III · F · 47% energy</em><span>129 bpm</span></li>
-  <li data-bpm="141" data-energy="19"><b>Film</b><em>III · Gm · 19% energy</em><span>141 bpm</span></li>
-  <li data-bpm="150" data-energy="67"><b>Magnibro</b><em>II · D♭ · 67% energy</em><span>150 bpm</span></li>
-  <li class="is-pick" data-bpm="171" data-energy="17"><b>Womens Choir</b><em>Suite · Gm · 17% energy</em><span>171 bpm</span></li>
+<h3>Key check</h3>
+<div class="gt-keywrap">
+<div>
+<p>I sorted the playlist by key with <a href="https://www.sortbytune.com/">Sort by Tune</a>, a quick way to organise a playlist by key, energy or tempo. Here are all 32 tracks still on it, in playlist order, with each track's key on the Camelot wheel. 22 of the 31 changes are smooth; the rest are key jumps I'll fix once the final selection is in.</p>
+<ul class="gt-keys is-collapsed">
+  <li class="is-pick" data-cam="1B"><code>1B</code><b>Cantus (Live)</b><em>+SSO · B · 69 bpm</em><s class="k-start">start</s></li>
+  <li class="is-pick" data-cam="1A"><code>1A</code><b>Struck Bamboo Pipes No.2</b><em>Suite · A♭m · 106 bpm</em><s class="k-ok">smooth</s></li>
+  <li class="is-pick" data-cam="12A"><code>12A</code><b>Blown Bamboo Pipes</b><em>II · D♭m · 92 bpm</em><s class="k-ok">smooth</s></li>
+  <li class="is-pick" data-cam="12A"><code>12A</code><b>Deluge</b><em>Godtet · D♭m · 82 bpm</em><s class="k-ok">smooth</s></li>
+  <li class="is-pick" data-cam="3B"><code>3B</code><b>Enumerating</b><em>II · D♭ · 93 bpm</em><s class="k-jump">key jump</s></li>
+  <li class="is-pick" data-cam="3B"><code>3B</code><b>Moon</b><em>III · D♭ · 89 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="4B"><code>4B</code><b>Hi</b><em>Godtet · A♭ · 95 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="10B"><code>10B</code><b>Mens Choir</b><em>Suite · D · 85 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="4B"><code>4B</code><b>Godtet</b><em>Godtet · A♭ · 99 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="5B"><code>5B</code><b>Oubladi</b><em>II · E♭ · 105 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="5A"><code>5A</code><b>The Fall Line (Live)</b><em>+SSO · Cm · 112 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="10A"><code>10A</code><b>Arp</b><em>Godtet · Bm · 120 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="10A"><code>10A</code><b>Neon</b><em>III · Bm · 90 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="12A"><code>12A</code><b>Dub Angels (Live)</b><em>+SSO · D♭m · 80 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="1A"><code>1A</code><b>Caribbean</b><em>Suite · G#m · 88 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="5A"><code>5A</code><b>Take Off</b><em>Godtet · Cm · 122 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="3A"><code>3A</code><b>Bliss Angels (Live)</b><em>+SSO · B♭m · 118 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="4A"><code>4A</code><b>Christ Gat God</b><em>II · Fm · 79 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="3B"><code>3B</code><b>Magnibro</b><em>II · D♭ · 150 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="9B"><code>9B</code><b>Intro</b><em>III · G · 90 bpm</em><s class="k-jump">key jump</s></li>
+  <li data-cam="8B"><code>8B</code><b>Struck Bamboo Pipes</b><em>II · C · 93 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="8B"><code>8B</code><b>New Sun (Live)</b><em>+SSO · C · 86 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="8B"><code>8B</code><b>Sun</b><em>III · C · 87 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="8A"><code>8A</code><b>Love Story</b><em>III · Am · 116 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="8A"><code>8A</code><b>Morocco</b><em>Suite · Am · 117 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="7A"><code>7A</code><b>Max Lush</b><em>II · Dm · 115 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="7B"><code>7B</code><b>Doof</b><em>III · F · 129 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="6B"><code>6B</code><b>Ensueño</b><em>Godtet · B♭ · 116 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="6A"><code>6A</code><b>Film</b><em>III · Gm · 141 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="7A"><code>7A</code><b>Jani Bangs!</b><em>Godtet · Dm · 73 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="6A"><code>6A</code><b>Womens Choir</b><em>Suite · Gm · 171 bpm</em><s class="k-ok">smooth</s></li>
+  <li data-cam="7A"><code>7A</code><b>Hahahhahah</b><em>Godtet · Dm · 65 bpm</em><s class="k-ok">smooth</s></li>
 </ul>
 <button type="button" class="gt-more" data-gt-more>Show all 32 tracks</button>
+</div>
+<aside class="gt-bubble">
+<p class="gt-bubble__q">What is a key mix?</p>
+<p>Every song sits in a musical key. DJs give each key a code on the Camelot wheel, like 8A or 3B. Play two songs whose codes are the same, one number apart, or the same number with the letter switched, and the change sounds like it belongs. Jump across the wheel and the notes clash, even when the tempo matches. So I sort by key first: the playlist flows like one long set instead of a pile of albums.</p>
+</aside>
+</div>
 
 
 <h2>Listening log</h2>
@@ -270,6 +278,19 @@ status: "new"
 .gt-map__key i { width: 14px; height: 14px; display: inline-block; border: 2px solid #2a2622; }
 .k-core { background: #a9503d; } .k-alike { background: #44596f; } .k-family { background: #e3c2b8; } .k-scene { background: #c79d4f; } .k-mine { background: #ece4d3; border-style: dashed !important; }
 
+.gt-keywrap { display: grid; grid-template-columns: 1fr 240px; gap: 1.6rem; align-items: start; margin: 1rem 0 2.4rem; }
+.gt-keys { list-style: none; margin: 1rem 0 .8rem; padding: 0; display: grid; gap: .4rem; }
+.article .gt-keys > li { display: flex; align-items: center; gap: .7rem; margin: 0; padding: .45rem .7rem !important; font-size: .9rem; background: #ddd2bd; border-radius: 10px; }
+.article .gt-keys > li::before { content: none !important; }
+.gt-keys.is-collapsed li:not(.is-pick) { display: none; }
+.gt-keys code { flex: none; width: 2.8rem; text-align: center; padding: .25rem 0; border-radius: 999px; background: #2a2622; color: #ece4d3; font: 800 .8rem/1 Jost, sans-serif; }
+.gt-keys em { margin-left: auto; font-style: normal; font-size: .76rem; font-weight: 600; color: #5a534a; }
+.gt-keys s { text-decoration: none; flex: none; width: 5.4rem; text-align: right; font-size: .66rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.k-ok { color: #44596f; } .k-jump { color: #a9503d; } .k-start { color: #5a534a; }
+.gt-bubble { position: sticky; top: 5rem; padding: 1.1rem 1.2rem; background: #2a2622; color: #ece4d3; border-radius: 22px 22px 22px 4px; font-size: .92rem; line-height: 1.5; box-shadow: 8px 8px 0 #c79d4f; }
+.gt-bubble p { margin: 0; }
+.gt-bubble__q { font-weight: 800; color: #c79d4f; margin-bottom: .5rem !important; }
+@media (max-width: 760px) { .gt-keywrap { grid-template-columns: 1fr; } .gt-bubble { position: static; } .gt-keys em { display: none; } }
 .gt-bpm { list-style: none; margin: 1rem 0 2.4rem; padding: 0; display: grid; gap: .45rem; }
 .gt-bpm li { position: relative; display: flex; justify-content: space-between; margin: 0; padding: .45rem .7rem; font-size: .9rem; background: #ddd2bd; }
 .gt-bpm li { padding: .45rem .7rem !important; }
@@ -325,13 +346,8 @@ status: "new"
 })();
 
 (() => {
-  document.querySelectorAll('.gt-bpm li[data-bpm]').forEach((li) => {
-    const bar = document.createElement('i');
-    bar.style.width = (Number(li.dataset.bpm) / 180 * 100) + '%';
-    li.prepend(bar);
-  });
   const more = document.querySelector('[data-gt-more]');
-  const bpm = document.querySelector('.gt-bpm');
+  const bpm = document.querySelector('.gt-keys');
   if (more && bpm) more.addEventListener('click', () => {
     const open = bpm.classList.toggle('is-collapsed') === false;
     more.textContent = open ? 'Show fewer' : 'Show all 32 tracks';
