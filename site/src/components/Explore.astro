@@ -132,6 +132,20 @@ const { groups, total, storageKey, records = false } = Astro.props;
   .explore--records .ex-cards { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 2rem 1.6rem; }
   .explore--records .ex-card { height: auto; aspect-ratio: 1 / 1.32; }
   .explore--records .ex-card__front img, .explore--records .ex-card__shape { height: auto; aspect-ratio: 1; }
+  /* Records: square, rounded, artwork full-bleed with the title layered on top */
+  .explore--records .ex-card { aspect-ratio: 1; }
+  .explore--records .ex-card__front, .explore--records .ex-card__back { border-radius: 22px; border-width: 3px; }
+  .explore--records .ex-card__front img, .explore--records .ex-card__shape { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: center 22%; border: 0; }
+  .explore--records .ex-card__date, .explore--records .ex-card__title { position: relative; z-index: 1; margin: 0 10px; background: var(--ink); color: var(--paper); }
+  .explore--records .ex-card__date { margin-top: auto; align-self: flex-start; padding: 0.35rem 0.7rem; border-radius: 10px 10px 0 0; color: var(--yellow); font-size: 0.6rem; }
+  .explore--records .ex-card__title { margin-bottom: 10px; padding: 0.55rem 0.75rem 0.65rem; border-radius: 0 12px 12px 12px; font-size: 1rem; line-height: 1.18; }
+  .explore--records .ex-group--red .ex-card__date, .explore--records .ex-group--red .ex-card__title { background: var(--red); }
+  .explore--records .ex-group--blue .ex-card__date, .explore--records .ex-group--blue .ex-card__title { background: var(--blue); }
+  .explore--records .ex-group--yellow .ex-card__date, .explore--records .ex-group--yellow .ex-card__title { background: var(--yellow); color: var(--ink); }
+  .explore--records .ex-group--red .ex-card__date, .explore--records .ex-group--blue .ex-card__date { color: var(--paper); opacity: 1; }
+  .explore--records .ex-group--yellow .ex-card__date { color: var(--ink); }
+  .explore--records .ex-card__flip { top: 10px; bottom: auto; z-index: 2; }
+  .explore--records .ex-card__front:hover { box-shadow: 8px 8px 0 var(--ink); }
   .ex-disc { position: absolute; z-index: 0; top: 2%; left: 4%; width: 92%; aspect-ratio: 1; border-radius: 50%;
     background: radial-gradient(circle, var(--red) 0 15%, var(--ink) 15.5% 17%, transparent 17.5%), repeating-radial-gradient(circle, #0d0d0d 0 1.4px, #262626 1.6px 3px);
     transition: transform .6s cubic-bezier(.2,.9,.2,1.1); }
