@@ -95,7 +95,7 @@ status: "new"
       <li data-v="76" data-max="100" data-unit="%"><span>Sort by Tune</span><i></i><em>76%</em></li>
       <li data-v="95" data-max="100" data-unit="%"><span>Best key path</span><i></i><em>95%</em></li>
       <li data-v="20" data-max="100" data-unit="%"><span>By tempo</span><i></i><em>20%</em></li>
-      <li class="is-final" data-v="71" data-max="100" data-unit="%"><span>Final cut so far</span><i></i><em>71%</em></li>
+      <li class="is-final" data-v="73" data-max="100" data-unit="%"><span>Final cut so far</span><i></i><em>73%</em></li>
     </ul>
     <p>Sorting by key does the most work. Sorting by tempo is no better than the albums.</p>
   </figure>
@@ -106,7 +106,7 @@ status: "new"
       <li data-v="29" data-max="32"><span>Sort by Tune</span><i></i><em>29 bpm</em></li>
       <li data-v="19" data-max="32"><span>Best key path</span><i></i><em>19 bpm</em></li>
       <li data-v="3" data-max="32"><span>By tempo</span><i></i><em>3 bpm</em></li>
-      <li class="is-final" data-v="20" data-max="32"><span>Final cut so far</span><i></i><em>20 bpm</em></li>
+      <li class="is-final" data-v="22" data-max="32"><span>Final cut so far</span><i></i><em>22 bpm</em></li>
     </ul>
     <p>Tempo order wins here, but it wrecks the keys. The final cut takes a third off the jump without that cost.</p>
   </figure>
@@ -117,7 +117,7 @@ status: "new"
       <li data-v="17" data-max="26"><span>Sort by Tune</span><i></i><em>17</em></li>
       <li data-v="22" data-max="26"><span>Best key path</span><i></i><em>22</em></li>
       <li data-v="24" data-max="26"><span>By tempo</span><i></i><em>24</em></li>
-      <li class="is-final" data-v="21" data-max="26"><span>Final cut so far</span><i></i><em>21</em></li>
+      <li class="is-final" data-v="20" data-max="26"><span>Final cut so far</span><i></i><em>20</em></li>
     </ul>
     <p>Energy barely moves whatever the order. That one comes down to which tracks I keep.</p>
   </figure>
@@ -144,7 +144,7 @@ status: "new"
       <li><b>Deluge</b><em>Godtet · 12A</em><s data-v="maybe">Later</s></li>
       <li><b>Maxlushcarlotta</b><em>Godtet</em></li>
       <li><b>Take Off</b><em>Godtet · 5A</em><s data-v="keep">Keep</s></li>
-      <li><b>Jani Bangs!</b><em>Godtet · 7A</em></li>
+      <li><b>Jani Bangs!</b><em>Godtet · 7A</em><s data-v="maybe">Later</s></li>
       <li><b>Hahahhahah</b><em>Godtet · 7A</em></li>
       <li><b>Magnibro</b><em>Godtet · 3B</em></li>
       <li><b>Godtet</b><em>Godtet · 4B</em><s data-v="keep">Keep</s></li>
@@ -159,20 +159,20 @@ status: "new"
       <li><b>Struck Bamboo Pipes</b><em>II · 8B</em></li>
       <li><b>Intro</b><em>III · 9B</em></li>
       <li><b>Neon</b><em>III · 10A</em><s data-v="maybe">Later</s></li>
-      <li><b>Sun</b><em>III · 8B</em></li>
+      <li><b>Sun</b><em>III · 8B</em><s data-v="keep">Keep</s></li>
       <li><b>Cactus Dance</b><em>III · 3B</em><s data-v="cut">Cut</s></li>
       <li><b>Moon</b><em>III · 3B</em><s data-v="keep">Keep</s></li>
       <li><b>Film</b><em>III · 6A</em><s data-v="keep">Keep</s></li>
       <li><b>Doof</b><em>III · 7B</em></li>
-      <li><b>Love Story</b><em>III · 8A</em></li>
+      <li><b>Love Story</b><em>III · 8A</em><s data-v="keep">Keep</s></li>
       <li><b>Mens Choir</b><em>Suite · 10B</em><s data-v="keep">Keep</s></li>
       <li><b>Struck Bamboo Pipes No.2</b><em>Suite · 1A</em><s data-v="keep">Keep</s></li>
       <li><b>Dub Horn</b><em>Suite · 1A</em><s data-v="cut">Cut</s></li>
       <li><b>Caribbean</b><em>Suite · 1A</em></li>
-      <li><b>Morocco</b><em>Suite · 8A</em></li>
+      <li><b>Morocco</b><em>Suite · 8A</em><s data-v="cut">Cut</s></li>
       <li><b>Womens Choir</b><em>Suite · 6A</em></li>
       <li><b>Mouth Harp</b><em>Suite · 5A</em><s data-v="cut">Cut</s></li>
-      <li><b>New Sun</b><em>+SSO · 8B</em></li>
+      <li><b>New Sun</b><em>+SSO · 8B</em><s data-v="cut">Cut</s></li>
       <li><b>Stepper</b><em>+SSO · 10A</em><s data-v="cut">Cut</s></li>
       <li><b>The Fall Line</b><em>+SSO · 5A</em><s data-v="keep">Keep</s></li>
       <li><b>Dub Angels</b><em>+SSO · 12A</em><s data-v="keep">Keep</s></li>
@@ -216,19 +216,19 @@ status: "new"
       <li><b>Bliss Angels (Live)</b><em>+SSO · 3A · 118 bpm</em></li>
       <li><b>Christ Gat God</b><em>II · 4A · 79 bpm</em></li>
       <li><b>Hekkaz</b><em>Godtet · 3B · 166 bpm</em><s data-v="cut">Cut</s></li>
-      <li><b>Magnibro</b><em>Godtet · 3B · 71 bpm</em><s data-v="cut">Cut</s></li>
+      <li><b>Magnibro</b><em>Godtet · 3B · 71 bpm</em></li>
       <li><b>Magnibro</b><em>II · 3B · 150 bpm</em></li>
       <li><b>Intro</b><em>III · 9B · 90 bpm</em></li>
       <li><b>Struck Bamboo Pipes</b><em>II · 8B · 93 bpm</em></li>
-      <li><b>New Sun (Live)</b><em>+SSO · 8B · 86 bpm</em></li>
-      <li><b>Sun</b><em>III · 8B · 87 bpm</em></li>
-      <li><b>Love Story</b><em>III · 8A · 116 bpm</em></li>
-      <li><b>Morocco</b><em>Suite · 8A · 117 bpm</em></li>
+      <li><b>New Sun (Live)</b><em>+SSO · 8B · 86 bpm</em><s data-v="cut">Cut</s></li>
+      <li><b>Sun</b><em>III · 8B · 87 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Love Story</b><em>III · 8A · 116 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Morocco</b><em>Suite · 8A · 117 bpm</em><s data-v="cut">Cut</s></li>
       <li><b>Max Lush</b><em>II · 7A · 115 bpm</em></li>
       <li><b>Doof</b><em>III · 7B · 129 bpm</em></li>
       <li><b>Ensueño</b><em>Godtet · 6B · 116 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Film</b><em>III · 6A · 141 bpm</em><s data-v="keep">Keep</s></li>
-      <li><b>Jani Bangs!</b><em>Godtet · 7A · 73 bpm</em></li>
+      <li><b>Jani Bangs!</b><em>Godtet · 7A · 73 bpm</em><s data-v="maybe">Later</s></li>
       <li><b>Womens Choir</b><em>Suite · 6A · 171 bpm</em></li>
       <li><b>Hahahhahah</b><em>Godtet · 7A · 65 bpm</em></li>
     </ol></details>
@@ -238,9 +238,9 @@ status: "new"
     <p class="gt-proof__state is-ready">Live now · still cutting</p>
     <h3>The final GODTET playlist</h3>
     <p>Only what my ear wants to listen to, on the best key path. The one I hope I'll actually go back to.</p>
-    <p class="gt-proof__stat"><b>10/14</b> smooth key changes, 13 keeps and 2 Laters</p>
+    <p class="gt-proof__stat"><b>11/15</b> smooth key changes, 13 keeps and 3 Laters</p>
     <a class="gt-proof__go" href="https://open.spotify.com/playlist/14Mp0i8MI8VOFEuD1zzKRl">▶ Play playlist 3 on Spotify</a>
-    <details class="gt-proof__list"><summary>See all 15 tracks</summary><ol>
+    <details class="gt-proof__list"><summary>See all 16 tracks</summary><ol>
       <li><b>Ensueño</b><em>Godtet · 6B · 116 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Film</b><em>III · 6A · 141 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Take Off</b><em>Godtet · 5A · 122 bpm</em><s data-v="keep">Keep</s></li>
@@ -256,6 +256,7 @@ status: "new"
       <li><b>Mens Choir</b><em>Suite · 10B · 85 bpm</em><s data-v="keep">Keep</s></li>
           <li><b>Sun</b><em>III · 8B · 87 bpm</em><s data-v="keep">Keep</s></li>
           <li><b>Love Story</b><em>III · 8A · 116 bpm</em><s data-v="keep">Keep</s></li>
+          <li><b>Jani Bangs!</b><em>Godtet · 7A · 73 bpm</em><s data-v="maybe">Later</s></li>
     </ol></details>
   </article>
 </div>
@@ -280,7 +281,7 @@ status: "new"
 <h3>Album order vs key order vs tempo order</h3>
 <div class="gt-table"><table>
 <thead><tr><th>Order</th><th>Smooth key changes</th><th>Avg tempo jump</th><th>Avg energy jump</th></tr></thead>
-<tbody><tr><th>Albums as released</th><td>9/41</td><td>30 bpm</td><td>20 pts</td></tr><tr><th>Sort by Tune, by key</th><td>31/41</td><td>29 bpm</td><td>17 pts</td></tr><tr><th>Best key path</th><td>39/41</td><td>19 bpm</td><td>22 pts</td></tr><tr><th>Slowest to fastest</th><td>8/41</td><td>3 bpm</td><td>24 pts</td></tr><tr><th>My keeps only, best key path</th><td>10/14</td><td>20 bpm</td><td>21 pts</td></tr></tbody></table></div>
+<tbody><tr><th>Albums as released</th><td>9/41</td><td>30 bpm</td><td>20 pts</td></tr><tr><th>Sort by Tune, by key</th><td>31/41</td><td>29 bpm</td><td>17 pts</td></tr><tr><th>Best key path</th><td>39/41</td><td>19 bpm</td><td>22 pts</td></tr><tr><th>Slowest to fastest</th><td>8/41</td><td>3 bpm</td><td>24 pts</td></tr><tr><th>My keeps only, best key path</th><td>11/15</td><td>22 bpm</td><td>20 pts</td></tr></tbody></table></div>
 <p>Sorting by tempo makes the speed change almost nothing between tracks, but the keys clash nearly every time. Sorting by key keeps the keys together and still evens out the tempo. Key wins.</p>
 </div>
 </section>
@@ -292,7 +293,7 @@ status: "new"
   <div class="gt-tags__keep"><span>My 13 keeps</span><b>103 bpm</b><em>average tempo</em><b>35%</b><em>average energy</em><b>54%</b><em>in minor keys</em></div>
   <div class="gt-tags__cut"><span>My 12 cuts</span><b>110 bpm</b><em>average tempo</em><b>47%</b><em>average energy</em><b>67%</b><em>in minor keys</em></div>
 </div>
-<p>So far the numbers back up my ears. I keep the calmer tracks: lower energy, a little slower, and more of them in major keys. The tracks I cut run hotter and darker. That's a pattern I can test against the next 15 tracks.</p>
+<p>So far the numbers back up my ears. I keep the calmer tracks: lower energy, a little slower, and more of them in major keys. The tracks I cut run hotter and darker. That's a pattern I can test against the next 14 tracks.</p>
 </div>
 </section>
 
@@ -345,7 +346,7 @@ status: "new"
   <li data-cam="1A" data-bpm="80" data-energy="45" data-sbt="4" data-verdict="cut"><code>1A</code><b>Comedy</b><em>Godtet · A♭m · 80 bpm · 45% energy</em><s>Cut</s></li>
   <li data-cam="12A" data-bpm="82" data-energy="36" data-sbt="3" data-verdict="maybe"><code>12A</code><b>Deluge</b><em>Godtet · D♭m · 82 bpm · 36% energy</em><s>Later</s></li>
   <li data-cam="5A" data-bpm="122" data-energy="75" data-sbt="23" data-verdict="keep"><code>5A</code><b>Take Off</b><em>Godtet · Cm · 122 bpm · 75% energy</em><s>Keep</s></li>
-  <li data-cam="7A" data-bpm="73" data-energy="17" data-sbt="39" data-verdict="todo"><code>7A</code><b>Jani Bangs!</b><em>Godtet · Dm · 73 bpm · 17% energy</em><s>To listen</s></li>
+  <li data-cam="7A" data-bpm="73" data-energy="17" data-sbt="39" data-verdict="maybe"><code>7A</code><b>Jani Bangs!</b><em>Godtet · Dm · 73 bpm · 17% energy</em><s>Later</s></li>
   <li data-cam="7A" data-bpm="65" data-energy="17" data-sbt="41" data-verdict="todo"><code>7A</code><b>Hahahhahah</b><em>Godtet · Dm · 65 bpm · 17% energy</em><s>To listen</s></li>
   <li data-cam="3B" data-bpm="71" data-energy="72" data-sbt="27" data-verdict="cut"><code>3B</code><b>Magnibro</b><em>Godtet · D♭ · 71 bpm · 72% energy</em><s>Cut</s></li>
   <li data-cam="4B" data-bpm="99" data-energy="56" data-sbt="11" data-verdict="keep"><code>4B</code><b>Godtet</b><em>Godtet · A♭ · 99 bpm · 56% energy</em><s>Keep</s></li>
@@ -405,6 +406,7 @@ status: "new"
   <li class="gt-log--cut"><span>Cut</span><b>New Sun (Live)</b><i>1</i> The opening makes me instantly want to add this to everything. I love this sound, and I was hoping they wouldn't just drop the band in after it. With the orchestra, and the flute and harp like the earlier songs, it gets a bit Disney soundtrack for me. By 1:42 I hate this track.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Morocco</b><i>4.5</i> The opening makes me think of Kate Bush's The Ninth Wave for a moment. The piano here is amazing, and that sound of water crashing is interesting. It started as an 8.5, a solid song, one I wanted to come back to. Maybe not so much the drums: they kick in at 1:45, and from there it goes a bit… I'm not sure what. Okay, moving it to a 4.5.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Always Bright (Live)</b><i>4</i> An opening like Swan Lake, and the orchestra holds its own at 1:13. Then the switch at the two-minute mark, the same as Cantus. Beautiful, but it feels like a formula, and I lose interest. Four minutes in, I don't feel I should have to listen to the end.</li>
+  <li class="gt-log--maybe"><span>Later</span><b>Jani Bangs!</b><i>7.8</i> I like the funky, weird intro. A sped-up tempo is always interesting, then into a basic 4/4 beat, which is cute. It's warm, and for me that's when I meet this band the most: they're talented, and in a small space they move about and try new sounds. Their clarity is brilliant. A sound can work better one time than another. Sometimes with music you come back later and it's everything; it aligns. We have to remember that in every music review, and every book review: it's subjective to the moment.</li>
   <li class="gt-log--maybe"><span>Later</span><b>Neon</b><i>7.6</i> The intro already has my attention. I like this fuller sound for the band, a bit Stereolab. The breakdowns, slowing down and speeding up, are interesting, with a weird out-of-tune radio sound. At times they want to add every instrument to the track; it's like painting with percussion. Some of these sounds could be expanded on: less, with more of what was there.</li>
   <li class="gt-log--maybe"><span>Later</span><b>Deluge</b><i>6</i> There are good parts toward the end.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Hekkaz</b><i>1.2</i> Don't like it at all.</li>
@@ -420,7 +422,7 @@ status: "new"
 </ul>
 
 <details class="gt-todo">
-<summary>Still to listen: 15 tracks</summary>
+<summary>Still to listen: 14 tracks</summary>
 <ul class="gt-todo__list">
   <li><code>12A</code><b>Blown Bamboo Pipes</b><em>II</em><s>notes in, score to come</s></li>
   <li><code>3B</code><b>Enumerating</b><em>II</em><s>skipped for now</s></li>
@@ -434,7 +436,6 @@ status: "new"
   <li><code>8B</code><b>Struck Bamboo Pipes</b><em>II</em></li>
   <li><code>7A</code><b>Max Lush</b><em>II</em></li>
   <li><code>7B</code><b>Doof</b><em>III</em></li>
-  <li><code>7A</code><b>Jani Bangs!</b><em>Godtet</em></li>
   <li><code>6A</code><b>Womens Choir</b><em>Suite</em></li>
   <li><code>7A</code><b>Hahahhahah</b><em>Godtet</em></li>
 </ul>
@@ -1116,7 +1117,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 <script>
 (() => {
   const art = document.querySelector('.gt-art'); if (!art) return;
-  const cut = [['Ensueño','6B',116],['Film','6A',141],['Take Off','5A',122],['The Fall Line','5A',112],['Moon','3B',89],['Godtet','4B',99],['Cantus','1B',69],['Struck Bamboo Pipes No.2','1A',106],['Deluge','12A',82],['Dub Angels','12A',74],['Arp','10A',120],['Neon','10A',105],['Mens Choir','10B',77],['Sun','8B',87],['Love Story','8A',116]];
+  const cut = [['Ensueño','6B',116],['Film','6A',141],['Take Off','5A',122],['The Fall Line','5A',112],['Moon','3B',89],['Godtet','4B',99],['Cantus','1B',69],['Struck Bamboo Pipes No.2','1A',106],['Deluge','12A',82],['Dub Angels','12A',74],['Arp','10A',120],['Neon','10A',105],['Mens Choir','10B',77],['Sun','8B',87],['Love Story','8A',116],['Jani Bangs!','7A',73]];
   const go = () => {
     const old = art.querySelector('.gt-art__walk'); if (old) old.remove();
     const wrap = document.createElement('div'); wrap.className = 'gt-parade'; wrap.setAttribute('aria-hidden', 'true');
@@ -1129,7 +1130,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
       f.append(v, t); row.append(f);
     });
     wrap.append(row); art.prepend(wrap);
-    if (!art.querySelector('.gt-art__cap')) { const c = document.createElement('figcaption'); c.className = 'gt-art__cap'; c.innerHTML = '<span><b>Left:</b> everything, summer, as released.</span><span><b>Right:</b> the cut, winter, stripped back.</span><span>Walking between them: the 15 tracks I kept, in key order, each stepping at its own tempo.</span>'; art.append(c); }
+    if (!art.querySelector('.gt-art__cap')) { const c = document.createElement('figcaption'); c.className = 'gt-art__cap'; c.innerHTML = '<span><b>Left:</b> everything, summer, as released.</span><span><b>Right:</b> the cut, winter, stripped back.</span><span>Walking between them: the 16 tracks I kept, in key order, each stepping at its own tempo.</span>'; art.append(c); }
   };
   setTimeout(go, 50);
 })();
