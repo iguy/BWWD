@@ -90,7 +90,7 @@ status: "new"
 </div>
 
 <h3>Tempo check</h3>
-<p>All 36 tracks still on the playlist, slowest to fastest (six shown, open the full list below), with key and energy from <a href="https://www.sortbytune.com/">Sort by Tune</a>, which I used to sequence the playlist by key. From "Hahahhahah" at 65 bpm to "Womens Choir" at 171, this is not background jazz.</p>
+<p>All 35 tracks still on the playlist, slowest to fastest (six shown, open the full list below), with key and energy from <a href="https://www.sortbytune.com/">Sort by Tune</a>, which I used to sequence the playlist by key. From "Hahahhahah" at 65 bpm to "Womens Choir" at 171, this is not background jazz.</p>
 <ul class="gt-bpm is-collapsed">
   <li class="is-pick" data-bpm="65" data-energy="17"><b>Hahahhahah</b><em>Godtet · Dm · 17% energy</em><span>65 bpm</span></li>
   <li data-bpm="69" data-energy="28"><b>Cantus (Live)</b><em>+SSO · B · 28% energy</em><span>69 bpm</span></li>
@@ -113,27 +113,26 @@ status: "new"
   <li data-bpm="95" data-energy="23"><b>Hi</b><em>Godtet · A♭ · 23% energy</em><span>95 bpm</span></li>
   <li data-bpm="99" data-energy="56"><b>Godtet</b><em>Godtet · A♭ · 56% energy</em><span>99 bpm</span></li>
   <li data-bpm="105" data-energy="66"><b>Oubladi</b><em>II · E♭ · 66% energy</em><span>105 bpm</span></li>
-  <li data-bpm="106" data-energy="31"><b>Struck Bamboo Pipes No.2</b><em>Suite · A♭m · 31% energy</em><span>106 bpm</span></li>
-  <li class="is-pick" data-bpm="112" data-energy="46"><b>The Fall Line (Live)</b><em>+SSO · Cm · 46% energy</em><span>112 bpm</span></li>
+  <li class="is-pick" data-bpm="106" data-energy="31"><b>Struck Bamboo Pipes No.2</b><em>Suite · A♭m · 31% energy</em><span>106 bpm</span></li>
+  <li data-bpm="112" data-energy="46"><b>The Fall Line (Live)</b><em>+SSO · Cm · 46% energy</em><span>112 bpm</span></li>
   <li data-bpm="115" data-energy="67"><b>Max Lush</b><em>II · Dm · 67% energy</em><span>115 bpm</span></li>
   <li data-bpm="116" data-energy="24"><b>Love Story</b><em>III · Am · 24% energy</em><span>116 bpm</span></li>
   <li data-bpm="116" data-energy="33"><b>Ensueño</b><em>Godtet · B♭ · 33% energy</em><span>116 bpm</span></li>
   <li data-bpm="117" data-energy="44"><b>Morocco</b><em>Suite · Am · 44% energy</em><span>117 bpm</span></li>
   <li data-bpm="118" data-energy="6"><b>Bliss Angels (Live)</b><em>+SSO · B♭m · 6% energy</em><span>118 bpm</span></li>
-  <li data-bpm="120" data-energy="52"><b>Arp</b><em>Godtet · Bm · 52% energy</em><span>120 bpm</span></li>
-  <li class="is-pick" data-bpm="122" data-energy="75"><b>Take Off</b><em>Godtet · Cm · 75% energy</em><span>122 bpm</span></li>
+  <li class="is-pick" data-bpm="120" data-energy="52"><b>Arp</b><em>Godtet · Bm · 52% energy</em><span>120 bpm</span></li>
+  <li data-bpm="122" data-energy="75"><b>Take Off</b><em>Godtet · Cm · 75% energy</em><span>122 bpm</span></li>
   <li data-bpm="129" data-energy="47"><b>Doof</b><em>III · F · 47% energy</em><span>129 bpm</span></li>
   <li data-bpm="141" data-energy="19"><b>Film</b><em>III · Gm · 19% energy</em><span>141 bpm</span></li>
-  <li data-bpm="148" data-energy="27"><b>Dub Horn</b><em>Suite · G#m · 27% energy</em><span>148 bpm</span></li>
   <li data-bpm="150" data-energy="67"><b>Magnibro</b><em>II · D♭ · 67% energy</em><span>150 bpm</span></li>
   <li data-bpm="166" data-energy="86"><b>Hekkaz</b><em>Godtet · D♭ · 86% energy</em><span>166 bpm</span></li>
   <li class="is-pick" data-bpm="171" data-energy="17"><b>Womens Choir</b><em>Suite · Gm · 17% energy</em><span>171 bpm</span></li>
 </ul>
-<button type="button" class="gt-more" data-gt-more>Show all 36 tracks</button>
+<button type="button" class="gt-more" data-gt-more>Show all 35 tracks</button>
 
 
 <h2>Listening log</h2>
-<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>36</b><span>and counting</span></div>
+<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>35</b><span>and counting</span></div>
 <p>I'm giving every track a listen, then cutting down to my essentials. The ones I like but won't keep (marked Later) will go on a second playlist, picked by hand, not a full LP dump.</p>
 
 <ul class="gt-log">
@@ -150,6 +149,7 @@ status: "new"
   <li class="gt-log--cut"><span>Cut</span><b>Always Bright (Live)</b><i>4</i> An opening like Swan Lake, and the orchestra holds its own at 1:13. Then the switch at the two-minute mark, the same as Cantus. Beautiful, but it feels like a formula, and I lose interest. Four minutes in, I don't feel I should have to listen to the end.</li>
   <li class="gt-log--maybe"><span>Later</span><b>Neon</b><i>7.6</i> The intro already has my attention. I like this fuller sound for the band, a bit Stereolab. The breakdowns, slowing down and speeding up, are interesting, with a weird out-of-tune radio sound. At times they want to add every instrument to the track; it's like painting with percussion. Some of these sounds could be expanded on: less, with more of what was there.</li>
   <li class="gt-log--maybe"><span>Later</span><b>Deluge</b><i>6</i> There are good parts toward the end.</li>
+  <li class="gt-log--cut"><span>Cut</span><b>Dub Horn</b><i>2.3</i> Too much of a spa vibe for me.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Stepper (Live)</b><i>3.4</i> Something about it sounds like it's from a 1970s episode of Charlie's Angels. That's not a bad thing, just not what I'm after.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Comedy</b><i>5</i> Like sitting in a bar while a band jams off to the side. No one is quite listening, not to the band and not to one another.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Cactus Dance</b><i>4</i> Not doing it for me, and I don't like the ending at all.</li>
@@ -170,11 +170,22 @@ status: "new"
 
 <h2>Side projects I'm checking out</h2>
 <ul class="gt-threads">
-  <li><b>Sampa the Great, <em>The Great Mixtape</em> (2015).</b> Godriguez produced it. Start with "Blue Boss".</li>
-  <li><b>Godriguez, <em>Vol. 1 '14–'18</em>.</b> His beat tape from before the band, pressed on just 150 LPs.</li>
-  <li><b>Hiatus Kaiyote.</b> Simon Mavin has played in the GODTET line-up.</li>
-  <li><b>30/70.</b> The Melbourne collective Ziggy Zeitgeist comes from.</li>
+  <li><b><a href="https://en.wikipedia.org/wiki/Sampa_the_Great">Sampa the Great</a>, <a href="https://open.spotify.com/search/Sampa%20the%20Great%20The%20Great%20Mixtape"><em>The Great Mixtape</em></a> (2015).</b> Godriguez (Dave Rodriguez) produced it. Start with "Blue Boss".</li>
+  <li><b><a href="https://open.spotify.com/search/Godriguez">Godriguez</a>, <em>Vol. 1 '14–'18</em>.</b> His beat tape from before the band, pressed on just 150 LPs.</li>
+  <li><b><a href="https://open.spotify.com/search/Hiatus%20Kaiyote">Hiatus Kaiyote</a>.</b> Simon Mavin has played in the GODTET line-up.</li>
+  <li><b><a href="https://open.spotify.com/search/30%2F70">30/70</a>.</b> The Melbourne collective Ziggy Zeitgeist comes from.</li>
+  <li><b><a href="https://open.spotify.com/artist/3m2QbQV4vmNLDSCbQlBkJB">Novak Manojlovic</a>.</b> GODTET's long-time collaborator, who composed and arranged the orchestra album, with <a href="https://open.spotify.com/artist/6urvbTw4Mi2tGEEyBVXgMo">the Sydney Symphony Orchestra</a> conducted by Nicholas Buc.</li>
   <li><b>GODTET <em>+Strings</em></b> and <b><em>Meditations &amp; Suite</em>.</b> Two records in the catalogue I haven't reached yet.</li>
+</ul>
+
+<h3>Listen and read more</h3>
+<ul class="gt-links">
+  <li><a href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9">GODTET on Spotify</a></li>
+  <li><a href="https://godtet.bandcamp.com">GODTET on Bandcamp</a>: buy the records and vinyl direct</li>
+  <li><a href="https://lasape.kudosrecords.co.uk/release/sape031/godtet-the-sydney-symphony-orchestra-feat-the-sydney-symphony-orchestra-novak-manojlovic">La Sape Records</a>: the label, and the orchestra album's release page</li>
+  <li><a href="https://www.nts.live/artists/83763-godtet">GODTET on NTS Radio</a>: the tracks DJs play most</li>
+  <li><a href="https://www.pbsfm.org.au/news/godtet-sydney-symphony-orchestra">PBS FM Feature Album</a>: GODTET + The Sydney Symphony Orchestra</li>
+  <li><a href="https://www.sortbytune.com/">Sort by Tune</a>: how I sequenced the playlist by key</li>
 </ul>
 
 <div class="gt-ask">
@@ -248,6 +259,9 @@ status: "new"
 .gt-threads { margin: 1rem 0 2rem; padding: 0; list-style: none; border-top: 3px solid #2a2622; }
 .gt-threads li { margin: 0; padding: .8rem 0 .8rem 1.6rem !important; border-bottom: 1px solid #c9bea8; position: relative; line-height: 1.5; }
 .article .gt-threads > li::before { content: ""; position: absolute; left: 0; top: 1.15rem; width: .7rem; height: .7rem; border-radius: 0; background: #a9503d; }
+.gt-links { margin: .8rem 0 2rem; padding: 0; list-style: none; }
+.article .gt-links > li { padding: .45rem 0 .45rem 1.4rem !important; border-bottom: 1px solid #c9bea8; }
+.gt-threads a, .gt-links a { color: #a9503d; }
 .gt-ask { margin: 2rem 0 3rem; padding: 1.2rem 1.4rem; background: #44596f; color: #ece4d3; }
 .gt-ask p { margin: 0; } .gt-ask a { color: #c79d4f !important; font-weight: 700; }
 
@@ -269,7 +283,7 @@ status: "new"
   const bpm = document.querySelector('.gt-bpm');
   if (more && bpm) more.addEventListener('click', () => {
     const open = bpm.classList.toggle('is-collapsed') === false;
-    more.textContent = open ? 'Show fewer' : 'Show all 36 tracks';
+    more.textContent = open ? 'Show fewer' : 'Show all 35 tracks';
   });
   const map = document.querySelector('[data-gt-map]');
   if (!map) return;
