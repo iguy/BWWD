@@ -74,13 +74,20 @@ const jsonLd = {
   <Fragment>
   <main class="books">
     {pick && (
-      <section class="latest" data-reveal="up">
+      <section class={section.look === 'sleeve' ? 'latest latest--sleeve' : 'latest'} data-reveal="up">
         {pick.img.src && <img src={pick.img.src} alt="" loading="eager" decoding="async" />}
         <div>
           <p class="latest__label">{isBooks ? 'Newest on the shelf' : 'Newest'} · {dateLabel(pick.a.data.pubDate)}</p>
           <h2><a href={`/${pick.a.data.slug}/`}>{pick.a.data.title}</a></h2>
           <p>{excerpt(pick.a, 260)}</p>
-          <a class="latest__go" href={`/${pick.a.data.slug}/`}>{isBooks ? 'Read the review →' : 'Read it →'}</a>
+          {pick.a.data.band && pick.a.data.playlist ? (
+            <p class="latest__ctas">
+              <a class="latest__go" href={`/${pick.a.data.slug}/#listen`}>Listen to the playlist ▶</a>
+              <a class="latest__go latest__go--ghost" href={`/${pick.a.data.slug}/`}>Learn about {pick.a.data.band} →</a>
+            </p>
+          ) : (
+            <a class="latest__go" href={`/${pick.a.data.slug}/`}>{isBooks ? 'Read the review →' : section.look === 'sleeve' ? 'Listen and read →' : 'Read the story →'}</a>
+          )}
         </div>
       </section>
     )}
@@ -95,13 +102,20 @@ const jsonLd = {
       {shelves.map((sh, i) => <a class={`chip chip--${sh.colour}`} href={`#${sh.id}`}><b>{String(i + 1).padStart(2, '0')}</b> {sh.name} <sup>{sh.list.length}</sup></a>)}
     </nav>
     {pick && (
-      <section class="latest" data-reveal="up">
+      <section class={section.look === 'sleeve' ? 'latest latest--sleeve' : 'latest'} data-reveal="up">
         {pick.img.src && <img src={pick.img.src} alt="" loading="eager" decoding="async" />}
         <div>
           <p class="latest__label">{isBooks ? 'Newest on the shelf' : 'Newest'} · {dateLabel(pick.a.data.pubDate)}</p>
           <h2><a href={`/${pick.a.data.slug}/`}>{pick.a.data.title}</a></h2>
           <p>{excerpt(pick.a, 260)}</p>
-          <a class="latest__go" href={`/${pick.a.data.slug}/`}>{isBooks ? 'Read the review →' : 'Read it →'}</a>
+          {pick.a.data.band && pick.a.data.playlist ? (
+            <p class="latest__ctas">
+              <a class="latest__go" href={`/${pick.a.data.slug}/#listen`}>Listen to the playlist ▶</a>
+              <a class="latest__go latest__go--ghost" href={`/${pick.a.data.slug}/`}>Learn about {pick.a.data.band} →</a>
+            </p>
+          ) : (
+            <a class="latest__go" href={`/${pick.a.data.slug}/`}>{isBooks ? 'Read the review →' : section.look === 'sleeve' ? 'Listen and read →' : 'Read the story →'}</a>
+          )}
         </div>
       </section>
     )}
@@ -180,6 +194,11 @@ const jsonLd = {
   .latest p { max-width: 56ch; }
   .latest__go { display: inline-block; margin-top: 0.6rem; padding: 0.8rem 1.2rem; background: var(--ink); color: var(--paper); text-decoration: none; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
   .latest__go:hover { background: var(--red); color: var(--paper); }
+  .latest__ctas { display: flex; flex-wrap: wrap; gap: 0.7rem; margin: 0.6rem 0 0; }
+  .latest__ctas .latest__go { margin: 0; border-radius: 999px; }
+  .latest__go--ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 3px var(--ink); }
+  .latest__go--ghost:hover { background: var(--ink); color: var(--paper); }
+  .latest--sleeve img { aspect-ratio: 1; border-radius: 22px; border-width: 3px; transform: none; }
   .bookshelf { display: grid; grid-template-columns: minmax(14rem, 0.42fr) 1.6fr; gap: 2.5rem; align-items: end; padding: 0 0 3rem; margin-top: -2rem; scroll-margin-top: 80px; }
   .bookshelf .shelf { padding-top: 220px; }
   .bookshelf.alt { grid-template-columns: 1.6fr minmax(14rem, 0.42fr); }

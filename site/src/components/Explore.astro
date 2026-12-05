@@ -43,7 +43,7 @@ const { groups, total, storageKey, records = false } = Astro.props;
               </button>
               <div class="ex-card__back">
                 <p>{excerpt(a, 230)}</p>
-                <a class="ex-card__go" href={`/${a.data.slug}/`}>Read it →</a>
+                <a class="ex-card__go" href={`/${a.data.slug}/`}>{records ? (a.data.playlist ? 'Listen and learn →' : 'Listen and read →') : 'Read the story →'}</a>
                 <button type="button" class="ex-card__unflip" aria-label="Flip back">↺</button>
               </div>
             </div>

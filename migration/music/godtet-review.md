@@ -27,7 +27,7 @@ status: "new"
 
 <p>GODTET is on my playlist right now. I've loaded every album, from the self-titled debut in 2017 through <em>II</em>, <em>III</em>, <em>Suite</em> and this year's record with the Sydney Symphony Orchestra, and sequenced it with Spotify's Mix by key and tempo, the way I'd build a DJ set. I'm working my way through before I write the full review. This band has sat on my to-do list since 2024. Time to listen properly.</p>
 
-<div class="gt-player is-short">
+<div class="gt-player is-short" id="listen">
 <iframe loading="lazy" style="border-radius:16px" src="https://open.spotify.com/embed/playlist/1odRZmkTcqoTLkwRCKvhJd?utm_source=generator&theme=0" width="100%" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="GODTET Review playlist on Spotify, sequenced by key and tempo"></iframe>
 <button type="button" class="gt-player__toggle" data-gt-player aria-expanded="false">Show the full playlist</button>
 </div>
