@@ -134,7 +134,7 @@ status: "new"
 
 <h2>Listening log</h2>
 <div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>36</b><span>and counting</span></div>
-<p>I'm giving every track a listen, then cutting down to my essentials. The ones I like but cut will go on a second playlist, picked by hand, not a full LP dump.</p>
+<p>I'm giving every track a listen, then cutting down to my essentials. The ones I like but won't keep (marked Later) will go on a second playlist, picked by hand, not a full LP dump.</p>
 
 <ul class="gt-log">
   <li class="gt-log--keep"><span>Keep</span><b>Godtet</b><i>9.8</i> I love the opening; the drums carrying the song in is amazing. The guitar gets a bit too zippy for me, but the drum carries the song, full and layered, not soft. They're a unit here.</li>
@@ -147,6 +147,8 @@ status: "new"
   <li class="gt-log--keep"><span>Keep</span><b>Film</b><i>–</i> Exciting. It has that film-score feel, and I love the wood in the percussion; it's warm. The piano is perfect. The bigger moments make it different: this is not spa background music or meditation. Then it stops dead, mid-beat. It felt a little unpolished on a track that had everything going for it. It stays.</li>
   <li class="gt-log--keep"><span>Keep</span><b>Ensueño</b><i>–</i> More energy. The percussion is the main character here, and I'm not sure I like it.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Always Bright (Live)</b><i>4</i> An opening like Swan Lake, and the orchestra holds its own at 1:13. Then the switch at the two-minute mark, the same as Cantus. Beautiful, but it feels like a formula, and I lose interest. Four minutes in, I don't feel I should have to listen to the end.</li>
+  <li class="gt-log--maybe"><span>Later</span><b>Neon</b><i>7.6</i> The intro already has my attention. I like this fuller sound for the band, a bit Stereolab. The breakdowns, slowing down and speeding up, are interesting, with a weird out-of-tune radio sound. At times they want to add every instrument to the track; it's like painting with percussion. Some of these sounds could be expanded on: less, with more of what was there.</li>
+  <li class="gt-log--maybe"><span>Later</span><b>Deluge</b><i>6</i> There are good parts toward the end.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Stepper (Live)</b><i>3.4</i> Something about it sounds like it's from a 1970s episode of Charlie's Angels. That's not a bad thing, just not what I'm after.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Comedy</b><i>5</i> Like sitting in a bar while a band jams off to the side. No one is quite listening, not to the band and not to one another.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Cactus Dance</b><i>4</i> Not doing it for me, and I don't like the ending at all.</li>
@@ -235,7 +237,7 @@ status: "new"
 .article .gt-log > li { margin: 0; padding: .9rem 0 .9rem 0 !important; border-bottom: 1px solid #c9bea8; line-height: 1.55; }
 .article .gt-log > li::before { content: none; }
 .gt-log li span { display: inline-block; margin-right: .6rem; padding: .15rem .5rem; font-size: .66rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #ece4d3; vertical-align: .15em; }
-.gt-log--keep span { background: #44596f; } .gt-log--cut span { background: #a9503d; }
+.gt-log--keep span { background: #44596f; } .gt-log--maybe span { background: #8a6a2c; } .gt-log--cut span { background: #a9503d; }
 .gt-log li b { margin-right: .4rem; }
 .gt-log li i { display: inline-block; min-width: 2.2rem; margin-right: .5rem; padding: .05rem .35rem; border: 2px solid #2a2622; font-style: normal; font-weight: 800; font-size: .8rem; text-align: center; }
 .gt-log--cut b { text-decoration: line-through; text-decoration-thickness: 2px; }
