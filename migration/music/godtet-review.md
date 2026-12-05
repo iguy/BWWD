@@ -100,6 +100,21 @@ status: "new"
 </ul>
 
 
+<h2>Listening log</h2>
+<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>42</b><span>and counting</span></div>
+<p>I'm giving every track a listen, then cutting down to my essentials. The ones I like but cut will go on a second playlist, picked by hand, not a full LP dump.</p>
+
+<ul class="gt-log">
+  <li class="gt-log--keep"><span>Keep</span><b>Film</b> Exciting. It has that film-score feel, and I love the wood in the percussion; it's warm. The piano is perfect. The bigger moments make it different: this is not spa background music or meditation. Then it stops dead, mid-beat. I'm still checking whether that's the record or the mix, but it felt a little unpolished on a track that had everything going for it. It stays.</li>
+  <li class="gt-log--keep"><span>Keep</span><b>Ensueño</b> More energy. The percussion is the main character here, and I'm not sure I like it. GODTET's sound is so arranged it stays in its lane 99% of the time.</li>
+  <li class="gt-log--cut"><span>Cut</span><b>Maxlushcarlotta</b> I don't care for the opening.</li>
+</ul>
+
+<div class="gt-answer">
+<p class="gt-answer__q">Is GODTET a jam band?</p>
+<p>Not in the Grateful Dead sense. They improvise like one (every live set is different, and nobody is told what to play), but the sound is arranged and disciplined. Still, if I hit the right bar on the right night, this gang could be tossing down a set, wings getting served and more expensive wine being drunk.</p>
+</div>
+
 <figure class="gt-art">
   <img src="./images/godtet-review/gary-crossey-summer-winter-forest-sun-pair-godtet-review.jpg" alt="Two forest photographs by Gary Crossey side by side: summer sun bursting through a green canopy on 12 July 2025, and winter sun through foggy bare trees on 9 November 2025" width="2400" height="1350"/>
   <figcaption>The artwork: two mornings in the woods, one in July and one in November. Photography by <a href="https://photography.betterworldwithdesign.com/">Gary Crossey</a>.</figcaption>
@@ -163,6 +178,17 @@ status: "new"
 .gt-bpm b, .gt-bpm span { position: relative; }
 .gt-bpm span { font-variant-numeric: tabular-nums; font-weight: 700; }
 
+.gt-count { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem .7rem; margin: 1rem 0 1.2rem; padding: 1rem 1.2rem; background: #2a2622; color: #ece4d3; }
+.gt-count b { font-size: 2.6rem; font-weight: 900; line-height: 1; letter-spacing: -.03em; }
+.gt-count span { font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; opacity: .8; }
+.gt-count i { font-style: normal; font-size: 1.6rem; color: #c79d4f; }
+.gt-log { list-style: none; margin: 1rem 0 2rem; padding: 0; border-top: 3px solid #2a2622; }
+.article .gt-log > li { margin: 0; padding: .9rem 0 .9rem 0 !important; border-bottom: 1px solid #c9bea8; line-height: 1.55; }
+.article .gt-log > li::before { content: none; }
+.gt-log li span { display: inline-block; margin-right: .6rem; padding: .15rem .5rem; font-size: .66rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #ece4d3; vertical-align: .15em; }
+.gt-log--keep span { background: #44596f; } .gt-log--cut span { background: #a9503d; }
+.gt-log li b { margin-right: .4rem; }
+.gt-log--cut b { text-decoration: line-through; text-decoration-thickness: 2px; }
 .gt-art { margin: 2.6rem 0; }
 .gt-art img { display: block; width: 100%; height: auto; margin: 0 !important; border: 4px solid #2a2622 !important; }
 .gt-art figcaption { margin-top: .7rem; font-size: .9rem; color: #5a534a; }
