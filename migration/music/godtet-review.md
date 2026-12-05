@@ -128,10 +128,11 @@ status: "new"
 <div class="gt-proof">
   <article class="gt-proof__card">
     <span class="gt-proof__no">1</span>
-    <p class="gt-proof__state is-todo">Coming next</p>
+    <p class="gt-proof__state is-ready">Live now</p>
     <h3>GODTET albums as released</h3>
     <p>Every album as released, all 43 tracks, nothing cut. The baseline.</p>
     <p class="gt-proof__stat"><b>9/41</b> smooth key changes</p>
+    <a class="gt-proof__go" href="https://open.spotify.com/playlist/50LsVZkkhzrQ6kkb67LNLy">▶ Play playlist 1 on Spotify</a>
     <details class="gt-proof__list"><summary>See all 43 tracks</summary><ol>
       <li><b>Arp</b><em>Godtet · 10A</em><s data-v="keep">Keep</s></li>
       <li><b>Hekkaz</b><em>Godtet · 3B</em><s data-v="cut">Cut</s></li>
@@ -184,7 +185,7 @@ status: "new"
     <h3>GODTET sorted by key</h3>
     <p>The same tracks sorted by key in Sort by Tune. This is the playlist on this page, and I'm cutting as I go.</p>
     <p class="gt-proof__stat"><b>31/41</b> smooth key changes</p>
-    <a href="https://open.spotify.com/playlist/1odRZmkTcqoTLkwRCKvhJd">Open on Spotify →</a>
+    <a class="gt-proof__go" href="https://open.spotify.com/playlist/1odRZmkTcqoTLkwRCKvhJd">▶ Play playlist 2 on Spotify</a>
     <details class="gt-proof__list"><summary>See all 42 tracks</summary><ol>
       <li><b>Cantus (Live)</b><em>+SSO · 1B · 69 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Struck Bamboo Pipes No.2</b><em>Suite · 1A · 106 bpm</em><s data-v="keep">Keep</s></li>
@@ -232,17 +233,18 @@ status: "new"
   </article>
   <article class="gt-proof__card">
     <span class="gt-proof__no">3</span>
-    <p class="gt-proof__state is-todo">The cut so far</p>
+    <p class="gt-proof__state is-ready">Live now · still cutting</p>
     <h3>The final GODTET playlist</h3>
     <p>Only what my ear wants to listen to, on the best key path. The one I hope I'll actually go back to.</p>
     <p class="gt-proof__stat"><b>9/12</b> smooth key changes, 11 keeps and 2 Laters</p>
+    <a class="gt-proof__go" href="https://open.spotify.com/playlist/14Mp0i8MI8VOFEuD1zzKRl">▶ Play playlist 3 on Spotify</a>
     <details class="gt-proof__list"><summary>See all 13 tracks</summary><ol>
       <li><b>Ensueño</b><em>Godtet · 6B · 116 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Film</b><em>III · 6A · 141 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Take Off</b><em>Godtet · 5A · 122 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>The Fall Line (Live)</b><em>+SSO · 5A · 112 bpm</em><s data-v="keep">Keep</s></li>
-      <li><b>Godtet</b><em>Godtet · 4B · 99 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Moon</b><em>III · 3B · 89 bpm</em><s data-v="keep">Keep</s></li>
+      <li><b>Godtet</b><em>Godtet · 4B · 99 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Cantus (Live)</b><em>+SSO · 1B · 69 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Struck Bamboo Pipes No.2</b><em>Suite · 1A · 106 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Deluge</b><em>Godtet · 12A · 82 bpm</em><s data-v="maybe">Later</s></li>
@@ -262,6 +264,8 @@ status: "new"
 </div>
 <p>Openings are their strength. Endings are where they lose me: tracks that stop dead mid-beat, or ones I don't feel I should have to sit through to the end. The full album-by-album review comes once I've finished cutting.</p>
 
+<section class="gt-report" data-gt-band>
+<div class="gt-report__in">
 <h2>GODTET key, tempo and energy: the Sort by Tune report</h2>
 <p>Every track I could get data for (42 of 43; Maxlushcarlotta had dropped off before I ran it), measured by <a href="https://www.sortbytune.com/">Sort by Tune</a>.</p>
 <h3>Every GODTET album compared, as released</h3>
@@ -273,6 +277,8 @@ status: "new"
 <thead><tr><th>Order</th><th>Smooth key changes</th><th>Avg tempo jump</th><th>Avg energy jump</th></tr></thead>
 <tbody><tr><th>Albums as released</th><td>9/41</td><td>30 bpm</td><td>20 pts</td></tr><tr><th>Sort by Tune, by key</th><td>31/41</td><td>29 bpm</td><td>17 pts</td></tr><tr><th>Best key path</th><td>39/41</td><td>19 bpm</td><td>22 pts</td></tr><tr><th>Slowest to fastest</th><td>8/41</td><td>3 bpm</td><td>24 pts</td></tr><tr><th>My keeps only, best key path</th><td>9/12</td><td>15 bpm</td><td>19 pts</td></tr></tbody></table></div>
 <p>Sorting by tempo makes the speed change almost nothing between tracks, but the keys clash nearly every time. Sorting by key keeps the keys together and still evens out the tempo. Key wins.</p>
+</div>
+</section>
 
 <h2>What key, tempo and energy say about my taste</h2>
 <div class="gt-tags">
@@ -1050,6 +1056,22 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .gt-test .gt-verdict p { color: #ece4d3; }
 .gt-art img { border: 0 !important; border-radius: 0 !important; box-shadow: none !important; mix-blend-mode: screen; opacity: .9; -webkit-mask-image: radial-gradient(closest-side, #000 55%, transparent 100%); mask-image: radial-gradient(closest-side, #000 55%, transparent 100%); transform: none !important; }
 .gt-art__walk { height: 96% !important; }
+.article section[data-gt-band] { margin-top: 0 !important; margin-bottom: 0 !important; }
+.gt-report { padding: clamp(3rem, 6vw, 4.5rem) 0; box-sizing: border-box; background: #a9503d; color: #ece4d3; }
+.gt-report__in { max-width: 1180px; margin: 0 auto; padding-inline: clamp(16px, 3vw, 32px); box-sizing: border-box; }
+.article .gt-report h2, .article .gt-report h3 { color: #fff6e6; }
+.gt-report h2::before { background: #ece4d3 !important; color: #a9503d !important; }
+.gt-report p { max-width: 36rem; color: #ece4d3; }
+.gt-report a { color: #fff6e6 !important; }
+.gt-report .gt-table { background: #1f1b18; border-radius: 22px; padding: .6rem 1rem; box-shadow: 0 18px 40px -18px rgba(0,0,0,.55); }
+.gt-report .gt-table th, .gt-report .gt-table td { border-bottom-color: rgba(236,228,211,.12); color: #ece4d3; }
+.gt-report .gt-table thead th { color: #b9ad98; border-bottom-color: rgba(236,228,211,.25); }
+.gt-report .gt-table tbody th { color: #fff6e6; }
+.gt-report .gt-table tbody tr:hover td, .gt-report .gt-table tbody tr:hover th { background: rgba(229,154,60,.1); }
+.gt-proof__go { display: inline-flex; align-items: center; gap: .4rem; margin: .2rem 0 .4rem; padding: .6rem 1rem; border-radius: 999px; background: #1db954; color: #0b0b0b !important; font-weight: 800 !important; font-size: .88rem; text-decoration: none !important; }
+.gt-proof__go:hover { background: #1ed760; }
+.gt-proof__card:nth-child(2) .gt-proof__go { color: #0b0b0b !important; }
+.gt-art img { mix-blend-mode: normal !important; opacity: 1 !important; -webkit-mask-image: radial-gradient(closest-side, #000 70%, transparent 100%) !important; mask-image: radial-gradient(closest-side, #000 70%, transparent 100%) !important; }
 </style>
 
 <script>
