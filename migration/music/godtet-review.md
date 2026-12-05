@@ -329,7 +329,8 @@ status: "new"
 
 /* ===== wide, music-first layout ===== */
 body:has(.gt-intro) .article { max-width: 1180px; padding-inline: clamp(16px, 3vw, 32px); }
-.article > p, .article > h2, .article > h3, .article > .gt-count, .article > .gt-answer { max-width: 760px; }
+.article > p, .article > .gt-answer { max-width: 760px; }
+.article > h2, .article > h3, .article > .gt-count { max-width: none; }
 body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; padding-inline: clamp(16px, 3vw, 32px); box-sizing: border-box; }
 .gt-ask { border-radius: 18px; }
 .gt-intro { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(320px, .9fr); gap: clamp(1.6rem, 4vw, 4rem); align-items: start; margin: 0 0 2.6rem; }
