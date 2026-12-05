@@ -391,6 +391,13 @@ status: "new"
 </div>
 
 <style>
+.gt-how { position: relative; overflow: hidden; isolation: isolate; }
+.gt-how__in { position: relative; z-index: 1; }
+.gt-how__walk { position: absolute; z-index: 0; left: 0; bottom: 0; height: 70%; display: flex; gap: 6vw; opacity: .28; pointer-events: none; animation: gtHowCross 60s linear infinite; }
+.gt-how__walk video { height: 100%; width: auto; mix-blend-mode: multiply; filter: saturate(0) contrast(1.6) brightness(1.15); }
+@keyframes gtHowCross { from { transform: translateX(-60%); } to { transform: translateX(110vw); } }
+@media (prefers-reduced-motion: reduce) { .gt-how__walk { animation: none; } }
+
 .gt-walkers { padding: clamp(1.6rem, 4vw, 2.6rem) 0 1.2rem; background: #ece4d3; overflow: hidden; border-bottom: 1px solid #cfc4ad; }
 .gt-walkers__row { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); align-items: end; gap: 0; padding: 0 clamp(8px, 2vw, 24px); }
 .gt-walkers__one { position: relative; transition: transform .5s cubic-bezier(.2,.9,.2,1.1); }
@@ -772,6 +779,13 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 </style>
 
 <script>
+(() => {
+  const how = document.querySelector('.gt-how'); if (!how) return;
+  const strip = document.createElement('div'); strip.className = 'gt-how__walk'; strip.setAttribute('aria-hidden', 'true');
+  [2, 7, 4].forEach((n) => { const v = document.createElement('video'); v.src = '/media/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = !matchMedia('(prefers-reduced-motion: reduce)').matches; v.setAttribute('preload', 'metadata'); strip.append(v); });
+  how.prepend(strip);
+})();
+
 (() => { if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('.gt-walkers video, .gt-who__vid video').forEach((v) => { v.removeAttribute('autoplay'); v.pause(); }); })();
 
 (() => {
