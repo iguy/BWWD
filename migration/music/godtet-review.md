@@ -39,7 +39,9 @@ status: "new"
 
 <h2>Where GODTET sits</h2>
 
-<p>I've loved Every Noise at Once for years: <a href="/every-music-style/">I wrote about it here</a>. It spread every style out on one page, so you could see where a sound lives. GODTET doesn't fit one genre, so here's their corner of that world, built from the artists Spotify says GODTET fans also play. GODTET sits with the Australian jazz and beats crowd. Their lines reach out into London's jazz scene, cinematic library jazz, beat tapes and the European jazz and groove scene, where Spotify's two closest matches, Aver and Move 78, come from Berlin. That spread is the point: they belong to all of it a little. Placement is by ear, not by algorithm.</p>
+<p>I've loved Every Noise at Once for years: <a href="/every-music-style/">I wrote about it here</a>. It fixed a problem I still have. A band name on its own tells me nothing. I want to see where a band lives: who's next door, who's down the road, who they'd share a bill with. Every Noise laid the whole landscape out on one page, so you could find a band and look around. That's how I listen.</p>
+
+<p>So here's GODTET's patch of that landscape. They live with the Australian jazz and beats crowd. Up top are the London players and the cinematic library jazz. Down the right are the beat tapes and the Berlin crowd. Spotify's two closest matches, Aver and Move 78, are both from Berlin, which I didn't see coming. Find GODTET, then look around. Every name plays on Spotify.</p>
 
 <div class="gt-map" data-gt-map>
   <div class="gt-map__field">
