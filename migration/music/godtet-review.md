@@ -394,6 +394,9 @@ status: "new"
 </div>
 
 <style>
+/* one text rule for the whole page: about 12 words a line, left-aligned */
+.article > p, .gt-keyband__in > p, .gt-verdict p, .gt-who__text p, .gt-intro__text > p:not(.gt-intro__lede), .gt-lab__bubble p, .gt-band li { max-width: 36rem; text-align: left; }
+
 .gt-keyband { padding: clamp(2.6rem, 6vw, 4.4rem) clamp(16px, 4vw, 48px) clamp(1.6rem, 4vw, 3rem); background: #dfe4e2; box-sizing: border-box; }
 .gt-keyband__in { max-width: 1180px; margin: 0 auto; padding-inline: clamp(16px, 3vw, 32px); box-sizing: border-box; }
 .gt-keyband__in > p { max-width: 760px; }
@@ -495,7 +498,7 @@ status: "new"
 .gt-proof { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1.2rem; margin: 1.2rem 0 3rem; }
 .gt-proof__card { position: relative; padding: 1.4rem 1.3rem 1.3rem; border-radius: 22px; background: #ddd2bd; box-shadow: 0 6px 18px -8px rgba(42,38,34,.35); }
 .gt-proof__card:nth-child(1) { background: #e3c99f; } .gt-proof__card:nth-child(3) { background: #c9d3d6; }
-.gt-proof__card:nth-child(2) { background: #2a2622; color: #ece4d3; transform: translateY(-10px); }
+.gt-proof__card:nth-child(2) { background: #2a2622; color: #ece4d3; }
 .gt-proof__card:nth-child(2) a { color: #c79d4f; font-weight: 800; }
 .gt-proof__no { position: absolute; right: 1.1rem; top: .6rem; font-size: 3rem; font-weight: 800; opacity: .15; line-height: 1; }
 .gt-proof__card h3 { margin: .3rem 0 .5rem; font-size: 1.3rem; }
