@@ -31,7 +31,8 @@ const siteGraph = {
       potentialAction: { '@type': 'SearchAction', target: 'https://betterworldwithdesign.com/sitemap/?q={search_term_string}', 'query-input': 'required name=search_term_string' } },
     { '@type': 'Person', '@id': 'https://betterworldwithdesign.com/about/#gary', name: 'Gary Crossey', url: 'https://betterworldwithdesign.com/about/',
       jobTitle: 'Designer, web developer and SEO/AEO specialist',
-      sameAs: ['https://photography.betterworldwithdesign.com/', 'https://podcast.betterworldwithdesign.com/', 'https://aeodecoded.ai/', 'https://www.instagram.com/betterworldwithdesign/', 'https://open.spotify.com/artist/1Pw2y2UrnP0Hhe9ZOszNYu'] },
+      worksFor: { '@type': 'Organization', '@id': 'https://irishguydesign.studio/#org', name: 'Irishguy Design Studio', url: 'https://irishguydesign.studio/' },
+      sameAs: ['https://irishguydesign.studio/', 'https://photography.betterworldwithdesign.com/', 'https://podcast.betterworldwithdesign.com/', 'https://aeodecoded.ai/', 'https://www.instagram.com/betterworldwithdesign/', 'https://open.spotify.com/artist/1Pw2y2UrnP0Hhe9ZOszNYu'] },
   ],
 };
 ---
@@ -146,6 +147,7 @@ const siteGraph = {
       display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
       border-top: 8px solid var(--ink); font-size: 0.85rem; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
     }
+    .site-footer__lab { flex-basis: 100%; order: 3; text-transform: none; letter-spacing: 0; font-size: .82rem; color: var(--ink-soft); }
     .site-footer a { color: var(--ink); text-decoration: none; border-bottom: 3px solid var(--red); }
     .site-footer a:hover { color: var(--blue); border-color: var(--blue); }
 
@@ -172,6 +174,7 @@ const siteGraph = {
   <Dial />
   <footer class="site-footer">
     <span>© {new Date().getFullYear()} Gary Crossey · <a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/sitemap/">Index</a><slot name="footer-extra" /></span>
+    <span class="site-footer__lab">My personal lab. The studio side is <a href="https://irishguydesign.studio/">Irishguy Design Studio</a>.</span>
     <a href="https://podcast.betterworldwithdesign.com/">Listen to the podcast →</a>
   </footer>
   <script is:inline>
