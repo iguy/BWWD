@@ -38,47 +38,47 @@ status: "new"
 </figure>
 
 <figure class="aw-card">
-<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-01.mp4?v=2" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-01.jpg?v=2" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-01.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-01.jpg?v=3" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
 <figcaption><b>Walk cycle 01</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
 </figure>
 
 <figure class="aw-card">
-<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-02.mp4?v=2" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-02.jpg?v=2" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-02.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-02.jpg?v=3" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
 <figcaption><b>Walk cycle 02</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
 </figure>
 
 <figure class="aw-card">
-<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.mp4?v=2" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.jpg?v=2" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.jpg?v=3" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
 <figcaption><b>Walk cycle 03</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
 </figure>
 
 <figure class="aw-card">
-<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-04.mp4?v=2" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-04.jpg?v=2" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-04.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-04.jpg?v=3" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
 <figcaption><b>Walk cycle 04</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
 </figure>
 
 <figure class="aw-card">
-<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4?v=2" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.jpg?v=2" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.jpg?v=3" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
 <figcaption><b>Walk cycle 05</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
 </figure>
 
 <figure class="aw-card">
-<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.mp4?v=2" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.jpg?v=2" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.jpg?v=3" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
 <figcaption><b>Walk cycle 06</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
 </figure>
 
 <figure class="aw-card">
-<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-07.mp4?v=2" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-07.jpg?v=2" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-07.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-07.jpg?v=3" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
 <figcaption><b>Walk cycle 07</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
 </figure>
 
 <figure class="aw-card">
-<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.mp4?v=2" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.jpg?v=2" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.jpg?v=3" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
 <figcaption><b>Walk cycle 08</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
 </figure>
 
 <figure class="aw-card">
-<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-09.mp4?v=2" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-09.jpg?v=2" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-09.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-09.jpg?v=3" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
 <figcaption><b>Walk cycle 09</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
 </figure>
 
