@@ -242,8 +242,8 @@ status: "new"
   <img src="./images/godtet-review/gary-crossey-winter-sun-through-foggy-bare-trees-godtet-review.jpg" alt="Winter sun glowing through fog and bare trees in a misty forest morning. Photography by Gary Crossey" title="Winter sun through foggy bare trees. Photography by Gary Crossey" width="1200" height="1200"/>
 </figure>
 
-<div class="gt-two" data-gt-band>
-<div>
+<section class="gt-band gt-band--warm" data-gt-band>
+<div class="gt-band__in">
 <h2>Side projects I'm checking out</h2>
 <ul class="gt-threads">
   <li><a href="https://en.wikipedia.org/wiki/Sampa_the_Great">Sampa the Great</a>, <a href="https://open.spotify.com/artist/7fw0E8WHdG3r9SuPBcGmWk"><em>The Great Mixtape</em></a> (2015). Godriguez (Dave Rodriguez) produced it. Start with "Blue Boss".</li>
@@ -254,8 +254,11 @@ status: "new"
   <li><a href="https://open.spotify.com/album/5v8GIRAfDjq7cx4DLn7dXd">GODTET <em>+Strings</em></a> and <a href="https://open.spotify.com/album/3LAxsGfas2255H8irAvPHW"><em>Meditations</em></a>. Two records in the catalogue I haven't reached yet.</li>
 </ul>
 </div>
-<div>
-<h3>What I use</h3>
+</section>
+
+<section class="gt-band gt-band--cool" data-gt-band>
+<div class="gt-band__in">
+<h2>What I use</h2>
 <ul class="gt-links">
   <li><a href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9">GODTET on Spotify</a></li>
   <li><a href="https://godtet.bandcamp.com">GODTET on Bandcamp</a>: buy the records and vinyl direct</li>
@@ -265,7 +268,7 @@ status: "new"
   <li><a href="https://www.sortbytune.com/">Sort by Tune</a>: how I sequenced the playlist by key</li>
 </ul>
 </div>
-</div>
+</section>
 
 <h2>Where GODTET sits</h2>
 
@@ -330,6 +333,16 @@ status: "new"
 </div>
 
 <style>
+.gt-band { margin: 0 !important; padding: clamp(2.2rem, 5vw, 3.8rem) clamp(16px, 4vw, 48px); box-sizing: border-box; }
+.gt-band + .gt-band { margin-top: 0 !important; }
+.gt-band__in { max-width: 1180px; margin: 0 auto; padding-inline: clamp(16px, 3vw, 32px); box-sizing: border-box; }
+.gt-band h2 { margin-top: 0; }
+.gt-band ul { margin: 0; columns: 2 320px; column-gap: 2.6rem; }
+.article .gt-band ul > li { break-inside: avoid; }
+.gt-band a { font-weight: 700; }
+.gt-band--warm { background: linear-gradient(90deg, #e9d3b0, #e3c99f); margin-top: 3rem !important; }
+.gt-band--cool { background: linear-gradient(90deg, #c9d3d6, #bfcbd0); margin-bottom: 3rem !important; }
+
 .gt-story { max-width: 760px; margin: 0 0 2.6rem; padding-left: 1.4rem; border-left: 4px solid #c79d4f; }
 .gt-story p:first-child { font-size: 1.2rem; font-weight: 700; line-height: 1.4; }
 
