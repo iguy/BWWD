@@ -124,6 +124,8 @@ status: "new"
 </div>
 </section>
 
+<section class="gt-blue" data-gt-band>
+<div class="gt-blue__in">
 <h2>Three GODTET playlists, measured</h2>
 <div class="gt-proof">
   <article class="gt-proof__card">
@@ -255,7 +257,8 @@ status: "new"
     </ol></details>
   </article>
 </div>
-
+</div>
+</section>
 <h2>Best GODTET tracks so far</h2>
 <div class="gt-sofar">
 <div><b>The blend</b><p>Blown Bamboo Pipes is the one that got me. That sound is so solid I'm not picking the instruments out one by one, and that's the point I'm slowly getting to. A lot of bands have one player hitting it a bit harder than the rest. Here they're a unit.</p></div>
@@ -280,12 +283,16 @@ status: "new"
 </div>
 </section>
 
+<section class="gt-blue" data-gt-band>
+<div class="gt-blue__in">
 <h2>What key, tempo and energy say about my taste</h2>
 <div class="gt-tags">
   <div class="gt-tags__keep"><span>My 11 keeps</span><b>104 bpm</b><em>average tempo</em><b>37%</b><em>average energy</em><b>55%</b><em>in minor keys</em></div>
   <div class="gt-tags__cut"><span>My 10 cuts</span><b>112 bpm</b><em>average tempo</em><b>49%</b><em>average energy</em><b>70%</b><em>in minor keys</em></div>
 </div>
 <p>So far the numbers back up my ears. I keep the calmer tracks: lower energy, a little slower, and more of them in major keys. The tracks I cut run hotter and darker. That's a pattern I can test against the next 19 tracks.</p>
+</div>
+</section>
 
 <section class="gt-keyband" data-gt-band>
 <div class="gt-keyband__in">
@@ -1082,6 +1089,26 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .gt-parade__one span b { color: #e59a3c; font-weight: 700; }
 .gt-art__cap { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.6rem; padding: 1rem clamp(16px, 4vw, 48px) 1.2rem; font: 500 .82rem/1.4 "JetBrains Mono", ui-monospace, Menlo, monospace; color: #b9ad98; text-align: center; }
 .gt-art__cap b { color: #e59a3c; }
+.gt-blue { padding: clamp(3rem, 6vw, 4.5rem) 0; box-sizing: border-box; background: #c9d3d6; }
+.gt-blue__in { max-width: 1180px; margin: 0 auto; padding-inline: clamp(16px, 3vw, 32px); box-sizing: border-box; }
+.article .gt-blue h2 { margin-top: 0; }
+.gt-blue__in > p { max-width: 36rem; }
+.gt-blue .gt-proof { margin-bottom: 0; }
+.gt-blue .gt-proof__card, .gt-blue .gt-proof__card:nth-child(n) { background: #1f1b18 !important; color: #ece4d3; box-shadow: 0 18px 40px -18px rgba(0,0,0,.55); }
+.article .gt-blue .gt-proof__card h3 { color: #fff6e6; }
+.gt-blue .gt-proof__no { color: #e59a3c; opacity: .35; }
+.gt-blue .gt-proof__card:nth-child(1) .gt-proof__stat b { color: #9a8f80; }
+.gt-blue .gt-proof__card:nth-child(2) .gt-proof__stat b { color: #e59a3c; }
+.gt-blue .gt-proof__card:nth-child(3) .gt-proof__stat b { color: #f6cf73; }
+.gt-blue .gt-proof__state.is-ready { background: #e59a3c; color: #121110; }
+.gt-blue .gt-proof__list { border-color: rgba(236,228,211,.2) !important; }
+.gt-blue .gt-proof__list li s[data-v="maybe"] { background: rgba(236,228,211,.18) !important; }
+.gt-blue .gt-proof__list li s[data-v="keep"] { background: #e59a3c; color: #121110; }
+.gt-blue .gt-tags > div { background: #1f1b18 !important; color: #ece4d3; box-shadow: 0 18px 40px -18px rgba(0,0,0,.55); }
+.gt-blue .gt-tags span { color: #b9ad98; }
+.gt-blue .gt-tags__keep b { color: #e59a3c; }
+.gt-blue .gt-tags__cut b { color: #e8664b; }
+.gt-blue .gt-tags b { font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; }
 </style>
 
 <script>
