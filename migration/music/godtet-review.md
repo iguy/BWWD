@@ -90,24 +90,23 @@ status: "new"
 </div>
 
 <h3>Tempo check</h3>
-<p>All 35 tracks still on the playlist, slowest to fastest (six shown, open the full list below), with key and energy from <a href="https://www.sortbytune.com/">Sort by Tune</a>, which I used to sequence the playlist by key. From "Hahahhahah" at 65 bpm to "Womens Choir" at 171, this is not background jazz.</p>
+<p>All 34 tracks still on the playlist, slowest to fastest (six shown, open the full list below), with key and energy from <a href="https://www.sortbytune.com/">Sort by Tune</a>, which I used to sequence the playlist by key. From "Hahahhahah" at 65 bpm to "Womens Choir" at 171, this is not background jazz.</p>
 <ul class="gt-bpm is-collapsed">
   <li class="is-pick" data-bpm="65" data-energy="17"><b>Hahahhahah</b><em>Godtet · Dm · 17% energy</em><span>65 bpm</span></li>
   <li data-bpm="69" data-energy="28"><b>Cantus (Live)</b><em>+SSO · B · 28% energy</em><span>69 bpm</span></li>
   <li data-bpm="71" data-energy="72"><b>Magnibro</b><em>Godtet · D♭ · 72% energy</em><span>71 bpm</span></li>
   <li data-bpm="73" data-energy="17"><b>Jani Bangs!</b><em>Godtet · Dm · 17% energy</em><span>73 bpm</span></li>
-  <li data-bpm="76" data-energy="8"><b>Mouth Harp</b><em>Suite · Cm · 8% energy</em><span>76 bpm</span></li>
   <li data-bpm="79" data-energy="75"><b>Christ Gat God</b><em>II · Fm · 75% energy</em><span>79 bpm</span></li>
   <li data-bpm="80" data-energy="10"><b>Dub Angels (Live)</b><em>+SSO · D♭m · 10% energy</em><span>80 bpm</span></li>
-  <li class="is-pick" data-bpm="82" data-energy="36"><b>Deluge</b><em>Godtet · D♭m · 36% energy</em><span>82 bpm</span></li>
-  <li data-bpm="85" data-energy="9"><b>Mens Choir</b><em>Suite · D · 9% energy</em><span>85 bpm</span></li>
+  <li data-bpm="82" data-energy="36"><b>Deluge</b><em>Godtet · D♭m · 36% energy</em><span>82 bpm</span></li>
+  <li class="is-pick" data-bpm="85" data-energy="9"><b>Mens Choir</b><em>Suite · D · 9% energy</em><span>85 bpm</span></li>
   <li data-bpm="86" data-energy="26"><b>New Sun (Live)</b><em>+SSO · C · 26% energy</em><span>86 bpm</span></li>
   <li data-bpm="87" data-energy="21"><b>Sun</b><em>III · C · 21% energy</em><span>87 bpm</span></li>
   <li data-bpm="88" data-energy="19"><b>Caribbean</b><em>Suite · G#m · 19% energy</em><span>88 bpm</span></li>
   <li data-bpm="89" data-energy="48"><b>Moon</b><em>III · D♭ · 48% energy</em><span>89 bpm</span></li>
   <li data-bpm="90" data-energy="61"><b>Neon</b><em>III · Bm · 61% energy</em><span>90 bpm</span></li>
-  <li class="is-pick" data-bpm="90" data-energy="63"><b>Intro</b><em>III · G · 63% energy</em><span>90 bpm</span></li>
-  <li data-bpm="92" data-energy="33"><b>Blown Bamboo Pipes</b><em>II · D♭m · 33% energy</em><span>92 bpm</span></li>
+  <li data-bpm="90" data-energy="63"><b>Intro</b><em>III · G · 63% energy</em><span>90 bpm</span></li>
+  <li class="is-pick" data-bpm="92" data-energy="33"><b>Blown Bamboo Pipes</b><em>II · D♭m · 33% energy</em><span>92 bpm</span></li>
   <li data-bpm="93" data-energy="39"><b>Enumerating</b><em>II · D♭ · 39% energy</em><span>93 bpm</span></li>
   <li data-bpm="93" data-energy="65"><b>Struck Bamboo Pipes</b><em>II · C · 65% energy</em><span>93 bpm</span></li>
   <li data-bpm="95" data-energy="23"><b>Hi</b><em>Godtet · A♭ · 23% energy</em><span>95 bpm</span></li>
@@ -128,11 +127,11 @@ status: "new"
   <li data-bpm="166" data-energy="86"><b>Hekkaz</b><em>Godtet · D♭ · 86% energy</em><span>166 bpm</span></li>
   <li class="is-pick" data-bpm="171" data-energy="17"><b>Womens Choir</b><em>Suite · Gm · 17% energy</em><span>171 bpm</span></li>
 </ul>
-<button type="button" class="gt-more" data-gt-more>Show all 35 tracks</button>
+<button type="button" class="gt-more" data-gt-more>Show all 34 tracks</button>
 
 
 <h2>Listening log</h2>
-<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>35</b><span>and counting</span></div>
+<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>34</b><span>and counting</span></div>
 <p>I'm giving every track a listen, then cutting down to my essentials. The ones I like but won't keep (marked Later) will go on a second playlist, picked by hand, not a full LP dump.</p>
 
 <ul class="gt-log">
@@ -149,6 +148,7 @@ status: "new"
   <li class="gt-log--cut"><span>Cut</span><b>Always Bright (Live)</b><i>4</i> An opening like Swan Lake, and the orchestra holds its own at 1:13. Then the switch at the two-minute mark, the same as Cantus. Beautiful, but it feels like a formula, and I lose interest. Four minutes in, I don't feel I should have to listen to the end.</li>
   <li class="gt-log--maybe"><span>Later</span><b>Neon</b><i>7.6</i> The intro already has my attention. I like this fuller sound for the band, a bit Stereolab. The breakdowns, slowing down and speeding up, are interesting, with a weird out-of-tune radio sound. At times they want to add every instrument to the track; it's like painting with percussion. Some of these sounds could be expanded on: less, with more of what was there.</li>
   <li class="gt-log--maybe"><span>Later</span><b>Deluge</b><i>6</i> There are good parts toward the end.</li>
+  <li class="gt-log--cut"><span>Cut</span><b>Mouth Harp</b><i>4</i> Not for me. I don't find room in this pace; it makes my nervous system nervous. But at 1:45 the men start singing, and that sound is amazing. They do like to put songs within songs.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Dub Horn</b><i>2.3</i> Too much of a spa vibe for me.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Stepper (Live)</b><i>3.4</i> Something about it sounds like it's from a 1970s episode of Charlie's Angels. That's not a bad thing, just not what I'm after.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Comedy</b><i>5</i> Like sitting in a bar while a band jams off to the side. No one is quite listening, not to the band and not to one another.</li>
@@ -283,7 +283,7 @@ status: "new"
   const bpm = document.querySelector('.gt-bpm');
   if (more && bpm) more.addEventListener('click', () => {
     const open = bpm.classList.toggle('is-collapsed') === false;
-    more.textContent = open ? 'Show fewer' : 'Show all 35 tracks';
+    more.textContent = open ? 'Show fewer' : 'Show all 34 tracks';
   });
   const map = document.querySelector('[data-gt-map]');
   if (!map) return;
