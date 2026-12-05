@@ -525,8 +525,8 @@ status: "new"
 .gt-who__vid video { position: absolute; inset: 0; opacity: 0; transition: opacity 1.6s ease; }
 .gt-who__vid video.is-on { opacity: 1; }
 .gt-how__walk { left: 0 !important; bottom: 0 !important; height: 62% !important; gap: 0 !important; display: flex !important; width: max-content; opacity: .55 !important; mix-blend-mode: multiply; filter: sepia(.6) saturate(1.4) hue-rotate(-20deg) contrast(1.2); animation: gtHowMarquee 70s linear infinite !important; }
-.gt-how__walk video { height: 100%; width: auto; margin-right: -2.5vw; filter: saturate(0) brightness(1.5) contrast(2.4) !important; }
-@keyframes gtHowMarquee { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+.gt-how__walk video { transform: scaleX(-1); height: 100%; width: auto; margin-right: -2.5vw; filter: saturate(0) brightness(1.5) contrast(2.4) !important; }
+@keyframes gtHowMarquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
 .hero--sleeve .gt-hero-walk { top: 0 !important; bottom: 0 !important; height: 100% !important; align-items: center !important; }
 .hero--sleeve .gt-hero-walk video { object-position: center !important; height: 100% !important; }
