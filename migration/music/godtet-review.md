@@ -209,6 +209,7 @@ status: "new"
 .gt-log li b { margin-right: .4rem; }
 .gt-log--cut b { text-decoration: line-through; text-decoration-thickness: 2px; }
 .gt-art { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; margin: 2.6rem 0; padding: 1.6rem; background: #ece4d3; }
+.gt-art img:first-child { transform: translateY(-10px); }
 .gt-art img { display: block; width: 100%; height: auto; aspect-ratio: 1; margin: 0 !important; border: 0 !important; border-radius: 11%; }
 .gt-threads { margin: 1rem 0 2rem; padding: 0; list-style: none; border-top: 3px solid #2a2622; }
 .gt-threads li { margin: 0; padding: .8rem 0 .8rem 1.6rem !important; border-bottom: 1px solid #c9bea8; position: relative; line-height: 1.5; }
