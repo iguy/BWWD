@@ -26,7 +26,7 @@ status: "new"
 <section class="gt-intro">
 <div class="gt-intro__text">
 <div class="gt-status"><span>Review in progress</span> Listening now · updated Sat 5 Dec 2026, 2 PM ET</div>
-<p class="gt-intro__lede">A Sydney band you can't file under one genre. I'm playing every GODTET album, scoring every track, and cutting it down to the ones that matter.</p>
+<p class="gt-intro__lede">A Sydney band you can't file under one genre. I'm playing every GODTET album, scoring every track, and cutting it down to what my ear wants to listen to.</p>
 <ul class="gt-facts">
   <li><span>Sound</span>Jazz, beats, dub, ambient, orchestral</li>
   <li><span>From</span>Sydney, Australia</li>
