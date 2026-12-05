@@ -23,21 +23,6 @@ wpId: 900001
 status: "new"
 ---
 
-<section class="gt-walkers" data-gt-band aria-label="Nine walk cycles of a 2011 sketch by Gary Crossey">
-<div class="gt-walkers__row">
-  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-01.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-01.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 01</span></div>
-  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-02.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-02.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 02</span></div>
-  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 03</span></div>
-  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-04.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-04.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 04</span></div>
-  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 05</span></div>
-  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 06</span></div>
-  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-07.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-07.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 07</span></div>
-  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 08</span></div>
-  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-09.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-09.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 09</span></div>
-</div>
-<p class="gt-walkers__credit">Nine walk cycles from one 2011 sketch. Drawing and character by <a href="/artwork/">Gary Crossey</a>.</p>
-</section>
-
 <section class="gt-intro">
 <div class="gt-intro__text">
 <div class="gt-status"><span>Live test</span> Still cutting · updated Sat 5 Dec 2026, 2:45 PM ET</div>
@@ -394,6 +379,10 @@ status: "new"
 </div>
 
 <style>
+.hero--sleeve .gt-hero-walk { position: absolute; z-index: 0; left: 0; right: 0; bottom: 0; height: 88%; display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); align-items: end; pointer-events: none; }
+.hero--sleeve .gt-hero-walk video { width: 100%; height: 100%; object-fit: contain; object-position: bottom; mix-blend-mode: multiply; filter: saturate(0) contrast(1.8) brightness(1.3); opacity: .32; }
+@media (max-width: 760px) { .hero--sleeve .gt-hero-walk { grid-template-columns: repeat(5, minmax(0,1fr)); } .hero--sleeve .gt-hero-walk video:nth-child(n+6) { display: none; } }
+
 .gt-walkers { margin-top: -3.4rem !important; padding-top: 0 !important; }
 .gt-walkers__row { padding: 0 !important; }
 .gt-walkers__one video, .gt-art__walk video, .gt-how__walk video, .gt-who__vid video { filter: saturate(0) contrast(1.8) brightness(1.3) !important; }
@@ -1039,6 +1028,13 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
   const bg = art.querySelector('.gt-art__bg'); bg ? bg.after(strip) : art.prepend(strip);
 })();
 
+
+(() => {
+  const hero = document.querySelector('.hero--sleeve'); if (!hero) return;
+  const w = document.createElement('div'); w.className = 'gt-hero-walk'; w.setAttribute('aria-hidden', 'true');
+  for (let n = 1; n <= 9; n++) { const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.poster = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.jpg'; v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('preload', 'metadata'); w.append(v); }
+  const bg = hero.querySelector('.gt-hero-bg'); bg ? bg.after(w) : hero.prepend(w);
+})();
 (() => {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const go = () => document.querySelectorAll('video').forEach((v) => { if (v.closest('.aw-card')) return; v.muted = true; v.loop = true; v.playsInline = true; const p = v.play(); if (p && p.catch) p.catch(() => {}); });
