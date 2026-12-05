@@ -447,7 +447,7 @@ status: "new"
 </section>
 
 <section class="gt-band gt-band--cool" data-gt-band>
-<div class="gt-band__bg" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-autumn-leaves-drawing-pan-godtet-review.mp4" poster="/media/music/godtet-review/gary-crossey-autumn-leaf-canopy-drawing-godtet-review.jpg" muted loop playsinline autoplay preload="metadata"></video></div>
+<div class="gt-band__bg" aria-hidden="true"><img src="/media/music/godtet-review/gary-crossey-autumn-leaf-canopy-drawing-godtet-review.jpg" alt="" loading="lazy"></div>
 <div class="gt-band__in">
 <h2>Where to listen to GODTET and read more</h2>
 <ul class="gt-links">
@@ -996,7 +996,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .gt-band__bg img, .gt-band__bg video { width: 100%; height: 100%; object-fit: cover; display: block; margin: 0 !important; border-radius: 0 !important; box-shadow: none !important; max-width: none !important; }
 .gt-band--warm .gt-band__bg img { transform-origin: 70% 100%; animation: gtLeafSway 9s ease-in-out infinite alternate; filter: saturate(1.15); }
 .gt-band--cool .gt-band__bg { opacity: .38; }
-.gt-band--cool .gt-band__bg video { filter: hue-rotate(-8deg) saturate(1.1); }
+.gt-band--cool .gt-band__bg { right: auto; left: 0; -webkit-mask-image: linear-gradient(270deg, transparent, #000 45%); mask-image: linear-gradient(270deg, transparent, #000 45%); }
 @keyframes gtLeafSway { from { transform: scale(1.06) rotate(-1.2deg); } to { transform: scale(1.1) rotate(1.2deg) translateX(-1.5%); } }
 @media (max-width: 760px) { .gt-band__bg { width: 100%; opacity: .25; } }
 .gt-lab { overflow: hidden; isolation: isolate; }
