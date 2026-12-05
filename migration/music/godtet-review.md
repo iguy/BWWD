@@ -25,15 +25,15 @@ status: "new"
 
 <section class="gt-walkers" data-gt-band aria-label="Nine walk cycles of a 2011 sketch by Gary Crossey">
 <div class="gt-walkers__row">
-  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-01.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-01.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 01</span></div>
-  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-02.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-02.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 02</span></div>
-  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-03.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-03.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 03</span></div>
-  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-04.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-04.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 04</span></div>
-  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-05.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-05.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 05</span></div>
-  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-06.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-06.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 06</span></div>
-  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-07.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-07.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 07</span></div>
-  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-08.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-08.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 08</span></div>
-  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-09.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-09.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 09</span></div>
+  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-01.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-01.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 01</span></div>
+  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-02.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-02.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 02</span></div>
+  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 03</span></div>
+  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-04.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-04.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 04</span></div>
+  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 05</span></div>
+  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 06</span></div>
+  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-07.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-07.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 07</span></div>
+  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 08</span></div>
+  <div class="gt-walkers__one"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-09.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-09.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 09</span></div>
 </div>
 <p class="gt-walkers__credit">Nine walk cycles from one 2011 sketch. Drawing and character by <a href="/artwork/">Gary Crossey</a>.</p>
 </section>
@@ -66,7 +66,7 @@ status: "new"
 <h2>Who GODTET are: Sydney's instrumental jazz band</h2>
 <p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
-<figure class="gt-who__img gt-who__vid"><video src="/media/walk-cycles/gary-crossey-walk-cycle-05.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-05.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Walk cycle of the cat-eared figure from Gary Crossey's 2011 sketch"></video><figcaption>Walk cycle from a 2011 sketch by <a href="/artwork/">Gary Crossey</a></figcaption></figure>
+<figure class="gt-who__img gt-who__vid"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Walk cycle of the cat-eared figure from Gary Crossey's 2011 sketch"></video><figcaption>Walk cycle from a 2011 sketch by <a href="/artwork/">Gary Crossey</a></figcaption></figure>
 </div>
 </section>
 
@@ -816,7 +816,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 (() => {
   const how = document.querySelector('.gt-how'); if (!how) return;
   const strip = document.createElement('div'); strip.className = 'gt-how__walk'; strip.setAttribute('aria-hidden', 'true');
-  [2, 7, 4].forEach((n) => { const v = document.createElement('video'); v.src = '/media/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = !matchMedia('(prefers-reduced-motion: reduce)').matches; v.setAttribute('preload', 'metadata'); strip.append(v); });
+  [2, 7, 4].forEach((n) => { const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = !matchMedia('(prefers-reduced-motion: reduce)').matches; v.setAttribute('preload', 'metadata'); strip.append(v); });
   how.prepend(strip);
 })();
 
@@ -1031,7 +1031,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
   const art = document.querySelector('.gt-art'); if (!art) return;
   const strip = document.createElement('div'); strip.className = 'gt-art__walk'; strip.setAttribute('aria-hidden', 'true');
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  [1, 3, 6, 8, 9, 2].forEach((n, i) => { const v = document.createElement('video'); v.src = '/media/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.poster = '/media/walk-cycles/gary-crossey-walk-cycle-0' + n + '.jpg'; v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = !still; v.setAttribute('preload', 'metadata'); v.addEventListener('loadedmetadata', () => { v.currentTime = (i * 0.7) % (v.duration || 5); }); strip.append(v); });
+  [1, 3, 6, 8, 9, 2].forEach((n, i) => { const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4'; v.poster = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.jpg'; v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = !still; v.setAttribute('preload', 'metadata'); v.addEventListener('loadedmetadata', () => { v.currentTime = (i * 0.7) % (v.duration || 5); }); strip.append(v); });
   const bg = art.querySelector('.gt-art__bg'); bg ? bg.after(strip) : art.prepend(strip);
 })();
 </script>
