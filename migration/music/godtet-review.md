@@ -590,7 +590,10 @@ status: "new"
 
 .hero--sleeve .gt-hero-bg { position: absolute; inset: -60px; z-index: 0; display: grid; grid-template-columns: 1fr 1fr; filter: blur(30px) saturate(.9); opacity: .5; pointer-events: none; }
 .hero--sleeve .gt-hero-bg span { background-size: cover; background-position: center; }
-.hero--sleeve .hero__inner { position: relative; z-index: 1; }
+.hero--sleeve .hero__inner { position: relative; z-index: auto; }
+.hero--sleeve .sleeve { position: relative; z-index: 1; }
+.hero--sleeve .gt-hero-walk { z-index: 2 !important; }
+.hero--sleeve .hero__text { position: relative; z-index: 3; }
 
 .gt-sofar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1.2rem 0 1.4rem; }
 .gt-sofar > div { padding: 1.1rem 1.2rem; border-radius: 18px; background: #ddd2bd; }
@@ -1036,7 +1039,6 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
   const bg = hero.querySelector('.gt-hero-bg'); bg ? bg.after(w) : hero.prepend(w);
 })();
 (() => {
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const go = () => document.querySelectorAll('video').forEach((v) => { if (v.closest('.aw-card')) return; v.muted = true; v.loop = true; v.playsInline = true; const p = v.play(); if (p && p.catch) p.catch(() => {}); });
   go(); setTimeout(go, 800); document.addEventListener('visibilitychange', go);
 })();
