@@ -322,11 +322,11 @@ status: "new"
 <h2>Where to listen to GODTET and read more</h2>
 <ul class="gt-links">
   <li><a href="https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9">GODTET on Spotify</a><span>Every album, single and live record</span></li>
-  <li><a href="https://godtet.bandcamp.com">GODTET on Bandcamp</a><span>buy the records and vinyl direct</span></li>
-  <li><a href="https://lasape.kudosrecords.co.uk/release/sape031/godtet-the-sydney-symphony-orchestra-feat-the-sydney-symphony-orchestra-novak-manojlovic">La Sape Records</a><span>the label, and the orchestra album's release page</span></li>
-  <li><a href="https://www.nts.live/artists/83763-godtet">GODTET on NTS Radio</a><span>the tracks DJs play most</span></li>
+  <li><a href="https://godtet.bandcamp.com">GODTET on Bandcamp</a><span>Buy the records and vinyl direct</span></li>
+  <li><a href="https://lasape.kudosrecords.co.uk/release/sape031/godtet-the-sydney-symphony-orchestra-feat-the-sydney-symphony-orchestra-novak-manojlovic">La Sape Records</a><span>The label, and the orchestra album's release page</span></li>
+  <li><a href="https://www.nts.live/artists/83763-godtet">GODTET on NTS Radio</a><span>The tracks DJs play most</span></li>
   <li><a href="https://www.pbsfm.org.au/news/godtet-sydney-symphony-orchestra">PBS FM Feature Album</a><span>GODTET + The Sydney Symphony Orchestra</span></li>
-  <li><a href="https://www.sortbytune.com/">Sort by Tune</a><span>how I sequenced the playlist by key</span></li>
+  <li><a href="https://www.sortbytune.com/">Sort by Tune</a><span>How I sequenced the playlist by key</span></li>
 </ul>
 </div>
 </section>
