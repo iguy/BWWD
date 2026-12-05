@@ -1072,9 +1072,38 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .gt-proof__go:hover { background: #1ed760; }
 .gt-proof__card:nth-child(2) .gt-proof__go { color: #0b0b0b !important; }
 .gt-art img { mix-blend-mode: normal !important; opacity: 1 !important; -webkit-mask-image: radial-gradient(closest-side, #000 70%, transparent 100%) !important; mask-image: radial-gradient(closest-side, #000 70%, transparent 100%) !important; }
+.gt-art { padding-bottom: 5.2rem !important; }
+.gt-parade { position: absolute; z-index: 0; inset: 0 0 4.2rem 0; overflow: hidden; pointer-events: none; mix-blend-mode: screen; }
+.gt-parade__row { position: absolute; left: 0; bottom: 0; height: 100%; display: flex; align-items: flex-end; width: max-content; animation: gtHowMarquee 140s linear infinite; }
+.gt-parade__one { position: relative; height: 92%; margin-right: 2vw; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+.gt-parade__one video { height: calc(100% - 1.4rem); width: auto; max-width: none !important; margin: 0 !important; border-radius: 0 !important; box-shadow: none !important; filter: saturate(0) contrast(2.6) brightness(1.6) invert(1) sepia(1) saturate(4) hue-rotate(-14deg) brightness(.75) !important; opacity: .7; }
+.gt-parade__one:nth-child(even) video { opacity: .5; }
+.gt-parade__one span { margin-top: .2rem; white-space: nowrap; font: 500 .68rem/1.2 "JetBrains Mono", ui-monospace, Menlo, monospace; color: #b9ad98; }
+.gt-parade__one span b { color: #e59a3c; font-weight: 700; }
+.gt-art__cap { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.6rem; padding: 1rem clamp(16px, 4vw, 48px) 1.2rem; font: 500 .82rem/1.4 "JetBrains Mono", ui-monospace, Menlo, monospace; color: #b9ad98; text-align: center; }
+.gt-art__cap b { color: #e59a3c; }
 </style>
 
 <script>
+(() => {
+  const art = document.querySelector('.gt-art'); if (!art) return;
+  const cut = [['Ensueño','6B',116],['Film','6A',141],['Take Off','5A',122],['The Fall Line','5A',112],['Moon','3B',89],['Godtet','4B',99],['Cantus','1B',69],['Struck Bamboo Pipes No.2','1A',106],['Deluge','12A',82],['Dub Angels','12A',74],['Arp','10A',120],['Neon','10A',105],['Mens Choir','10B',77]];
+  const go = () => {
+    const old = art.querySelector('.gt-art__walk'); if (old) old.remove();
+    const wrap = document.createElement('div'); wrap.className = 'gt-parade'; wrap.setAttribute('aria-hidden', 'true');
+    const row = document.createElement('div'); row.className = 'gt-parade__row';
+    [...cut, ...cut].forEach(([name, key, bpm], i) => {
+      const n = (i % 9) + 1; const f = document.createElement('div'); f.className = 'gt-parade__one';
+      const v = document.createElement('video'); v.src = '/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-0' + n + '.mp4?v=3'; v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = true; v.setAttribute('preload', 'metadata');
+      const r = Math.max(.55, Math.min(1.6, bpm / 105)); v.addEventListener('loadedmetadata', () => { v.playbackRate = r; v.currentTime = (i * .37) % (v.duration || 5); v.play().catch(() => {}); });
+      const t = document.createElement('span'); t.innerHTML = '<b>' + (i % 13 + 1) + '. ' + name + '</b> ' + key + ' · ' + bpm + ' bpm';
+      f.append(v, t); row.append(f);
+    });
+    wrap.append(row); art.prepend(wrap);
+    if (!art.querySelector('.gt-art__cap')) { const c = document.createElement('figcaption'); c.className = 'gt-art__cap'; c.innerHTML = '<span><b>Left:</b> everything, summer, as released.</span><span><b>Right:</b> the cut, winter, stripped back.</span><span>Walking between them: the 13 tracks I kept, in key order, each stepping at its own tempo.</span>'; art.append(c); }
+  };
+  setTimeout(go, 50);
+})();
 (() => {
   const cards = document.querySelectorAll('.gt-lab__bubble'); if (cards.length < 3) return;
   const bpmOf = (name) => { const li = [...document.querySelectorAll('.gt-keys li')].find((l) => l.querySelector('b') && l.querySelector('b').textContent.replace(' (Live)', '').trim() === name); return li ? +li.dataset.bpm : null; };
