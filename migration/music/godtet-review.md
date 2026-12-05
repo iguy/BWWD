@@ -6,7 +6,7 @@ oldUrl: "https://betterworldwithdesign.com/godtet-review/"
 oldPath: "/godtet-review/"
 pubDate: "2026-12-05"
 description: "GODTET is on my playlist right now: every album in release order, from the 2017 debut to the 2025 record with the Sydney Symphony Orchestra. Here's the listening map while I write the full review."
-cover: "./images/godtet-review/gary-crossey-summer-winter-forest-sun-pair-godtet-review.jpg"
+cover: "./images/godtet-review/gary-crossey-summer-winter-forest-sun-pair-cover-godtet-review.jpg"
 coverAlt: "Two forest photographs by Gary Crossey: summer sunrise bursting through a green canopy, and winter sun through foggy bare trees"
 categories: ["Music Discovery & Reviews"]
 tags: ["GODTET", "Godriguez", "Australian jazz", "Sydney Symphony Orchestra", "La Sape Records"]
@@ -18,7 +18,7 @@ status: "new"
 
 <p>GODTET is on my playlist right now. I've loaded every album in release order, from the self-titled debut in 2017 through <em>II</em>, <em>III</em>, <em>Suite</em> and this year's record with the Sydney Symphony Orchestra, and I'm working my way through before I write the full review. This band has sat on my to-do list since 2024. Time to listen properly.</p>
 
-<p align="center"><iframe loading="lazy" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1odRZmkTcqoTLkwRCKvhJd?utm_source=generator" width="100%" height="452" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="GODTET Review listening guide on Spotify"></iframe></p>
+<p align="center"><iframe loading="lazy" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1odRZmkTcqoTLkwRCKvhJd?utm_source=generator" width="100%" height="720" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="GODTET Review listening guide on Spotify"></iframe></p>
 
 <div class="gt-answer">
 <p class="gt-answer__q">What kind of music is GODTET?</p>
@@ -101,10 +101,7 @@ status: "new"
 
 
 <figure class="gt-art">
-  <div class="gt-art__pair">
-    <div class="gt-art__frame"><img src="./images/godtet-review/gary-crossey-summer-sunrise-through-forest-canopy-godtet-review.jpg" alt="Summer sunrise bursting through a green forest canopy, photographed by Gary Crossey" width="900" height="1600"/><span>12 Jul 2025</span></div>
-    <div class="gt-art__frame"><img src="./images/godtet-review/gary-crossey-winter-sun-through-foggy-bare-trees-godtet-review.jpg" alt="Winter sun through foggy bare trees, photographed by Gary Crossey" width="900" height="1600"/><span>9 Nov 2025</span></div>
-  </div>
+  <img src="./images/godtet-review/gary-crossey-summer-winter-forest-sun-pair-godtet-review.jpg" alt="Two forest photographs by Gary Crossey side by side: summer sun bursting through a green canopy on 12 July 2025, and winter sun through foggy bare trees on 9 November 2025" width="2400" height="1350"/>
   <figcaption>The artwork: two mornings in the woods, one in July and one in November. Photography by <a href="https://photography.betterworldwithdesign.com/">Gary Crossey</a>.</figcaption>
 </figure>
 
@@ -167,10 +164,7 @@ status: "new"
 .gt-bpm span { font-variant-numeric: tabular-nums; font-weight: 700; }
 
 .gt-art { margin: 2.6rem 0; }
-.gt-art__pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; padding: 1.4rem; background: #ece4d3; border: 4px solid #2a2622; }
-.gt-art__frame { position: relative; aspect-ratio: 7 / 11; overflow: hidden; border-radius: 22% / 14%; }
-.gt-art__frame img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; margin: 0 !important; border: 0 !important; }
-.gt-art__frame span { position: absolute; left: 50%; bottom: 5%; transform: translateX(-50%); padding: .25rem .8rem; border-radius: 999px; background: #f6f1e7; color: #2a2622; font-size: .78rem; font-weight: 600; white-space: nowrap; }
+.gt-art img { display: block; width: 100%; height: auto; margin: 0 !important; border: 4px solid #2a2622 !important; }
 .gt-art figcaption { margin-top: .7rem; font-size: .9rem; color: #5a534a; }
 .gt-threads { margin: 1rem 0 2rem; padding: 0; list-style: none; border-top: 3px solid #2a2622; }
 .gt-threads li { margin: 0; padding: .8rem 0 .8rem 1.6rem !important; border-bottom: 1px solid #c9bea8; position: relative; line-height: 1.5; }
