@@ -258,7 +258,7 @@ status: "new"
 .gt-n--family { color: #a9503d !important; }
 .gt-n--scene { color: #8a6a2c !important; }
 .gt-n--mine { color: #5a534a !important; font-style: italic; font-weight: 600; }
-.gt-map__field.dim .gt-n:not(.on) { opacity: .35; }
+
 .gt-map__info { border: 3px solid #2a2622; border-radius: 14px; padding: 1.1rem 1.2rem; background: #ece4d3; box-shadow: 0 6px 18px -6px rgba(42,38,34,.35); min-height: 11.5rem; }
 .gt-map__kicker { margin: 0; font-size: .7rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #a9503d; }
 .gt-map__name { margin: .3rem 0 .5rem; font-size: 1.7rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.05; }
@@ -272,8 +272,8 @@ status: "new"
 .gt-map__lines .e-family { stroke: #a9503d; stroke-width: 2.4; }
 .gt-map__lines .e-scene { stroke: #c79d4f; stroke-dasharray: 1 4; stroke-linecap: round; stroke-width: 2.4; }
 .gt-map__lines .e-mine { stroke: #5a534a; stroke-dasharray: 8 3 1 3; }
-.gt-map__field.dim .gt-map__lines line { opacity: .1; }
-.gt-map__field.dim .gt-map__lines line.on { opacity: 1; stroke-width: 3.2; }
+
+.gt-map__lines line.on { opacity: 1; stroke-width: 3.2; }
 .article .gt-map__nodes > li { z-index: 1; }
 .gt-map__links { list-style: none; margin: 0 0 1rem; padding: 0; font-size: .9rem; line-height: 1.4; }
 .article .gt-map__links li { margin: 0 0 .35rem; padding: 0 0 0 1.3rem !important; position: relative; }
