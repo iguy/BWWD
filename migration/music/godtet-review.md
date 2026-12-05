@@ -379,6 +379,9 @@ status: "new"
 </div>
 
 <style>
+.hero--sleeve .gt-hero-walk { top: 0 !important; bottom: 0 !important; height: 100% !important; align-items: center !important; }
+.hero--sleeve .gt-hero-walk video { object-position: center !important; height: 100% !important; }
+
 /* blend whole strips: a z-indexed wrapper is its own stacking context, so blending must happen on the wrapper */
 .hero--sleeve .gt-hero-walk, .gt-art__walk, .gt-how__walk { mix-blend-mode: multiply; }
 .hero--sleeve .gt-hero-walk video, .gt-art__walk video, .gt-how__walk video { mix-blend-mode: normal !important; }
