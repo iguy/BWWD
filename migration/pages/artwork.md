@@ -37,6 +37,51 @@ status: "new"
 <figcaption><b>Walking figure</b><span>Pen and ink sketch · sketchbook, March 2011 · animated as a walk cycle</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
 </figure>
 
+<figure class="aw-card">
+<video src="/media/walk-cycles/gary-crossey-walk-cycle-01.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-01.jpg" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<figcaption><b>Walk cycle 01</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
+</figure>
+
+<figure class="aw-card">
+<video src="/media/walk-cycles/gary-crossey-walk-cycle-02.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-02.jpg" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<figcaption><b>Walk cycle 02</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
+</figure>
+
+<figure class="aw-card">
+<video src="/media/walk-cycles/gary-crossey-walk-cycle-03.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-03.jpg" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<figcaption><b>Walk cycle 03</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
+</figure>
+
+<figure class="aw-card">
+<video src="/media/walk-cycles/gary-crossey-walk-cycle-04.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-04.jpg" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<figcaption><b>Walk cycle 04</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
+</figure>
+
+<figure class="aw-card">
+<video src="/media/walk-cycles/gary-crossey-walk-cycle-05.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-05.jpg" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<figcaption><b>Walk cycle 05</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
+</figure>
+
+<figure class="aw-card">
+<video src="/media/walk-cycles/gary-crossey-walk-cycle-06.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-06.jpg" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<figcaption><b>Walk cycle 06</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
+</figure>
+
+<figure class="aw-card">
+<video src="/media/walk-cycles/gary-crossey-walk-cycle-07.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-07.jpg" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<figcaption><b>Walk cycle 07</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
+</figure>
+
+<figure class="aw-card">
+<video src="/media/walk-cycles/gary-crossey-walk-cycle-08.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-08.jpg" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<figcaption><b>Walk cycle 08</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
+</figure>
+
+<figure class="aw-card">
+<video src="/media/walk-cycles/gary-crossey-walk-cycle-09.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-09.jpg" muted loop playsinline preload="none" onmouseenter="this.play()" onmouseleave="this.pause()"></video>
+<figcaption><b>Walk cycle 09</b><span>Animation from the 2011 walking figure sketch</span><span>Used on: <a href="/godtet-review/">How to Listen to GODTET</a></span></figcaption>
+</figure>
+
 </div>
 
 <p>Want to use something from here? <a href="/contact/">Ask me first</a>.</p>
@@ -44,6 +89,7 @@ status: "new"
 <style>
 .aw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.4rem; margin: 2rem 0; }
 .aw-card { margin: 0; }
+.aw-card video { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 14px; border: 8px solid #f6f1e7; box-shadow: 0 10px 24px -12px rgba(42,38,34,.5); }
 .aw-card img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 14px; border: 8px solid #f6f1e7 !important; box-shadow: 0 10px 24px -12px rgba(42,38,34,.5); margin: 0 !important; }
 .aw-card figcaption { margin-top: .7rem; font-size: .85rem; line-height: 1.4; }
 .aw-card figcaption b { display: block; font-size: 1rem; }

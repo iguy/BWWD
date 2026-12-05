@@ -23,6 +23,21 @@ wpId: 900001
 status: "new"
 ---
 
+<section class="gt-walkers" data-gt-band aria-label="Nine walk cycles of a 2011 sketch by Gary Crossey">
+<div class="gt-walkers__row">
+  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-01.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-01.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 01</span></div>
+  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-02.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-02.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 02</span></div>
+  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-03.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-03.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 03</span></div>
+  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-04.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-04.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 04</span></div>
+  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-05.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-05.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 05</span></div>
+  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-06.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-06.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 06</span></div>
+  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-07.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-07.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 07</span></div>
+  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-08.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-08.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 08</span></div>
+  <div class="gt-walkers__one"><video src="/media/walk-cycles/gary-crossey-walk-cycle-09.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-09.jpg" autoplay muted loop playsinline preload="metadata" aria-hidden="true"></video><span>Walk 09</span></div>
+</div>
+<p class="gt-walkers__credit">Nine walk cycles from one 2011 sketch. Drawing and character by <a href="/artwork/">Gary Crossey</a>.</p>
+</section>
+
 <section class="gt-intro">
 <div class="gt-intro__text">
 <div class="gt-status"><span>Live test</span> Still cutting · updated Sat 5 Dec 2026, 2:45 PM ET</div>
@@ -51,22 +66,7 @@ status: "new"
 <h2>Who GODTET are: Sydney's instrumental jazz band</h2>
 <p>GODTET is an instrumental band from Sydney led by producer and guitarist <a href="https://open.spotify.com/artist/384hxp3UsELcbzAj508jzL">Dave Rodriguez (Godriguez)</a>. Their music sits between jazz, beats, dub and ambient, and since 2025 orchestral music too. The band is Rodriguez (<a href="https://godriguezgodriguez.bandcamp.com/">Godriguez on Bandcamp</a>) with percussionist Dom Kirk, bassist Jan Bangma (also of <a href="https://en.wikipedia.org/wiki/Boy_%26_Bear">Boy &amp; Bear</a>), drummer Tully Ryan (plays with <a href="https://en.wikipedia.org/wiki/Ngaiire">Ngaiire</a> and Harvey Sutherland) and pianist Andrew Bruce (Ngaiire, Broken Mountain), and every live set is different.</p>
 </div>
-<figure class="gt-who__img gt-walk">
-<svg class="gt-walk__svg" viewBox="0 0 400 500" role="img" aria-label="Animated walk cycle of the cat-eared figure from Gary Crossey's 2011 sketch, walking across the page">
-  <path d="M0 419 L400 419" stroke="#2a2622" stroke-width="1.5" opacity=".25"/>
-  <g class="gt-walk__mover">
-    <g class="gt-walk__body">
-      <g class="gt-walk__leg gt-walk__leg--back"><path d="M0 0 L0 62" /><g class="gt-walk__shin"><path d="M0 62 L0 118"/><path class="foot" d="M-4 118 L18 118"/></g></g>
-      <g class="gt-walk__arm gt-walk__arm--back"><path d="M2 -118 L-2 -50"/></g>
-      <path class="gt-walk__torso" d="M-6 6 C-10 -40 -4 -90 4 -122 L12 -122 C10 -90 8 -40 8 6 Z"/>
-      <g class="gt-walk__head"><ellipse cx="14" cy="-150" rx="15" ry="20"/><path d="M2 -164 L4 -186 L13 -168 Z M18 -168 L28 -184 L27 -162 Z"/><path d="M10 -134 L8 -122 L16 -122 Z"/></g>
-      <g class="gt-walk__leg gt-walk__leg--front"><path d="M0 0 L0 62"/><g class="gt-walk__shin"><path d="M0 62 L0 118"/><path class="foot" d="M-4 118 L18 118"/></g></g>
-      <g class="gt-walk__arm gt-walk__arm--front"><path d="M4 -118 L2 -48"/></g>
-    </g>
-  </g>
-</svg>
-<figcaption>Walk cycle from a 2011 sketch by <a href="/artwork/">Gary Crossey</a></figcaption>
-</figure>
+<figure class="gt-who__img gt-who__vid"><video src="/media/walk-cycles/gary-crossey-walk-cycle-05.mp4" poster="/media/walk-cycles/gary-crossey-walk-cycle-05.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Walk cycle of the cat-eared figure from Gary Crossey's 2011 sketch"></video><figcaption>Walk cycle from a 2011 sketch by <a href="/artwork/">Gary Crossey</a></figcaption></figure>
 </div>
 </section>
 
@@ -391,6 +391,20 @@ status: "new"
 </div>
 
 <style>
+.gt-walkers { padding: clamp(1.6rem, 4vw, 2.6rem) 0 1.2rem; background: #ece4d3; overflow: hidden; border-bottom: 1px solid #cfc4ad; }
+.gt-walkers__row { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); align-items: end; gap: 0; padding: 0 clamp(8px, 2vw, 24px); }
+.gt-walkers__one { position: relative; transition: transform .5s cubic-bezier(.2,.9,.2,1.1); }
+.gt-walkers__one video { display: block; width: 100%; height: auto; aspect-ratio: 320 / 436; object-fit: cover; mix-blend-mode: multiply; filter: saturate(0) contrast(1.25) brightness(1.08); }
+.gt-walkers__one span { position: absolute; left: 50%; bottom: -1.2rem; transform: translateX(-50%); font-size: .6rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #a9503d; opacity: 0; transition: opacity .3s; white-space: nowrap; }
+.gt-walkers__one:hover { transform: translateY(-10px) scale(1.08); z-index: 2; }
+.gt-walkers__one:hover span { opacity: 1; }
+.gt-walkers__credit { margin: 1.6rem 0 0; padding: 0 clamp(16px, 4vw, 48px); font-size: .74rem; color: #5a534a; }
+@media (max-width: 760px) { .gt-walkers__row { grid-template-columns: repeat(5, minmax(0,1fr)); } .gt-walkers__one:nth-child(n+6) { display: none; } }
+.gt-who__vid { position: relative; background: #ece4d3; }
+.gt-who__vid video { display: block; width: 100%; height: 100%; object-fit: cover; mix-blend-mode: multiply; filter: saturate(0) contrast(1.25) brightness(1.08); }
+.gt-who__vid figcaption { position: absolute; left: 12px; bottom: 10px; font-size: .66rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #5a534a; background: rgba(246,241,231,.85); padding: .2rem .5rem; border-radius: 999px; }
+@media (prefers-reduced-motion: reduce) { .gt-walkers__one video, .gt-who__vid video { animation: none; } }
+
 [data-gt-band], .gt-art { margin-top: 0 !important; margin-bottom: 0 !important; }
 
 .gt-walk { position: relative; }
@@ -758,6 +772,8 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 </style>
 
 <script>
+(() => { if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('.gt-walkers video, .gt-who__vid video').forEach((v) => { v.removeAttribute('autoplay'); v.pause(); }); })();
+
 (() => {
   const lab = document.querySelector('.gt-lab'); const imgs = document.querySelectorAll('.gt-art img'); if (!lab) return;
   const bg = document.createElement('div'); bg.className = 'gt-lab__bg'; bg.setAttribute('aria-hidden', 'true');
