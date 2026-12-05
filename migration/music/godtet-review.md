@@ -394,6 +394,19 @@ status: "new"
 </div>
 
 <style>
+.gt-sbt { max-width: none !important; display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 1fr); gap: 0; padding: 0 !important; overflow: hidden; margin-bottom: 1rem !important; }
+.gt-sbt p { margin: 0 !important; padding: 1.6rem 1.8rem; max-width: 36rem; }
+.gt-sbt__go { display: flex !important; align-items: center; justify-content: center; text-align: center; padding: 1.6rem !important; border-radius: 0 !important; font-size: 1.05rem !important; letter-spacing: .04em; transition: background .2s; }
+.gt-sbt__go:hover { background: #e3b765 !important; }
+.gt-tracks { margin: 0 0 3rem !important; }
+.gt-tracks summary { display: flex !important; justify-content: space-between; width: 100%; box-sizing: border-box; padding: 1rem 1.4rem !important; border-radius: 16px !important; font-size: .82rem !important; }
+.gt-tracks summary::after { content: "+"; font-size: 1.1rem; }
+.gt-tracks[open] summary::after { content: "–"; }
+@media (max-width: 760px) { .gt-sbt { grid-template-columns: 1fr; } }
+.gt-lab { margin: 0 !important; }
+.gt-keyband { padding-bottom: clamp(1rem, 3vw, 2rem) !important; }
+.gt-keyband .gt-wheel { margin-bottom: 1.6rem !important; }
+
 .gt-art__walk { position: absolute; z-index: 0; left: 0; right: 0; bottom: 0; height: 92%; display: flex; justify-content: space-around; align-items: flex-end; pointer-events: none; }
 .gt-art__walk video { height: 100%; width: auto; mix-blend-mode: multiply; filter: saturate(0) contrast(1.6) brightness(1.15); opacity: .38; }
 .gt-art__walk video:nth-child(even) { height: 78%; opacity: .26; }
