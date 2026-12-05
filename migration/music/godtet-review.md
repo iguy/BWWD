@@ -306,7 +306,7 @@ status: "new"
 <div class="gt-lab__bubbles">
   <div class="gt-lab__bubble"><div class="gt-lab__fig" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-03.jpg?v=3" muted loop playsinline autoplay preload="metadata"></video></div><h3>Every song has a key</h3><p>Think of a key as a song's home colour. Songs in the same key, or a key next door, get along. DJs gave every key a number and a letter, 1A to 12B, and laid them out round a wheel like a clock. It's called the Camelot wheel.</p><p class="gt-lab__more">More: <a href="https://mixedinkey.com/camelot-wheel/">the Camelot wheel, explained by Mixed In Key</a></p></div>
   <div class="gt-lab__bubble"><div class="gt-lab__fig" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.jpg?v=3" muted loop playsinline autoplay preload="metadata"></video></div><h3>How to read the Camelot wheel</h3><p>The big outside ring is the brighter, major keys (B). The small inside ring is the moodier, minor keys (A). Each dot on the wheel above is one GODTET track. Played as released, Arp (10A) starts us off. In my key arrangement it's Cantus (1B), right at the top.</p></div>
-  <div class="gt-lab__bubble"><div class="gt-lab__fig gt-lab__fig--pair" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.jpg?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-08.jpg?v=3" muted loop playsinline autoplay preload="metadata"></video></div><h3>Which key changes work, and which clash</h3><p>Stay on the same number. Step one number round the clock. Or hop straight in or out between the rings. Moon (3B) into Hi (4B): friends. Hi (4B) into Mens Choir (10B): right across the wheel, and they clash.</p></div>
+  <div class="gt-lab__bubble"><div class="gt-lab__fig gt-lab__fig--pair" aria-hidden="true"><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.jpg?v=3" muted loop playsinline autoplay preload="metadata"></video><video src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.mp4?v=3" poster="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-06.jpg?v=3" muted loop playsinline autoplay preload="metadata"></video></div><h3>Which key changes work, and which clash</h3><p>Stay on the same number. Step one number round the clock. Or hop straight in or out between the rings. Moon (3B) into Hi (4B): friends. Hi (4B) into Mens Choir (10B): right across the wheel, and they clash.</p></div>
 </div>
 </div>
 </section>
@@ -1018,9 +1018,44 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .gt-lab__walk { position: absolute; z-index: 0; left: 0; bottom: 0; height: 38%; display: flex; width: max-content; mix-blend-mode: screen; opacity: .18; pointer-events: none; animation: gtHowMarquee 90s linear infinite; }
 .gt-lab__walk video { height: 100%; width: auto; margin: 0 -2vw 0 0 !important; max-width: none !important; border-radius: 0 !important; box-shadow: none !important; filter: saturate(0) contrast(2.6) brightness(1.6) invert(1) sepia(1) saturate(3) hue-rotate(-14deg) brightness(.8) !important; }
 .gt-lab__in { z-index: 1; }
+.gt-lab__tag { margin: -.4rem 0 .9rem !important; font-size: .78rem !important; color: #b9ad98; font-family: "JetBrains Mono", ui-monospace, Menlo, monospace; }
+.gt-lab__tag b { color: #e59a3c; }
+.gt-lab__mix { display: flex; flex-wrap: wrap; gap: .4rem; margin: -.4rem 0 .9rem; }
+.gt-lab__mix button { font: 700 .72rem/1 "JetBrains Mono", ui-monospace, Menlo, monospace; padding: .45rem .65rem; border-radius: 999px; border: 1px solid rgba(236,228,211,.25); background: transparent; color: #ece4d3; cursor: pointer; }
+.gt-lab__mix button.is-on { background: #e59a3c; border-color: #e59a3c; color: #121110; }
+.gt-lab__mix button[data-m="clash"].is-on { background: #a9503d; border-color: #a9503d; color: #fff6e6; }
+.gt-lab__fig--pair video { transition: transform .6s ease, opacity .6s ease; }
+.gt-lab .gt-lab__bubble .gt-lab__fig[data-mode="clash"] video:nth-child(2) { transform: scaleX(-1) translateX(-30px) !important; }
+.gt-lab .gt-lab__bubble .gt-lab__fig[data-mode="clash"] video:nth-child(1) { transform: translateX(-30px) !important; }
+.gt-lab .gt-lab__bubble:nth-child(3) .gt-lab__fig[data-mode="clash"] { background: radial-gradient(ellipse at 30% 100%, rgba(169,80,61,.55), transparent 60%), radial-gradient(ellipse at 75% 100%, rgba(125,142,153,.5), transparent 60%), #121110 !important; }
 </style>
 
 <script>
+(() => {
+  const cards = document.querySelectorAll('.gt-lab__bubble'); if (cards.length < 3) return;
+  const bpmOf = (name) => { const li = [...document.querySelectorAll('.gt-keys li')].find((l) => l.querySelector('b') && l.querySelector('b').textContent.replace(' (Live)', '').trim() === name); return li ? +li.dataset.bpm : null; };
+  const rate = (bpm) => Math.max(.5, Math.min(1.7, bpm / 110));
+  const tag = (card, html) => { const t = document.createElement('p'); t.className = 'gt-lab__tag'; t.innerHTML = html; card.querySelector('.gt-lab__fig').after(t); return t; };
+  // card 1: the walker steps at Arp's tempo
+  const v1 = cards[0].querySelector('video'); const b1 = bpmOf('Arp') || 120; const set1 = () => { v1.playbackRate = rate(b1); }; v1.addEventListener('play', set1); set1();
+  tag(cards[0], '<b>Arp</b> · 10A · ' + b1 + ' bpm. One track, one walk: the stride is the tempo.');
+  // card 2: tap any key pill and the walker takes that track's tempo
+  const v2 = cards[1].querySelector('video'); const t2 = tag(cards[1], 'Tap a key pill on this page and the walker picks up that track\'s tempo.');
+  document.addEventListener('click', (e) => { const pill = e.target.closest('.gt-pill[data-n]'); if (!pill) return; const bpm = bpmOf(pill.dataset.n); if (!bpm) return; v2.playbackRate = rate(bpm); t2.innerHTML = '<b>' + pill.dataset.n + '</b> · ' + pill.textContent + ' · ' + bpm + ' bpm. Same walker, new tempo.'; });
+  // card 3: friends walk in step, clashing keys pull apart
+  const fig3 = cards[2].querySelector('.gt-lab__fig'); const [a, b] = fig3.querySelectorAll('video'); if (!a || !b) return;
+  const src6 = a.getAttribute('src'), src8 = src6.replace('cycle-06', 'cycle-08');
+  const ctr = document.createElement('div'); ctr.className = 'gt-lab__mix';
+  ctr.innerHTML = '<button type="button" data-m="friends" class="is-on">Moon 3B → Hi 4B: in step</button><button type="button" data-m="clash">Hi 4B → Mens Choir 10B: clash</button>';
+  fig3.after(ctr);
+  const mode = (m) => {
+    ctr.querySelectorAll('button').forEach((x) => x.classList.toggle('is-on', x.dataset.m === m)); fig3.dataset.mode = m;
+    if (m === 'friends') { if (b.getAttribute('src') !== src6) b.setAttribute('src', src6); b.playbackRate = a.playbackRate = rate(bpmOf('Moon') || 89); const sync = () => { b.currentTime = a.currentTime; b.play().catch(() => {}); }; b.readyState > 0 ? sync() : b.addEventListener('loadedmetadata', sync, { once: true }); }
+    else { b.setAttribute('src', src8); b.addEventListener('loadedmetadata', () => { b.playbackRate = rate(bpmOf('Mens Choir') || 77) * 1.6; b.play().catch(() => {}); }, { once: true }); a.playbackRate = rate(bpmOf('Hi') || 110); }
+  };
+  ctr.addEventListener('click', (e) => { const x = e.target.closest('button[data-m]'); if (x) mode(x.dataset.m); });
+  setTimeout(() => mode('friends'), 900);
+})();
 (() => { const meta = document.querySelector('.hero .meta, header .meta'); const art = document.querySelector('.article'); if (!meta || !art) return;
   const words = (art.innerText || '').split(/\s+/).filter(Boolean).length; const min = Math.max(1, Math.round(words / 230));
   const sep = document.createElement('b'); const sp = document.createElement('span'); sp.className = 'gt-session'; sp.textContent = min + ' min read · 42 tracks tested';
