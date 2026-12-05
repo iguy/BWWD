@@ -90,9 +90,9 @@ status: "new"
 </div>
 
 <h3>Tempo check</h3>
-<p>All 42 tracks on the playlist, slowest to fastest, with key and energy from <a href="https://www.sortbytune.com/">Sort by Tune</a>, which I used to sequence the playlist by key. From "Hahahhahah" at 65 bpm to "Womens Choir" at 171, this is not background jazz.</p>
-<ul class="gt-bpm">
-  <li data-bpm="65" data-energy="17"><b>Hahahhahah</b><em>Godtet · Dm · 17% energy</em><span>65 bpm</span></li>
+<p>All 42 tracks on the playlist, slowest to fastest (six shown, open the full list below), with key and energy from <a href="https://www.sortbytune.com/">Sort by Tune</a>, which I used to sequence the playlist by key. From "Hahahhahah" at 65 bpm to "Womens Choir" at 171, this is not background jazz.</p>
+<ul class="gt-bpm is-collapsed">
+  <li class="is-pick" data-bpm="65" data-energy="17"><b>Hahahhahah</b><em>Godtet · Dm · 17% energy</em><span>65 bpm</span></li>
   <li data-bpm="69" data-energy="28"><b>Cantus (Live)</b><em>+SSO · B · 28% energy</em><span>69 bpm</span></li>
   <li data-bpm="71" data-energy="72"><b>Magnibro</b><em>Godtet · D♭ · 72% energy</em><span>71 bpm</span></li>
   <li data-bpm="73" data-energy="17"><b>Jani Bangs!</b><em>Godtet · Dm · 17% energy</em><span>73 bpm</span></li>
@@ -100,7 +100,7 @@ status: "new"
   <li data-bpm="79" data-energy="75"><b>Christ Gat God</b><em>II · Fm · 75% energy</em><span>79 bpm</span></li>
   <li data-bpm="80" data-energy="45"><b>Comedy</b><em>Godtet · A♭m · 45% energy</em><span>80 bpm</span></li>
   <li data-bpm="80" data-energy="10"><b>Dub Angels (Live)</b><em>+SSO · D♭m · 10% energy</em><span>80 bpm</span></li>
-  <li data-bpm="82" data-energy="36"><b>Deluge</b><em>Godtet · D♭m · 36% energy</em><span>82 bpm</span></li>
+  <li class="is-pick" data-bpm="82" data-energy="36"><b>Deluge</b><em>Godtet · D♭m · 36% energy</em><span>82 bpm</span></li>
   <li data-bpm="83" data-energy="35"><b>Always Bright (Live)</b><em>+SSO · B♭m · 35% energy</em><span>83 bpm</span></li>
   <li data-bpm="85" data-energy="9"><b>Mens Choir</b><em>Suite · D · 9% energy</em><span>85 bpm</span></li>
   <li data-bpm="86" data-energy="26"><b>New Sun (Live)</b><em>+SSO · C · 26% energy</em><span>86 bpm</span></li>
@@ -108,7 +108,7 @@ status: "new"
   <li data-bpm="88" data-energy="19"><b>Caribbean</b><em>Suite · G#m · 19% energy</em><span>88 bpm</span></li>
   <li data-bpm="89" data-energy="48"><b>Moon</b><em>III · D♭ · 48% energy</em><span>89 bpm</span></li>
   <li data-bpm="90" data-energy="50"><b>Cactus Dance</b><em>III · D♭ · 50% energy</em><span>90 bpm</span></li>
-  <li data-bpm="90" data-energy="61"><b>Neon</b><em>III · Bm · 61% energy</em><span>90 bpm</span></li>
+  <li class="is-pick" data-bpm="90" data-energy="61"><b>Neon</b><em>III · Bm · 61% energy</em><span>90 bpm</span></li>
   <li data-bpm="90" data-energy="63"><b>Intro</b><em>III · G · 63% energy</em><span>90 bpm</span></li>
   <li data-bpm="92" data-energy="33"><b>Blown Bamboo Pipes</b><em>II · D♭m · 33% energy</em><span>92 bpm</span></li>
   <li data-bpm="93" data-energy="39"><b>Enumerating</b><em>II · D♭ · 39% energy</em><span>93 bpm</span></li>
@@ -116,7 +116,7 @@ status: "new"
   <li data-bpm="95" data-energy="23"><b>Hi</b><em>Godtet · A♭ · 23% energy</em><span>95 bpm</span></li>
   <li data-bpm="99" data-energy="56"><b>Godtet</b><em>Godtet · A♭ · 56% energy</em><span>99 bpm</span></li>
   <li data-bpm="105" data-energy="66"><b>Oubladi</b><em>II · E♭ · 66% energy</em><span>105 bpm</span></li>
-  <li data-bpm="106" data-energy="31"><b>Struck Bamboo Pipes No.2</b><em>Suite · A♭m · 31% energy</em><span>106 bpm</span></li>
+  <li class="is-pick" data-bpm="106" data-energy="31"><b>Struck Bamboo Pipes No.2</b><em>Suite · A♭m · 31% energy</em><span>106 bpm</span></li>
   <li data-bpm="112" data-energy="46"><b>The Fall Line (Live)</b><em>+SSO · Cm · 46% energy</em><span>112 bpm</span></li>
   <li data-bpm="115" data-energy="67"><b>Max Lush</b><em>II · Dm · 67% energy</em><span>115 bpm</span></li>
   <li data-bpm="116" data-energy="24"><b>Love Story</b><em>III · Am · 24% energy</em><span>116 bpm</span></li>
@@ -124,7 +124,7 @@ status: "new"
   <li data-bpm="117" data-energy="44"><b>Morocco</b><em>Suite · Am · 44% energy</em><span>117 bpm</span></li>
   <li data-bpm="118" data-energy="6"><b>Bliss Angels (Live)</b><em>+SSO · B♭m · 6% energy</em><span>118 bpm</span></li>
   <li data-bpm="120" data-energy="52"><b>Arp</b><em>Godtet · Bm · 52% energy</em><span>120 bpm</span></li>
-  <li data-bpm="120" data-energy="73"><b>Zawinul</b><em>II · Bm · 73% energy</em><span>120 bpm</span></li>
+  <li class="is-pick" data-bpm="120" data-energy="73"><b>Zawinul</b><em>II · Bm · 73% energy</em><span>120 bpm</span></li>
   <li data-bpm="122" data-energy="75"><b>Take Off</b><em>Godtet · Cm · 75% energy</em><span>122 bpm</span></li>
   <li data-bpm="128" data-energy="40"><b>Alice</b><em>II · G#m · 40% energy</em><span>128 bpm</span></li>
   <li data-bpm="129" data-energy="47"><b>Doof</b><em>III · F · 47% energy</em><span>129 bpm</span></li>
@@ -133,8 +133,9 @@ status: "new"
   <li data-bpm="150" data-energy="67"><b>Magnibro</b><em>II · D♭ · 67% energy</em><span>150 bpm</span></li>
   <li data-bpm="161" data-energy="57"><b>Stepper (Live)</b><em>+SSO · Bm · 57% energy</em><span>161 bpm</span></li>
   <li data-bpm="166" data-energy="86"><b>Hekkaz</b><em>Godtet · D♭ · 86% energy</em><span>166 bpm</span></li>
-  <li data-bpm="171" data-energy="17"><b>Womens Choir</b><em>Suite · Gm · 17% energy</em><span>171 bpm</span></li>
+  <li class="is-pick" data-bpm="171" data-energy="17"><b>Womens Choir</b><em>Suite · Gm · 17% energy</em><span>171 bpm</span></li>
 </ul>
+<button type="button" class="gt-more" data-gt-more>Show all 42 tracks</button>
 
 
 <h2>Listening log</h2>
@@ -215,6 +216,9 @@ status: "new"
 .gt-bpm li { padding: .45rem .7rem !important; }
 .gt-bpm i { position: absolute; inset: 0 auto 0 0; background: #c79d4f; opacity: .55; }
 .gt-bpm b, .gt-bpm span { position: relative; }
+.gt-bpm.is-collapsed li:not(.is-pick) { display: none; }
+.gt-more { display: block; margin: -1.6rem 0 2.4rem; padding: .6rem 1rem; border: 3px solid #2a2622; background: #ece4d3; color: #2a2622; font: inherit; font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; }
+.gt-more:hover { background: #2a2622; color: #ece4d3; }
 .gt-bpm span { font-variant-numeric: tabular-nums; font-weight: 700; }
 .gt-bpm em { position: relative; margin-left: auto; margin-right: 1rem; font-style: normal; font-size: .78rem; font-weight: 600; letter-spacing: .02em; color: #5a534a; }
 
@@ -251,6 +255,12 @@ status: "new"
     const bar = document.createElement('i');
     bar.style.width = (Number(li.dataset.bpm) / 180 * 100) + '%';
     li.prepend(bar);
+  });
+  const more = document.querySelector('[data-gt-more]');
+  const bpm = document.querySelector('.gt-bpm');
+  if (more && bpm) more.addEventListener('click', () => {
+    const open = bpm.classList.toggle('is-collapsed') === false;
+    more.textContent = open ? 'Show fewer' : 'Show all 42 tracks';
   });
   const map = document.querySelector('[data-gt-map]');
   if (!map) return;
