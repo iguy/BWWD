@@ -67,6 +67,8 @@ status: "new"
 </div>
 </section>
 
+<section class="gt-test" data-gt-band>
+<div class="gt-test__in">
 <h2>The best way to listen to GODTET: the test</h2>
 <p>This post is about proving a method. Can tools help me find the best way to listen to a band I don't know, and work out why I like what I like, and why I don't like what I don't? I'm not guessing. Three playlists, measured the same way, and my ears get the final say.</p>
 <ol class="gt-steps">
@@ -80,6 +82,8 @@ status: "new"
   <div><span>Best key path</span><b>39/41</b><em>smooth key changes</em></div>
   <p>Played as released, only 22% of GODTET's track changes sit well together by key. Sorted by key, it's 95%. The albums are built to be played on their own, not as one long set, and that's what I'm testing.</p>
 </div>
+</div>
+</section>
 <section class="gt-charts" data-gt-band data-gt-charts>
 <div class="gt-charts__in">
 <h2>GODTET listening test results: key, tempo and energy compared</h2>
@@ -1028,6 +1032,22 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .gt-lab .gt-lab__bubble .gt-lab__fig[data-mode="clash"] video:nth-child(2) { transform: scaleX(-1) translateX(-30px) !important; }
 .gt-lab .gt-lab__bubble .gt-lab__fig[data-mode="clash"] video:nth-child(1) { transform: translateX(-30px) !important; }
 .gt-lab .gt-lab__bubble:nth-child(3) .gt-lab__fig[data-mode="clash"] { background: radial-gradient(ellipse at 30% 100%, rgba(169,80,61,.55), transparent 60%), radial-gradient(ellipse at 75% 100%, rgba(125,142,153,.5), transparent 60%), #121110 !important; }
+.gt-test { margin: 0 !important; padding: clamp(3rem, 6vw, 4.5rem) 0; box-sizing: border-box; color: #ece4d3; background: radial-gradient(ellipse at 10% 0%, rgba(229,154,60,.16), transparent 50%), radial-gradient(ellipse at 95% 100%, rgba(125,142,153,.18), transparent 55%), #121110; }
+.gt-test__in { max-width: 1180px; margin: 0 auto; padding-inline: clamp(16px, 3vw, 32px); box-sizing: border-box; }
+.article .gt-test h2 { color: #fff6e6; margin-top: 0; }
+.gt-test h2::before { background: #e59a3c !important; color: #121110 !important; }
+.gt-test__in > p { max-width: 36rem; color: #ece4d3; }
+.article .gt-test .gt-steps > li { background: #1f1b18; color: #ece4d3; border: 1px solid rgba(236,228,211,.08); }
+.article .gt-test .gt-steps > li::before { background: #e59a3c !important; color: #121110 !important; }
+.article .gt-test .gt-steps > li:nth-child(2)::before { background: #7d8e99 !important; }
+.article .gt-test .gt-steps > li:nth-child(3)::before { background: #a9503d !important; color: #fff6e6 !important; }
+.gt-test .gt-steps b { color: #fff6e6; }
+.gt-test .gt-verdict { margin-bottom: 0; background: linear-gradient(100deg, rgba(229,154,60,.22), rgba(125,142,153,.22)), #1f1b18; border: 1px solid rgba(236,228,211,.1); }
+.gt-test .gt-verdict span, .gt-test .gt-verdict em { color: #b9ad98; }
+.gt-test .gt-verdict div:nth-child(1) b { color: #9a8f80; }
+.gt-test .gt-verdict div:nth-child(2) b { color: #e59a3c; }
+.gt-test .gt-verdict div:nth-child(3) b { color: #f6cf73; }
+.gt-test .gt-verdict p { color: #ece4d3; }
 </style>
 
 <script>
