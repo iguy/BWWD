@@ -5,11 +5,20 @@ slug: "godtet-review"
 oldUrl: "https://betterworldwithdesign.com/godtet-review/"
 oldPath: "/godtet-review/"
 pubDate: "2026-12-05"
+updated: "2026-12-05"
 description: "GODTET is on my playlist right now: every album, from the 2017 debut to the 2025 record with the Sydney Symphony Orchestra, sequenced as a Spotify Mix. Here's the listening map while I write the full review."
 cover: "./images/godtet-review/gary-crossey-summer-winter-forest-sun-pair-cover-godtet-review.jpg"
 coverAlt: "Two forest suns side by side: a summer sunburst through green leaves and a winter sun through foggy bare trees. Photography by Gary Crossey"
 categories: ["Music Discovery & Reviews"]
-tags: ["GODTET", "Godriguez", "Australian jazz", "Sydney Symphony Orchestra", "La Sape Records"]
+tags: ["GODTET", "Godriguez", "Dave Rodriguez", "Australian jazz", "Sydney jazz", "Sydney Symphony Orchestra", "La Sape Records", "Spotify playlist"]
+band: "GODTET"
+bandFrom: "Sydney, Australia"
+bandGenres: ["Jazz", "Nu jazz", "Instrumental hip hop", "Dub", "Ambient", "Orchestral"]
+bandMembers: ["Dave Rodriguez (Godriguez)", "Dom Kirk", "Jan Bangma", "Tully Ryan", "Andrew Bruce"]
+bandSameAs: ["https://open.spotify.com/artist/09OgHVPSgCgflZLrGScfE9", "https://godtet.bandcamp.com/", "https://www.nts.live/artists/83763-godtet"]
+playlist: "https://open.spotify.com/playlist/1odRZmkTcqoTLkwRCKvhJd"
+playlistName: "GODTET Review"
+playlistTracks: 32
 wpId: 900001
 status: "new"
 ---
@@ -18,7 +27,10 @@ status: "new"
 
 <p>GODTET is on my playlist right now. I've loaded every album, from the self-titled debut in 2017 through <em>II</em>, <em>III</em>, <em>Suite</em> and this year's record with the Sydney Symphony Orchestra, and sequenced it with Spotify's Mix by key and tempo, the way I'd build a DJ set. I'm working my way through before I write the full review. This band has sat on my to-do list since 2024. Time to listen properly.</p>
 
-<p align="center"><iframe loading="lazy" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/1odRZmkTcqoTLkwRCKvhJd?utm_source=generator&theme=0" width="100%" height="452" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="GODTET Review listening guide on Spotify"></iframe></p>
+<div class="gt-player is-short">
+<iframe loading="lazy" style="border-radius:16px" src="https://open.spotify.com/embed/playlist/1odRZmkTcqoTLkwRCKvhJd?utm_source=generator&theme=0" width="100%" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="GODTET Review playlist on Spotify, sequenced by key and tempo"></iframe>
+<button type="button" class="gt-player__toggle" data-gt-player aria-expanded="false">Show the full playlist</button>
+</div>
 
 <div class="gt-answer">
 <p class="gt-answer__q">What kind of music is GODTET?</p>
@@ -90,11 +102,10 @@ status: "new"
 </div>
 
 <h3>Tempo check</h3>
-<p>All 34 tracks still on the playlist, slowest to fastest (six shown, open the full list below), with key and energy from <a href="https://www.sortbytune.com/">Sort by Tune</a>, which I used to sequence the playlist by key. From "Hahahhahah" at 65 bpm to "Womens Choir" at 171, this is not background jazz.</p>
+<p>All 32 tracks still on the playlist, slowest to fastest (six shown, open the full list below), with key and energy from <a href="https://www.sortbytune.com/">Sort by Tune</a>, which I used to sequence the playlist by key. From "Hahahhahah" at 65 bpm to "Womens Choir" at 171, this is not background jazz.</p>
 <ul class="gt-bpm is-collapsed">
   <li class="is-pick" data-bpm="65" data-energy="17"><b>Hahahhahah</b><em>Godtet · Dm · 17% energy</em><span>65 bpm</span></li>
   <li data-bpm="69" data-energy="28"><b>Cantus (Live)</b><em>+SSO · B · 28% energy</em><span>69 bpm</span></li>
-  <li data-bpm="71" data-energy="72"><b>Magnibro</b><em>Godtet · D♭ · 72% energy</em><span>71 bpm</span></li>
   <li data-bpm="73" data-energy="17"><b>Jani Bangs!</b><em>Godtet · Dm · 17% energy</em><span>73 bpm</span></li>
   <li data-bpm="79" data-energy="75"><b>Christ Gat God</b><em>II · Fm · 75% energy</em><span>79 bpm</span></li>
   <li data-bpm="80" data-energy="10"><b>Dub Angels (Live)</b><em>+SSO · D♭m · 10% energy</em><span>80 bpm</span></li>
@@ -124,14 +135,13 @@ status: "new"
   <li data-bpm="129" data-energy="47"><b>Doof</b><em>III · F · 47% energy</em><span>129 bpm</span></li>
   <li data-bpm="141" data-energy="19"><b>Film</b><em>III · Gm · 19% energy</em><span>141 bpm</span></li>
   <li data-bpm="150" data-energy="67"><b>Magnibro</b><em>II · D♭ · 67% energy</em><span>150 bpm</span></li>
-  <li data-bpm="166" data-energy="86"><b>Hekkaz</b><em>Godtet · D♭ · 86% energy</em><span>166 bpm</span></li>
   <li class="is-pick" data-bpm="171" data-energy="17"><b>Womens Choir</b><em>Suite · Gm · 17% energy</em><span>171 bpm</span></li>
 </ul>
-<button type="button" class="gt-more" data-gt-more>Show all 34 tracks</button>
+<button type="button" class="gt-more" data-gt-more>Show all 32 tracks</button>
 
 
 <h2>Listening log</h2>
-<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>34</b><span>and counting</span></div>
+<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>32</b><span>and counting</span></div>
 <p>I'm giving every track a listen, then cutting down to my essentials. The ones I like but won't keep (marked Later) will go on a second playlist, picked by hand, not a full LP dump.</p>
 
 <ul class="gt-log">
@@ -149,6 +159,8 @@ status: "new"
   <li class="gt-log--cut"><span>Cut</span><b>Always Bright (Live)</b><i>4</i> An opening like Swan Lake, and the orchestra holds its own at 1:13. Then the switch at the two-minute mark, the same as Cantus. Beautiful, but it feels like a formula, and I lose interest. Four minutes in, I don't feel I should have to listen to the end.</li>
   <li class="gt-log--maybe"><span>Later</span><b>Neon</b><i>7.6</i> The intro already has my attention. I like this fuller sound for the band, a bit Stereolab. The breakdowns, slowing down and speeding up, are interesting, with a weird out-of-tune radio sound. At times they want to add every instrument to the track; it's like painting with percussion. Some of these sounds could be expanded on: less, with more of what was there.</li>
   <li class="gt-log--maybe"><span>Later</span><b>Deluge</b><i>6</i> There are good parts toward the end.</li>
+  <li class="gt-log--cut"><span>Cut</span><b>Hekkaz</b><i>1.2</i> Don't like it at all.</li>
+  <li class="gt-log--cut"><span>Cut</span><b>Magnibro</b><i>2.3</i> Not having it.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Mouth Harp</b><i>4</i> Not for me. I don't find room in this pace; it makes my nervous system nervous. But at 1:45 the men start singing, and that sound is amazing. They do like to put songs within songs.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Dub Horn</b><i>2.3</i> Too much of a spa vibe for me.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Stepper (Live)</b><i>3.4</i> Something about it sounds like it's from a 1970s episode of Charlie's Angels. That's not a bad thing, just not what I'm after.</li>
@@ -194,6 +206,11 @@ status: "new"
 </div>
 
 <style>
+.gt-player { max-width: 560px; margin: 2rem auto 2.4rem; padding: 10px; background: #2a2622; border-radius: 26px; box-shadow: 0 18px 40px -18px rgba(42,38,34,.55); }
+.gt-player iframe { display: block; width: 100%; border: 0; border-radius: 16px; transition: height .35s ease; }
+.gt-player__toggle { display: block; margin: 10px auto 2px; padding: .5rem 1.1rem; border: 0; border-radius: 999px; background: #3a342e; color: #ece4d3; font: 700 .72rem/1 Jost, sans-serif; letter-spacing: .14em; text-transform: uppercase; cursor: pointer; }
+.gt-player__toggle:hover, .gt-player__toggle:focus-visible { background: #c79d4f; color: #2a2622; }
+
 .gt-status { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 0 0 1.6rem; padding: .7rem 1rem; border: 3px solid #2a2622; background: #ece4d3; font-size: .9rem; font-weight: 600; }
 .gt-status span { background: #a9503d; color: #ece4d3; padding: .2rem .55rem; font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; }
 .gt-answer { margin: 2.2rem 0; padding: 1.2rem 1.4rem; border-left: 10px solid #c79d4f; background: #ddd2bd; }
@@ -274,6 +291,17 @@ status: "new"
 </style>
 
 <script>
+(function(){
+  var box = document.querySelector('.gt-player'); if (!box) return;
+  var f = box.querySelector('iframe'), b = box.querySelector('[data-gt-player]');
+  b.addEventListener('click', function(){
+    var open = b.getAttribute('aria-expanded') !== 'true';
+    f.height = open ? 720 : 352;
+    b.setAttribute('aria-expanded', open);
+    b.textContent = open ? 'Show less' : 'Show the full playlist';
+  });
+})();
+
 (() => {
   document.querySelectorAll('.gt-bpm li[data-bpm]').forEach((li) => {
     const bar = document.createElement('i');
@@ -284,7 +312,7 @@ status: "new"
   const bpm = document.querySelector('.gt-bpm');
   if (more && bpm) more.addEventListener('click', () => {
     const open = bpm.classList.toggle('is-collapsed') === false;
-    more.textContent = open ? 'Show fewer' : 'Show all 34 tracks';
+    more.textContent = open ? 'Show fewer' : 'Show all 32 tracks';
   });
   const map = document.querySelector('[data-gt-map]');
   if (!map) return;

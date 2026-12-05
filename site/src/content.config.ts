@@ -15,6 +15,14 @@ const articles = defineCollection({
     listTitle: z.string().optional(), // label used in series lists and shelves when the SEO title differs
     book: z.string().optional(), // the book's own title, for its shelf spine
     author: z.string().optional(), // the book's author, shown small on its shelf spine // a real rewrite (YYYY-MM), shown in the byline as "Updated Month Year"
+    band: z.string().optional(), // music posts: the artist the page is about (MusicGroup schema)
+    bandGenres: z.array(z.string()).optional(),
+    bandFrom: z.string().optional(),
+    bandMembers: z.array(z.string()).optional(),
+    bandSameAs: z.array(z.string()).optional(),
+    playlist: z.string().optional(), // Spotify playlist URL embedded on the page (MusicPlaylist schema)
+    playlistName: z.string().optional(),
+    playlistTracks: z.number().optional(),
     description: z.string().default(''),
     cover: z.string().default(''),
     coverAlt: z.string().default(''),
