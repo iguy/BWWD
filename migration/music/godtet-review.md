@@ -994,9 +994,23 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 .article .gt-charts h2 { grid-column: 1 / -1; margin: 0; color: #fff6e6; }
 .gt-charts h2::before { background: #ece4d3 !important; color: #a9503d !important; }
 .gt-charts__lede { grid-column: 1 / -1; margin: -.6rem 0 0 !important; max-width: 36rem; color: #ece4d3; }
+.gt-art { background: #121110 !important; }
+.gt-art__bg { opacity: .18 !important; filter: blur(30px) saturate(.6) brightness(.6) !important; }
+.gt-art__walk { mix-blend-mode: screen !important; }
+.gt-art__walk video, .gt-art__walk video:nth-child(even) { filter: saturate(0) contrast(2.6) brightness(1.6) invert(1) sepia(1) saturate(4) hue-rotate(-14deg) brightness(.75) !important; opacity: .75 !important; }
+.gt-art__walk video:nth-child(even) { opacity: .45 !important; }
+.gt-art figcaption, .gt-art + p, .gt-art figcaption * { color: #c79d4f !important; }
+.gt-mono, .gt-chart li em, .gt-keys code, .gt-keys em, .gt-proof__stat b, .gt-verdict b, .gt-proof__list li em, .gt-table td, .gt-session { font-family: "JetBrains Mono", "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace !important; letter-spacing: -.01em; }
+.gt-chart li em { font-size: .78rem; }
+.gt-session { text-transform: none; letter-spacing: .02em !important; }
 </style>
 
 <script>
+(() => { const meta = document.querySelector('.hero .meta, header .meta'); const art = document.querySelector('.article'); if (!meta || !art) return;
+  const words = (art.innerText || '').split(/\s+/).filter(Boolean).length; const min = Math.max(1, Math.round(words / 230));
+  const sep = document.createElement('b'); const sp = document.createElement('span'); sp.className = 'gt-session'; sp.textContent = min + ' min read · 42 tracks tested';
+  meta.append(' ', sep, ' ', sp);
+})();
 (() => { const box = document.querySelector('[data-gt-charts]'); if (!box) return;
   const fill = () => box.querySelectorAll('li[data-v]').forEach((li) => { const v = +li.dataset.v, m = +li.dataset.max || 100; li.querySelector('i').style.setProperty('--w', Math.max(2, v / m * 100) + '%'); li.title = li.querySelector('span').textContent + ': ' + li.querySelector('em').textContent; });
   if ('IntersectionObserver' in window) { const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { fill(); io.disconnect(); } }, { threshold: .2 }); io.observe(box); } else fill();
