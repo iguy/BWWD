@@ -295,9 +295,9 @@ status: "new"
 <h2>What key, tempo and energy say about my taste</h2>
 <div class="gt-tags">
   <div class="gt-tags__keep"><span>My 16 keeps</span><b>105 bpm</b><em>average tempo</em><b>37%</b><em>average energy</em><b>50%</b><em>in minor keys</em></div>
-  <div class="gt-tags__cut"><span>My 15 cuts</span><b>106 bpm</b><em>average tempo</em><b>48%</b><em>average energy</em><b>67%</b><em>in minor keys</em></div>
+  <div class="gt-tags__cut"><span>My 16 cuts</span><b>106 bpm</b><em>average tempo</em><b>49%</b><em>average energy</em><b>69%</b><em>in minor keys</em></div>
 </div>
-<p>So far the numbers back up my ears. I keep the calmer tracks: lower energy, a little slower, and more of them in major keys. The tracks I cut run hotter and darker. That's a pattern I can test against the next 7 tracks.</p>
+<p>So far the numbers back up my ears. I keep the calmer tracks: lower energy, a little slower, and more of them in major keys. The tracks I cut run hotter and darker. That's a pattern I can test against the next 6 tracks.</p>
 </div>
 </section>
 
@@ -354,7 +354,7 @@ status: "new"
   <li data-cam="7A" data-bpm="65" data-energy="17" data-sbt="41" data-verdict="todo"><code>7A</code><b>Hahahhahah</b><em>Godtet · Dm · 65 bpm · 17% energy</em><s>To listen</s></li>
   <li data-cam="3B" data-bpm="71" data-energy="72" data-sbt="27" data-verdict="cut"><code>3B</code><b>Magnibro</b><em>Godtet · D♭ · 71 bpm · 72% energy</em><s>Cut</s></li>
   <li data-cam="4B" data-bpm="99" data-energy="56" data-sbt="11" data-verdict="keep"><code>4B</code><b>Godtet</b><em>Godtet · A♭ · 99 bpm · 56% energy</em><s>Keep</s></li>
-  <li data-cam="7A" data-bpm="115" data-energy="67" data-sbt="35" data-verdict="todo"><code>7A</code><b>Max Lush</b><em>II · Dm · 115 bpm · 67% energy</em><s>To listen</s></li>
+  <li data-cam="7A" data-bpm="115" data-energy="67" data-sbt="35" data-verdict="cut"><code>7A</code><b>Max Lush</b><em>II · Dm · 115 bpm · 67% energy</em><s>Cut</s></li>
   <li data-cam="12A" data-bpm="92" data-energy="33" data-sbt="2" data-verdict="keep"><code>12A</code><b>Blown Bamboo Pipes</b><em>II · D♭m · 92 bpm · 33% energy</em><s>Keep</s></li>
   <li data-cam="3B" data-bpm="93" data-energy="39" data-sbt="6" data-verdict="keep"><code>3B</code><b>Enumerating</b><em>II · D♭ · 93 bpm · 39% energy</em><s>Keep</s></li>
   <li data-cam="1A" data-bpm="128" data-energy="40" data-sbt="14" data-verdict="cut"><code>1A</code><b>Alice</b><em>II · G#m · 128 bpm · 40% energy</em><s>Cut</s></li>
@@ -390,7 +390,7 @@ status: "new"
 
 
 <h2>GODTET track-by-track scores: keep, later or cut</h2>
-<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>27</b><span>and counting</span></div>
+<div class="gt-count"><b>43</b><span>tracks to start</span><i>→</i><b>26</b><span>and counting</span></div>
 <p>I'm giving every track a listen, then cutting down to my essentials. The ones I like but won't keep (marked Later) will go on a second playlist, picked by hand, not a full LP dump.</p>
 
 <ul class="gt-log">
@@ -410,6 +410,7 @@ status: "new"
   <li class="gt-log--keep"><span>Keep</span><b>Moon</b><i>8</i> The opening is hot. Weird enough to be interesting, and it ends too soon, which I really like.</li>
   <li class="gt-log--keep"><span>Keep</span><b>Film</b><i>–</i> Exciting. It has that film-score feel, and I love the wood in the percussion; it's warm. The piano is perfect. The bigger moments make it different: this is not spa background music or meditation. Then it stops dead, mid-beat. It felt a little unpolished on a track that had everything going for it. It stays.</li>
   <li class="gt-log--keep"><span>Keep</span><b>Ensueño</b><i>–</i> More energy. The percussion is the main character here, and I'm not sure I like it.</li>
+  <li class="gt-log--cut"><span>Cut</span><b>Max Lush</b><i>4.2</i> It has some of that rain-tube sound, the rainsticks you buy at the mall, and that sound is always a bit weird in this. The song doesn't really go anywhere while the drums take up most of the space. The production on some tracks misses that blend. Again, great solos and great moments to bond, but a bit boring.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Intro</b><i>3.2</i> Interesting, but the drum shimmer thing is a bit much for me. Not liking this much. Then it turns jam band. Not my jam, sorry.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Caribbean</b><i>–</i> It's a minute. Cut, just because it's too short to take a spot.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Christ Gat God</b><i>4.5</i> The title is interesting. The sound I'm not sure about. I can't decide whether the conga drums are interesting or not, and I'm not sure they hold that old-school sound well. I like them trying out different sounds, and this does feel like the band connecting. That part is great. It sounds like machines, which may be the point, and it feels content while also being a bit dated.</li>
@@ -433,12 +434,11 @@ status: "new"
 </ul>
 
 <details class="gt-todo">
-<summary>Still to listen: 7 tracks</summary>
+<summary>Still to listen: 6 tracks</summary>
 <ul class="gt-todo__list">
   <li><code>4B</code><b>Hi</b><em>Godtet</em><s>notes in, score to come</s></li>
   <li><code>5B</code><b>Oubladi</b><em>II</em><s>skipped for now</s></li>
   <li><code>3A</code><b>Bliss Angels (Live)</b><em>+SSO</em><s>up next</s></li>
-  <li><code>7A</code><b>Max Lush</b><em>II</em></li>
   <li><code>7B</code><b>Doof</b><em>III</em></li>
   <li><code>6A</code><b>Womens Choir</b><em>Suite</em></li>
   <li><code>7A</code><b>Hahahhahah</b><em>Godtet</em></li>
