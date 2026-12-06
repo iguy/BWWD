@@ -146,7 +146,9 @@ const siteGraph = {
     .site-footer::before { content: ""; display: block; height: 8px; background: linear-gradient(90deg, var(--red) 0 33.3%, var(--yellow) 33.3% 66.6%, var(--blue) 66.6%); }
     .site-footer::before { position: relative; z-index: 2; }
     .sf__walk { position: absolute; top: 14px; left: 0; height: 120px; width: 100%; pointer-events: none; mix-blend-mode: screen; opacity: .22; }
-    .sf__walk video { height: 100%; width: auto; filter: saturate(0) contrast(2.6) brightness(1.6) invert(1) sepia(1) saturate(3) hue-rotate(-14deg) brightness(.8); animation: sfWalk 38s linear infinite; }
+    .sf__walk a { display: inline-block; height: 100%; pointer-events: auto; animation: sfWalk 38s linear infinite; }
+    .sf__walk a:hover { animation-play-state: paused; }
+    .sf__walk video { height: 100%; width: auto; filter: saturate(0) contrast(2.6) brightness(1.6) invert(1) sepia(1) saturate(3) hue-rotate(-14deg) brightness(.8); }
     @keyframes sfWalk { from { transform: translateX(-120px); } to { transform: translateX(100vw); } }
     .sf__in { position: relative; max-width: var(--wide); margin: 0 auto; padding: 4rem clamp(16px, 3vw, 32px) 1.6rem; box-sizing: border-box; }
     .sf__top { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; padding-bottom: 3rem; border-bottom: 1px solid rgba(236,228,211,.14); }
@@ -200,7 +202,7 @@ const siteGraph = {
   <slot />
   <Dial />
   <footer class="site-footer">
-    <div class="sf__walk" aria-hidden="true"><video data-src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4?v=3" muted loop playsinline preload="none"></video></div>
+    <div class="sf__walk"><a href="/godtet-review/" aria-label="How to Listen to GODTET"><video data-src="/media/music/godtet-review/walk-cycles/gary-crossey-walk-cycle-05.mp4?v=3" muted loop playsinline preload="none"></video></a></div>
     <div class="sf__in">
       <div class="sf__top">
         <div class="sf__intro">
