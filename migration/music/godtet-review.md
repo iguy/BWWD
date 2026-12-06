@@ -302,7 +302,7 @@ status: "new"
   <div class="gt-tags__keep"><span>My 19 keeps</span><b>103 bpm</b><em>average tempo</em><b>36%</b><em>average energy</em><b>53%</b><em>in minor keys</em></div>
   <div class="gt-tags__cut"><span>My 17 cuts</span><b>110 bpm</b><em>average tempo</em><b>47%</b><em>average energy</em><b>71%</b><em>in minor keys</em></div>
 </div>
-<p>So far the numbers back up my ears. I keep the calmer tracks: lower energy, a little slower, and more of them in major keys. The tracks I cut run hotter and darker. The last tracks held to that pattern.</p>
+<p>Across all 43 tracks, the numbers back up my ears. I keep the calmer tracks: lower energy, a little slower, and more of them in major keys. The tracks I cut run hotter and darker. The last tracks held to that pattern.</p>
 </div>
 </section>
 
