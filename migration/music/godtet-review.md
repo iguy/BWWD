@@ -95,7 +95,7 @@ status: "new"
       <li data-v="76" data-max="100" data-unit="%"><span>Sort by Tune</span><i></i><em>76%</em></li>
       <li data-v="95" data-max="100" data-unit="%"><span>Best key path</span><i></i><em>95%</em></li>
       <li data-v="20" data-max="100" data-unit="%"><span>By tempo</span><i></i><em>20%</em></li>
-      <li class="is-final" data-v="79" data-max="100" data-unit="%"><span>Final cut so far</span><i></i><em>79%</em></li>
+      <li class="is-final" data-v="80" data-max="100" data-unit="%"><span>Final cut so far</span><i></i><em>80%</em></li>
     </ul>
     <p>Sorting by key does the most work. Sorting by tempo is no better than the albums.</p>
   </figure>
@@ -106,7 +106,7 @@ status: "new"
       <li data-v="29" data-max="32"><span>Sort by Tune</span><i></i><em>29 bpm</em></li>
       <li data-v="19" data-max="32"><span>Best key path</span><i></i><em>19 bpm</em></li>
       <li data-v="3" data-max="32"><span>By tempo</span><i></i><em>3 bpm</em></li>
-      <li class="is-final" data-v="24" data-max="32"><span>Final cut so far</span><i></i><em>24 bpm</em></li>
+      <li class="is-final" data-v="26" data-max="32"><span>Final cut so far</span><i></i><em>26 bpm</em></li>
     </ul>
     <p>Tempo order wins here, but it wrecks the keys. The final cut takes a third off the jump without that cost.</p>
   </figure>
@@ -148,7 +148,7 @@ status: "new"
       <li><b>Hahahhahah</b><em>Godtet · 7A</em></li>
       <li><b>Magnibro</b><em>Godtet · 3B</em><s data-v="cut">Cut</s></li>
       <li><b>Godtet</b><em>Godtet · 4B</em><s data-v="keep">Keep</s></li>
-      <li><b>Max Lush</b><em>II · 7A</em></li>
+      <li><b>Max Lush</b><em>II · 7A</em><s data-v="cut">Cut</s></li>
       <li><b>Blown Bamboo Pipes</b><em>II · 12A</em><s data-v="keep">Keep</s></li>
       <li><b>Enumerating</b><em>II · 3B</em><s data-v="keep">Keep</s></li>
       <li><b>Alice</b><em>II · 1A</em><s data-v="cut">Cut</s></li>
@@ -157,18 +157,18 @@ status: "new"
       <li><b>Christ Gat God</b><em>II · 4A</em><s data-v="cut">Cut</s></li>
       <li><b>Magnibro</b><em>II · 3B</em><s data-v="keep">Keep</s></li>
       <li><b>Struck Bamboo Pipes</b><em>II · 8B</em><s data-v="maybe">Later</s></li>
-      <li><b>Intro</b><em>III · 9B</em></li>
+      <li><b>Intro</b><em>III · 9B</em><s data-v="cut">Cut</s></li>
       <li><b>Neon</b><em>III · 10A</em><s data-v="maybe">Later</s></li>
       <li><b>Sun</b><em>III · 8B</em><s data-v="keep">Keep</s></li>
       <li><b>Cactus Dance</b><em>III · 3B</em><s data-v="cut">Cut</s></li>
       <li><b>Moon</b><em>III · 3B</em><s data-v="keep">Keep</s></li>
       <li><b>Film</b><em>III · 6A</em><s data-v="keep">Keep</s></li>
-      <li><b>Doof</b><em>III · 7B</em></li>
+      <li><b>Doof</b><em>III · 7B</em><s data-v="maybe">Later</s></li>
       <li><b>Love Story</b><em>III · 8A</em><s data-v="keep">Keep</s></li>
       <li><b>Mens Choir</b><em>Suite · 10B</em><s data-v="keep">Keep</s></li>
       <li><b>Struck Bamboo Pipes No.2</b><em>Suite · 1A</em><s data-v="keep">Keep</s></li>
       <li><b>Dub Horn</b><em>Suite · 1A</em><s data-v="cut">Cut</s></li>
-      <li><b>Caribbean</b><em>Suite · 1A</em></li>
+      <li><b>Caribbean</b><em>Suite · 1A</em><s data-v="cut">Cut</s></li>
       <li><b>Morocco</b><em>Suite · 8A</em><s data-v="cut">Cut</s></li>
       <li><b>Womens Choir</b><em>Suite · 6A</em></li>
       <li><b>Mouth Harp</b><em>Suite · 5A</em><s data-v="cut">Cut</s></li>
@@ -210,7 +210,7 @@ status: "new"
       <li><b>Neon</b><em>III · 10A · 90 bpm</em><s data-v="maybe">Later</s></li>
       <li><b>Dub Angels (Live)</b><em>+SSO · 12A · 80 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Dub Horn</b><em>Suite · 1A · 148 bpm</em><s data-v="cut">Cut</s></li>
-      <li><b>Caribbean</b><em>Suite · 1A · 88 bpm</em></li>
+      <li><b>Caribbean</b><em>Suite · 1A · 88 bpm</em><s data-v="cut">Cut</s></li>
       <li><b>Mouth Harp</b><em>Suite · 5A · 76 bpm</em><s data-v="cut">Cut</s></li>
       <li><b>Take Off</b><em>Godtet · 5A · 122 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Bliss Angels (Live)</b><em>+SSO · 3A · 118 bpm</em></li>
@@ -218,14 +218,14 @@ status: "new"
       <li><b>Hekkaz</b><em>Godtet · 3B · 166 bpm</em><s data-v="cut">Cut</s></li>
       <li><b>Magnibro</b><em>Godtet · 3B · 71 bpm</em><s data-v="cut">Cut</s></li>
       <li><b>Magnibro</b><em>II · 3B · 150 bpm</em><s data-v="keep">Keep</s></li>
-      <li><b>Intro</b><em>III · 9B · 90 bpm</em></li>
+      <li><b>Intro</b><em>III · 9B · 90 bpm</em><s data-v="cut">Cut</s></li>
       <li><b>Struck Bamboo Pipes</b><em>II · 8B · 93 bpm</em><s data-v="maybe">Later</s></li>
       <li><b>New Sun (Live)</b><em>+SSO · 8B · 86 bpm</em><s data-v="cut">Cut</s></li>
       <li><b>Sun</b><em>III · 8B · 87 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Love Story</b><em>III · 8A · 116 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Morocco</b><em>Suite · 8A · 117 bpm</em><s data-v="cut">Cut</s></li>
-      <li><b>Max Lush</b><em>II · 7A · 115 bpm</em></li>
-      <li><b>Doof</b><em>III · 7B · 129 bpm</em></li>
+      <li><b>Max Lush</b><em>II · 7A · 115 bpm</em><s data-v="cut">Cut</s></li>
+      <li><b>Doof</b><em>III · 7B · 129 bpm</em><s data-v="maybe">Later</s></li>
       <li><b>Ensueño</b><em>Godtet · 6B · 116 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Film</b><em>III · 6A · 141 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Jani Bangs!</b><em>Godtet · 7A · 73 bpm</em><s data-v="maybe">Later</s></li>
@@ -238,9 +238,9 @@ status: "new"
     <p class="gt-proof__state is-ready">Live now · still cutting</p>
     <h3>The final GODTET playlist</h3>
     <p>Only what my ear wants to listen to, on the best key path. The one I hope I'll actually go back to.</p>
-    <p class="gt-proof__stat"><b>15/19</b> smooth key changes, 16 keeps and 4 Laters</p>
+    <p class="gt-proof__stat"><b>16/20</b> smooth key changes, 16 keeps and 5 Laters</p>
     <a class="gt-proof__go" href="https://open.spotify.com/playlist/14Mp0i8MI8VOFEuD1zzKRl">▶ Play playlist 3 on Spotify</a>
-    <details class="gt-proof__list"><summary>See all 20 tracks</summary><ol>
+    <details class="gt-proof__list"><summary>See all 21 tracks</summary><ol>
       <li><b>Ensueño</b><em>Godtet · 6B · 116 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Film</b><em>III · 6A · 141 bpm</em><s data-v="keep">Keep</s></li>
       <li><b>Take Off</b><em>Godtet · 5A · 122 bpm</em><s data-v="keep">Keep</s></li>
@@ -261,6 +261,7 @@ status: "new"
       <li><b>Struck Bamboo Pipes</b><em>II · 8B · 93 bpm</em><s data-v="maybe">Later</s></li>
           <li><b>Love Story</b><em>III · 8A · 116 bpm</em><s data-v="keep">Keep</s></li>
           <li><b>Jani Bangs!</b><em>Godtet · 7A · 73 bpm</em><s data-v="maybe">Later</s></li>
+      <li><b>Doof</b><em>III · 7B · 129 bpm</em><s data-v="maybe">Later</s></li>
     </ol></details>
   </article>
 </div>
@@ -285,7 +286,7 @@ status: "new"
 <h3>Album order vs key order vs tempo order</h3>
 <div class="gt-table"><table>
 <thead><tr><th>Order</th><th>Smooth key changes</th><th>Avg tempo jump</th><th>Avg energy jump</th></tr></thead>
-<tbody><tr><th>Albums as released</th><td>9/41</td><td>30 bpm</td><td>20 pts</td></tr><tr><th>Sort by Tune, by key</th><td>31/41</td><td>29 bpm</td><td>17 pts</td></tr><tr><th>Best key path</th><td>39/41</td><td>19 bpm</td><td>22 pts</td></tr><tr><th>Slowest to fastest</th><td>8/41</td><td>3 bpm</td><td>24 pts</td></tr><tr><th>My keeps only, best key path</th><td>15/19</td><td>24 bpm</td><td>23 pts</td></tr></tbody></table></div>
+<tbody><tr><th>Albums as released</th><td>9/41</td><td>30 bpm</td><td>20 pts</td></tr><tr><th>Sort by Tune, by key</th><td>31/41</td><td>29 bpm</td><td>17 pts</td></tr><tr><th>Best key path</th><td>39/41</td><td>19 bpm</td><td>22 pts</td></tr><tr><th>Slowest to fastest</th><td>8/41</td><td>3 bpm</td><td>24 pts</td></tr><tr><th>My keeps only, best key path</th><td>16/20</td><td>26 bpm</td><td>23 pts</td></tr></tbody></table></div>
 <p>Sorting by tempo makes the speed change almost nothing between tracks, but the keys clash nearly every time. Sorting by key keeps the keys together and still evens out the tempo. Key wins.</p>
 </div>
 </section>
@@ -297,7 +298,7 @@ status: "new"
   <div class="gt-tags__keep"><span>My 16 keeps</span><b>105 bpm</b><em>average tempo</em><b>37%</b><em>average energy</em><b>50%</b><em>in minor keys</em></div>
   <div class="gt-tags__cut"><span>My 16 cuts</span><b>106 bpm</b><em>average tempo</em><b>49%</b><em>average energy</em><b>69%</b><em>in minor keys</em></div>
 </div>
-<p>So far the numbers back up my ears. I keep the calmer tracks: lower energy, a little slower, and more of them in major keys. The tracks I cut run hotter and darker. That's a pattern I can test against the next 6 tracks.</p>
+<p>So far the numbers back up my ears. I keep the calmer tracks: lower energy, a little slower, and more of them in major keys. The tracks I cut run hotter and darker. That's a pattern I can test against the next 5 tracks.</p>
 </div>
 </section>
 
@@ -369,7 +370,7 @@ status: "new"
   <li data-cam="3B" data-bpm="90" data-energy="50" data-sbt="8" data-verdict="cut"><code>3B</code><b>Cactus Dance</b><em>III · D♭ · 90 bpm · 50% energy</em><s>Cut</s></li>
   <li data-cam="3B" data-bpm="89" data-energy="48" data-sbt="7" data-verdict="keep"><code>3B</code><b>Moon</b><em>III · D♭ · 89 bpm · 48% energy</em><s>Keep</s></li>
   <li data-cam="6A" data-bpm="141" data-energy="19" data-sbt="38" data-verdict="keep"><code>6A</code><b>Film</b><em>III · Gm · 141 bpm · 19% energy</em><s>Keep</s></li>
-  <li data-cam="7B" data-bpm="129" data-energy="47" data-sbt="36" data-verdict="todo"><code>7B</code><b>Doof</b><em>III · F · 129 bpm · 47% energy</em><s>To listen</s></li>
+  <li data-cam="7B" data-bpm="129" data-energy="47" data-sbt="36" data-verdict="maybe"><code>7B</code><b>Doof</b><em>III · F · 129 bpm · 47% energy</em><s>Later</s></li>
   <li data-cam="8A" data-bpm="116" data-energy="24" data-sbt="33" data-verdict="keep"><code>8A</code><b>Love Story</b><em>III · Am · 116 bpm · 24% energy</em><s>Keep</s></li>
   <li data-cam="10B" data-bpm="85" data-energy="9" data-sbt="10" data-verdict="keep"><code>10B</code><b>Mens Choir</b><em>Suite · D · 85 bpm · 9% energy</em><s>Keep</s></li>
   <li data-cam="1A" data-bpm="106" data-energy="31" data-sbt="1" data-verdict="keep"><code>1A</code><b>Struck Bamboo Pipes No.2</b><em>Suite · A♭m · 106 bpm · 31% energy</em><s>Keep</s></li>
@@ -420,6 +421,7 @@ status: "new"
   <li class="gt-log--maybe"><span>Later</span><b>Struck Bamboo Pipes</b><i>7.5</i> I do like the weirdness of the intro; that has me hooked. With this band it's how long they can trust themselves to hold onto their own weirdness before jumping back into safe mode. We're at a minute and they're holding. They're doing it. At 1:15 the guitar wakes in, and still they have such a hold of this sonic space. At 1:45 the keys start to drop; it's a little solo for each band member. At 2:07, where are we going? I'm not sure. It's hanging in space, and maybe that's okay. 7.5, and holding.</li>
   <li class="gt-log--maybe"><span>Later</span><b>Jani Bangs!</b><i>7.8</i> I like the funky, weird intro. A sped-up tempo is always interesting, then into a basic 4/4 beat, which is cute. It's warm, and for me that's when I meet this band the most: they're talented, and in a small space they move about and try new sounds. Their clarity is brilliant. A sound can work better one time than another. Sometimes with music you come back later and it's everything; it aligns. We have to remember that in every music review, and every book review: it's subjective to the moment.</li>
   <li class="gt-log--maybe"><span>Later</span><b>Neon</b><i>7.6</i> The intro already has my attention. I like this fuller sound for the band, a bit Stereolab. The breakdowns, slowing down and speeding up, are interesting, with a weird out-of-tune radio sound. At times they want to add every instrument to the track; it's like painting with percussion. Some of these sounds could be expanded on: less, with more of what was there.</li>
+  <li class="gt-log--maybe"><span>Later</span><b>Doof</b><i>6.5</i> I like a wooden percussion, and this certainly gives it to you. A middle-of-the-road track.</li>
   <li class="gt-log--maybe"><span>Later</span><b>Deluge</b><i>6</i> There are good parts toward the end.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Hekkaz</b><i>1.2</i> Don't like it at all.</li>
   <li class="gt-log--cut"><span>Cut</span><b>Magnibro (Godtet)</b><i>2.3</i> Not having it.</li>
@@ -434,12 +436,11 @@ status: "new"
 </ul>
 
 <details class="gt-todo">
-<summary>Still to listen: 6 tracks</summary>
+<summary>Still to listen: 5 tracks</summary>
 <ul class="gt-todo__list">
   <li><code>4B</code><b>Hi</b><em>Godtet</em><s>notes in, score to come</s></li>
   <li><code>5B</code><b>Oubladi</b><em>II</em><s>skipped for now</s></li>
   <li><code>3A</code><b>Bliss Angels (Live)</b><em>+SSO</em><s>up next</s></li>
-  <li><code>7B</code><b>Doof</b><em>III</em></li>
   <li><code>6A</code><b>Womens Choir</b><em>Suite</em></li>
   <li><code>7A</code><b>Hahahhahah</b><em>Godtet</em></li>
 </ul>
@@ -1124,7 +1125,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
 <script>
 (() => {
   const art = document.querySelector('.gt-art'); if (!art) return;
-  const cut = [['Ensueño','6B',116],['Film','6A',141],['Take Off','5A',122],['The Fall Line','5A',112],['Moon','3B',89],['Magnibro','3B',150],['Enumerating','3B',93],['Godtet','4B',99],['Cantus','1B',69],['Struck Bamboo Pipes No.2','1A',106],['Deluge','12A',82],['Blown Bamboo Pipes','12A',92],['Dub Angels','12A',74],['Arp','10A',120],['Neon','10A',105],['Mens Choir','10B',77],['Sun','8B',87],['Struck Bamboo Pipes','8B',93],['Love Story','8A',116],['Jani Bangs!','7A',73]];
+  const cut = [['Ensueño','6B',116],['Film','6A',141],['Take Off','5A',122],['The Fall Line','5A',112],['Moon','3B',89],['Magnibro','3B',150],['Enumerating','3B',93],['Godtet','4B',99],['Cantus','1B',69],['Struck Bamboo Pipes No.2','1A',106],['Deluge','12A',82],['Blown Bamboo Pipes','12A',92],['Dub Angels','12A',74],['Arp','10A',120],['Neon','10A',105],['Mens Choir','10B',77],['Sun','8B',87],['Struck Bamboo Pipes','8B',93],['Love Story','8A',116],['Jani Bangs!','7A',73],['Doof','7B',129]];
   const go = () => {
     const old = art.querySelector('.gt-art__walk'); if (old) old.remove();
     const wrap = document.createElement('div'); wrap.className = 'gt-parade'; wrap.setAttribute('aria-hidden', 'true');
@@ -1137,7 +1138,7 @@ body:has(.gt-intro) .tags, body:has(.gt-intro) .pager { max-width: 1180px; paddi
       f.append(v, t); row.append(f);
     });
     wrap.append(row); art.prepend(wrap);
-    if (!art.querySelector('.gt-art__cap')) { const c = document.createElement('figcaption'); c.className = 'gt-art__cap'; c.innerHTML = '<span><b>Left:</b> everything, summer, as released.</span><span><b>Right:</b> the cut, winter, stripped back.</span><span>Walking between them: the 20 tracks I kept, in key order, each stepping at its own tempo.</span>'; art.append(c); }
+    if (!art.querySelector('.gt-art__cap')) { const c = document.createElement('figcaption'); c.className = 'gt-art__cap'; c.innerHTML = '<span><b>Left:</b> everything, summer, as released.</span><span><b>Right:</b> the cut, winter, stripped back.</span><span>Walking between them: the 21 tracks I kept, in key order, each stepping at its own tempo.</span>'; art.append(c); }
   };
   setTimeout(go, 50);
 })();
