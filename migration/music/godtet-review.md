@@ -25,7 +25,7 @@ status: "new"
 
 <section class="gt-intro">
 <div class="gt-intro__text">
-<div class="gt-status"><span>Live test</span> Still cutting · updated Sat 5 Dec 2026, 2:45 PM ET</div>
+<div class="gt-status"><span>Live test</span> 40 of 43 tracks scored · updated Sun 6 Dec 2026, 3:15 PM ET</div>
 <p class="gt-intro__lede">This is how I listen to new music so it doesn't disappear.</p>
 <p>Usually I just jump in. I play a band, work out which songs I like, and mostly forget about them. GODTET, an instrumental group from Sydney I'd never heard before, had something about them that made me want to build a playlist. So this time I ran them through a system: listen to everything, sort it, cut it down, and file it so I can find it again later. Records can get lost in the sorting too, but digital is worse. If it isn't organised, it's gone.</p>
 <p>One thing I measure is key, the musical home note each song sits in. Played in the band's own album order, only 22% of the changes from one track to the next sit well together. Sorted by key, it's 95%. Here's how I got there, and what the numbers say about what my ear wants.</p>
@@ -108,7 +108,7 @@ status: "new"
       <li data-v="3" data-max="32"><span>By tempo</span><i></i><em>3 bpm</em></li>
       <li class="is-final" data-v="25" data-max="32"><span>Final cut so far</span><i></i><em>25 bpm</em></li>
     </ul>
-    <p>Tempo order wins here, but it wrecks the keys. The final cut takes a third off the jump without that cost.</p>
+    <p>Tempo order wins here, but it wrecks the keys. The final cut trims the jump without that cost.</p>
   </figure>
   <figure class="gt-chart">
     <figcaption><b>Average energy jump</b><span>Change in energy from one track to the next. Lower is smoother.</span></figcaption>
@@ -235,7 +235,7 @@ status: "new"
   </article>
   <article class="gt-proof__card">
     <span class="gt-proof__no">3</span>
-    <p class="gt-proof__state is-ready">Live now · still cutting</p>
+    <p class="gt-proof__state is-ready">Live now · 22 tracks</p>
     <h3>The final GODTET playlist</h3>
     <p>Only what my ear wants to listen to, on the best key path. The one I hope I'll actually go back to.</p>
     <p class="gt-proof__stat"><b>16/21</b> smooth key changes, 17 keeps and 5 Laters</p>
