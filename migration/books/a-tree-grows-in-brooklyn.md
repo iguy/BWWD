@@ -222,17 +222,35 @@ body:has(.tg-page) .tags, body:has(.tg-page) .pager { max-width: 1180px; padding
 
 (() => {
   const btn = document.querySelector('[data-print-questions]'); if (!btn) return;
+  const css = `@media print{
+    html.tg-printing body>*:not(#tg-print-sheet){display:none!important}
+    html.tg-printing,html.tg-printing body{background:#fff!important;margin:0!important;padding:0!important}
+    #tg-print-sheet{display:block!important}
+    @page{size:auto;margin:1.2cm 1.4cm}}
+  #tg-print-sheet{display:none;font:10pt/1.3 Georgia,serif;color:#111;width:7.4in}
+  #tg-print-sheet h1{font:700 15pt/1.2 Georgia,serif;margin:0}
+  #tg-print-sheet .sub{margin:.1rem 0 .45rem;color:#444;font-size:8.5pt}
+  #tg-print-sheet ol{margin:0;padding-left:1.3rem}
+  #tg-print-sheet li{padding:.2rem 0;border-top:1px solid #bbb;break-inside:avoid}
+  #tg-print-sheet li:last-child{border-bottom:1px solid #bbb}
+  #tg-print-sheet .tg-q__tag{display:inline;font:700 6.5pt/1 Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#555;margin-right:.4em}
+  #tg-print-sheet footer{margin-top:.4rem;font-size:7.5pt;color:#555}`;
+  const style = document.createElement('style'); style.textContent = css; document.head.appendChild(style);
   btn.addEventListener('click', () => {
-    const list = document.querySelector('.tg-q__list').outerHTML;
-    const w = window.open('', '_blank'); if (!w) { window.print(); return; }
-    w.document.write(`<!doctype html><html><head><meta charset="utf-8"><title>A Tree Grows in Brooklyn: discussion questions</title><style>
-      body{font:10.5pt/1.35 Georgia,serif;color:#111;margin:0}h1{font-size:17pt;margin:0 0 .1rem}p.sub{margin:0 0 .6rem;color:#444;font-size:9.5pt}
-      ol{padding-left:1.4rem;margin:0}li{padding:.28rem 0;border-top:1px solid #bbb;break-inside:avoid}li:last-child{border-bottom:1px solid #bbb}
-      .tg-q__tag{display:block;font:700 7pt/1.2 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#555;margin-bottom:.05rem}
-      footer{margin-top:.6rem;font-size:8pt;color:#555}@page{size:auto;margin:1.4cm 1.6cm}</style></head><body>
-      <h1>A Tree Grows in Brooklyn</h1><p class="sub">Discussion questions · Betty Smith, 1943 · Contains spoilers</p>${list}
-      <footer>From Gary Crossey’s review at betterworldwithdesign.com/a-tree-grows-in-brooklyn/</footer></body></html>`);
-    w.document.close(); w.focus(); setTimeout(() => { w.print(); }, 250);
+    document.getElementById('tg-print-sheet')?.remove();
+    const sheet = document.createElement('div'); sheet.id = 'tg-print-sheet';
+    sheet.innerHTML = '<h1>A Tree Grows in Brooklyn</h1><p class="sub">Discussion questions · Betty Smith, 1943 · Contains spoilers</p>'
+      + document.querySelector('.tg-q__list').outerHTML
+      + '<footer>From Gary Crossey’s review at betterworldwithdesign.com/a-tree-grows-in-brooklyn/</footer>';
+    document.body.appendChild(sheet);
+    // shrink to fit one Letter page (about 9.2in of printable height)
+    sheet.style.display = 'block'; sheet.style.position = 'absolute'; sheet.style.visibility = 'hidden';
+    const fit = (9.2 * 96) / sheet.offsetHeight;
+    sheet.removeAttribute('style'); if (fit < 1) sheet.style.zoom = fit.toFixed(3);
+    document.documentElement.classList.add('tg-printing');
+    const done = () => { document.documentElement.classList.remove('tg-printing'); sheet.remove(); window.removeEventListener('afterprint', done); };
+    window.addEventListener('afterprint', done);
+    window.print();
   });
 })();
 
