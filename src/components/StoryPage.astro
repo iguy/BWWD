@@ -487,6 +487,15 @@ const jsonLd = {
   .story :global(.show-meta > span) { display: block; }
   .story :global(.show-meta .when) { font-size: 0.8rem; letter-spacing: 0.28em; text-transform: uppercase; color: #c8813a; margin-bottom: 0.4rem; }
   .story :global(.show-name) { font-family: var(--font-display); font-size: clamp(2.6rem, 9vw, 7rem); line-height: 0.95; text-transform: uppercase; letter-spacing: -0.01em; }
+  .story :global(.show-meta .when) { line-height: 1.6; }
+  @media (max-width: 700px) {
+    .story :global(.show-card) { height: auto; border-top: 0; margin-bottom: 2.25rem; box-shadow: 0 0 0 1px #2a2420; }
+    .story :global(.show-card img) { height: auto; aspect-ratio: 4 / 5; }
+    .story :global(.show-card::after) { display: none; }
+    .story :global(.show-meta) { position: static; padding: 1.1rem 16px 1.4rem; border-top: 4px solid #a9503d; background: #0d0b0a; }
+    .story :global(.show-name) { font-size: 2.4rem; }
+    .story :global(.show-tag) { font-size: 1rem; }
+  }
   .story :global(.show-tag) { font-size: 1.15rem; color: #d9ccb4; margin-top: 0.6rem; max-width: 40ch; }
   .story :global(.show-go) { font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; color: #c8813a; margin-top: 1rem; }
   .story :global(.show-card:hover .show-go) { color: #efe6d6; }
