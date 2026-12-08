@@ -12,8 +12,12 @@ photoCount: 13
 
 <section class="act bleed">
 <figure class="act-hero"><img src="/photography/live-music/gary-crossey-fever-ray-performing-live-stage-live-music.jpg" alt="Fever Ray performing live on stage" style="object-position:center 16%" decoding="async"><figcaption class="act-title"><span class="when">New York · May 2023</span><h2>Fever Ray</h2></figcaption></figure>
-<div class="act-body"><div class="clip"><figure><img src="/photography/live-music/gary-crossey-singer-white-suit-microphone-blue-light-new-york-live-music.jpg" alt="Singer in a white suit at the microphone in blue light" loading="lazy" decoding="async"></figure></div><div><p class="lede">Suits, dancers, chains and a halo.</p><p>Fever Ray in New York: theatre more than concert, every member of the band in costume and the whole hall lit like a fever dream. My live film of “Even It Out” is on <a href="https://www.youtube.com/@GaryCrossey">my YouTube channel</a>.</p></div></div>
+<div class="act-body"><div class="clip"><figure><img src="/photography/live-music/gary-crossey-singer-white-suit-microphone-blue-light-new-york-live-music.jpg" alt="Singer in a white suit at the microphone in blue light" loading="lazy" decoding="async"></figure></div><div><p class="lede">Suits, dancers, chains and a halo.</p><p>Fever Ray in New York: theatre more than concert, every member of the band in costume and the whole hall lit like a fever dream. My live film of “Even It Out” is below.</p></div></div>
 </section>
+
+<section class="earlier"><h2>Even It Out, live</h2>
+<div style="position:relative;width:100%;max-width:560px;margin:0 auto;aspect-ratio:9/16;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/qDZ4ctFh8fU" title="Fever Ray – Even It Out (Live), New York City, May 2023" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p class="watch">Fever Ray, “Even It Out”, New York, May 2023. <a href="https://youtu.be/qDZ4ctFh8fU">Watch on YouTube</a></p></section>
 
 <figure class="wide"><img src="/photography/live-music/gary-crossey-fever-ray-performing-live-stage-live-music.jpg" alt="Fever Ray performing live on stage" loading="lazy" decoding="async"><figcaption>Fever Ray</figcaption></figure>
 
