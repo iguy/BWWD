@@ -56,23 +56,23 @@ customHero: true
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,700&display=swap');
 /* ---------- Hero ---------- */
-.tg-hero { position: relative; overflow: hidden; isolation: isolate; color: #1f1b17; background: linear-gradient(180deg, #e3ecd5 0%, #f3eee2 42%, #dfe7ee 100%); }
+.tg-hero { position: relative; overflow: hidden; isolation: isolate; color: #f3eee2; background: #2a2622; }
 .tg-hero__in { position: relative; z-index: 2; max-width: 1180px; margin: 0 auto; padding: clamp(3rem, 7vw, 6.5rem) clamp(16px, 4vw, 48px) clamp(3rem, 6vw, 5rem); display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: clamp(2rem, 6vw, 6rem); align-items: center; }
 .tg-kicker { display: inline-block; padding: .42rem .8rem; background: #b5473a; color: #fff6ec !important; font: 700 .74rem/1 Jost, sans-serif; letter-spacing: .16em; text-transform: uppercase; text-decoration: none !important; }
-.tg-hero h1 { margin: 1.6rem 0 1.4rem; font-family: Fraunces, Georgia, serif; font-weight: 700; font-size: clamp(2.8rem, 6.4vw, 5.2rem); line-height: .98; letter-spacing: -.025em; color: #1f1b17; }
+.tg-hero h1 { margin: 1.6rem 0 1.4rem; font-family: Fraunces, Georgia, serif; font-weight: 700; font-size: clamp(2.8rem, 6.4vw, 5.2rem); line-height: .98; letter-spacing: -.025em; color: #f3eee2; }
 .tg-hero h1 em { display: block; font-style: italic; color: #d9772f; }
-.tg-hero__lede { max-width: 25rem; margin: 0 0 1.6rem; font: 400 clamp(1.1rem, 1.6vw, 1.3rem)/1.55 'Source Serif 4', Georgia, serif; color: #2a2622; text-align: left; }
-.tg-hero__meta { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; margin: 0 0 1.1rem; font: 500 .9rem/1.3 Jost, sans-serif; color: #5a534a; }
+.tg-hero__lede { max-width: 25rem; margin: 0 0 1.6rem; font: 400 clamp(1.1rem, 1.6vw, 1.3rem)/1.55 'Source Serif 4', Georgia, serif; color: #e6dfd2; text-align: left; }
+.tg-hero__meta { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; margin: 0 0 1.1rem; font: 500 .9rem/1.3 Jost, sans-serif; color: #b9b0a2; }
 .tg-hero__meta b { width: 6px; height: 6px; border-radius: 50%; background: #d9772f; }
 .tg-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; max-width: 32rem; margin: 0; padding: 0; list-style: none; }
-.tg-facts li { margin: 0; padding: .85rem .9rem; border: 1px solid #ddd6c8; border-radius: 10px; background: rgba(255,255,255,.72); font: 600 .95rem/1.3 Jost, sans-serif; color: #1f1b17; }
+.tg-facts li { margin: 0; padding: .85rem .9rem; border: 1px solid #4a423a; border-radius: 10px; background: rgba(255,255,255,.05); font: 600 .95rem/1.3 Jost, sans-serif; color: #f3eee2; }
 .tg-facts li::before { content: none !important; }
-.tg-facts span { display: block; margin-bottom: .3rem; font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #b5473a; }
+.tg-facts span { display: block; margin-bottom: .3rem; font-size: .68rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #e0893a; }
 /* The window: four animated panes */
 .tg-window { margin: 0; justify-self: center; width: min(100%, 470px); }
-.tg-window__frame { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 12px; background: #211c18; border-radius: 6px; transform: rotate(1.6deg); box-shadow: 0 30px 60px -20px rgba(31,27,23,.45); }
+.tg-window__frame { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 12px; background: #15120f; border-radius: 6px; transform: rotate(1.6deg); box-shadow: 0 30px 60px -20px rgba(0,0,0,.7); }
 .tg-window video, .tg-pane video { display: block; width: 100%; aspect-ratio: 320 / 424; object-fit: cover; background: #e9e1d2; }
-.tg-window figcaption { margin-top: 1.2rem; font: 400 .82rem/1.4 Jost, sans-serif; color: #5a534a; text-align: left; }
+.tg-window figcaption { margin-top: 1.2rem; font: 400 .82rem/1.4 Jost, sans-serif; color: #b9b0a2; text-align: left; }
 /* Falling leaves */
 .tg-hero__leaves { position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
 .tg-leaf { position: absolute; top: -70px; width: 22px; animation: tg-fall 16s linear infinite; opacity: .9; }
