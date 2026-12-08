@@ -62,7 +62,7 @@ const jsonLd = {
       '@id': url + '#article',
       headline: title,
       description: meta || undefined,
-      image: article.data.coverAlt ? { '@type': 'ImageObject', url: cover, caption: article.data.coverAlt, creditText: 'Gary Crossey', creator: { '@id': absolute('/about/') + '#gary' }, copyrightNotice: 'Gary Crossey' } : cover,
+      image: article.data.coverAlt ? { '@type': 'ImageObject', url: cover, caption: article.data.coverAlt, creditText: 'Gary Crossey', creator: { '@id': absolute('/about/') + '#gary' }, copyrightNotice: 'Gary Crossey', license: absolute('/artwork/') + '#image-use', acquireLicensePage: absolute('/contact/') } : cover,
       datePublished: pubDate,
       dateModified: updated || pubDate,
       url,

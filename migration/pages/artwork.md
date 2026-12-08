@@ -34,7 +34,8 @@ status: "new"
 </section>
 </div>
 
-<p>Want to use something from here? <a href="/contact/">Ask me first</a>.</p>
+<h2 id="image-use">Image use</h2>
+<p>All photos and drawings on Better World With Design are © Gary Crossey, all rights reserved. Want to use something from here? <a href="/contact/">Ask me first</a>.</p>
 
 <style>
 .aw-wide { width: min(1180px, calc(100vw - 32px)); position: relative; left: 50%; transform: translateX(-50%); margin: 2.5rem 0; }
