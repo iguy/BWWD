@@ -15,7 +15,7 @@ photoCount: 52
 <li class="head"><a href="/idles-2024/">IDLES</a></li>
 <li class="head"><a href="/george-clinton-p-funk-cherokee-2024/">George Clinton &amp; P-Funk</a></li>
 <li class="sub"><a href="/roisin-murphy-terminal-5-2023/">Róisín Murphy</a> · <a href="/fever-ray-new-york-2023/">Fever Ray</a> · <a href="/squid-2024/">Squid</a></li>
-<li class="small"><a href="/fruit-bats-sarah-klang-2026/">Fruit Bats</a> · <a href="/fruit-bats-sarah-klang-2026/">Sarah Klang</a> · <a href="#earlier">Man On Man</a> · <a href="#earlier">Atlanta Symphony Hall</a></li>
+<li class="small"><a href="/fruit-bats-sarah-klang-2026/">Fruit Bats</a> · <a href="/fruit-bats-sarah-klang-2026/">Sarah Klang</a> · <a href="#earlier">Man On Man</a> · <a href="#earlier">Atlanta Symphony Hall</a> · <a href="#lizzo">Lizzo</a> · <a href="#lana-del-rey">Lana Del Rey</a> · <a href="#drama">Drama</a></li>
 </ul>
 <p class="dates">2017 to 2026 · New York · Cherokee, NC · Atlanta · Nashville</p>
 </section>
@@ -52,7 +52,19 @@ photoCount: 52
 
 <div class="photos photos-2"><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-strings-timpani-orchestra-above-atlanta-live-music.jpg" width="1012" height="1800" alt="Strings and timpani of the orchestra from above" loading="lazy" decoding="async"></figure><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-orchestra-audience-back-hall-atlanta-live-music.jpg" width="1012" height="1800" alt="Orchestra and audience from the back of the hall" loading="lazy" decoding="async"></figure></div>
 
-<h3>October 1, 2019</h3>
+<h3 id="lana-del-rey">Lana Del Rey, Portland, October 2019</h3>
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;background:#000;margin:0 0 1rem"><iframe src="https://www.youtube-nocookie.com/embed/CnODPJuQQTk" title="Lana Del Rey – Bartender (Live), Portland, October 2019" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p>“Bartender” was the highlight. It sounded just as good from the top floor.</p>
+
+<h3 id="lizzo">Lizzo, Charlotte, NC, October 2019</h3>
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;background:#000;margin:0 0 1rem"><iframe src="https://www.youtube-nocookie.com/embed/o2CFrObEPL0" title="Lizzo Gives the Crowd a Singing Lesson (Live), Charlotte, NC 2019" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p>A singing lesson for the whole arena, then a speech about loving yourself. <a href="https://youtu.be/bNLUvJNYG0E">Watch the speech</a>.</p>
+
+<h3 id="drama">Drama, Portland, October 1, 2019</h3>
+
+<div style="position:relative;width:100%;aspect-ratio:16/9;background:#000;margin:0 0 1rem"><iframe src="https://www.youtube-nocookie.com/embed/GlZFSLqKV3k" title="Drama – Give No F*cks (Live), Portland, October 2019" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 <figure class="wide"><img src="/photography/live-music/gary-crossey-singer-keyboard-player-under-violet-cyan-live-music.jpg" width="640" height="360" alt="Singer and keyboard player under violet and cyan spotlights" loading="lazy" decoding="async"></figure>
 
