@@ -30,6 +30,7 @@ const articles = defineCollection({
     tags: z.array(z.string()).default([]),
     wpId: z.number(),
     status: z.string().default('pulled'),
+    customHero: z.boolean().optional(), // the body supplies its own <header class="hero ..."> for the masthead
   }),
 });
 

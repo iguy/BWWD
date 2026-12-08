@@ -42,7 +42,10 @@ const heroAlt = art ? art.alt || art.caption || title : article.data.coverAlt ||
 // Music: a playable track grid sits beside the writing, not after it
 const tracksMatch = sleeve ? html.match(/<ul class="tracks">[\s\S]*?<\/ul>/) : null;
 const tracksHtml = tracksMatch?.[0] ?? '';
-const bodyHtml = tracksHtml ? html.replace(tracksHtml, '') : html;
+// Custom-designed pages: the body's own <header class="hero ..."> becomes the masthead
+const customHeroMatch = article.data.customHero ? html.match(/<header class="hero[\s\S]*?<\/header>/) : null;
+const customHero = customHeroMatch?.[0] ?? '';
+const bodyHtml = (tracksHtml ? html.replace(tracksHtml, '') : html).replace(customHero, '');
 const trackCount = (tracksHtml.match(/class="track[ "]/g) ?? []).length;
 const articleClass = ['article', gallery && 'article--gallery', sleeve && 'article--sleeve'].filter(Boolean).join(' ');
 const cover = absolute(heroSrc);
@@ -111,7 +114,9 @@ const jsonLd = {
 };
 ---
 <Layout title={`${title} — Better World With Design`} description={meta} image={cover} type="article" jsonLd={jsonLd}>
-  {gallery ? (
+  {customHero ? (
+    <Fragment slot="masthead" set:html={customHero} />
+  ) : gallery ? (
     <header class="hero hero--gallery" slot="masthead">
       <div class="hero__inner">
         <div class="hero__text">
@@ -169,7 +174,7 @@ const jsonLd = {
         </aside>
       </div>
     ) : (
-      <article class={articleClass} set:html={html} />
+      <article class={articleClass} set:html={bodyHtml} />
     )}
 
     {(tags.includes('Montaigne') || /^Montaigne\s*[–-]/i.test(title)) && <SeriesBanner current={article.data.slug} />}
