@@ -206,10 +206,10 @@ body:has(.tg-page) .tags, body:has(.tg-page) .pager { max-width: 1180px; padding
     const list = document.querySelector('.tg-q__list').outerHTML;
     const w = window.open('', '_blank'); if (!w) { window.print(); return; }
     w.document.write(`<!doctype html><html><head><meta charset="utf-8"><title>A Tree Grows in Brooklyn: discussion questions</title><style>
-      body{font:12pt/1.45 Georgia,serif;color:#111;margin:1.6cm 1.8cm}h1{font-size:20pt;margin:0 0 .2rem}p.sub{margin:0 0 1rem;color:#444}
-      ol{padding-left:1.4rem;margin:0}li{padding:.45rem 0;border-top:1px solid #bbb;break-inside:avoid}li:last-child{border-bottom:1px solid #bbb}
-      .tg-q__tag{display:block;font:700 8pt/1.2 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#555}
-      footer{margin-top:1rem;font-size:9pt;color:#555}@page{margin:0}</style></head><body>
+      body{font:10.5pt/1.35 Georgia,serif;color:#111;margin:0}h1{font-size:17pt;margin:0 0 .1rem}p.sub{margin:0 0 .6rem;color:#444;font-size:9.5pt}
+      ol{padding-left:1.4rem;margin:0}li{padding:.28rem 0;border-top:1px solid #bbb;break-inside:avoid}li:last-child{border-bottom:1px solid #bbb}
+      .tg-q__tag{display:block;font:700 7pt/1.2 Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#555;margin-bottom:.05rem}
+      footer{margin-top:.6rem;font-size:8pt;color:#555}@page{size:auto;margin:1.4cm 1.6cm}</style></head><body>
       <h1>A Tree Grows in Brooklyn</h1><p class="sub">Discussion questions · Betty Smith, 1943 · Contains spoilers</p>${list}
       <footer>From Gary Crossey’s review at betterworldwithdesign.com/a-tree-grows-in-brooklyn/</footer></body></html>`);
     w.document.close(); w.focus(); setTimeout(() => { w.print(); }, 250);
