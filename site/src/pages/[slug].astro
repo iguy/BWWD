@@ -3,6 +3,7 @@
 import Layout from '../layouts/Layout.astro';
 import { getArticles, mediaUrl, absolute, dateLabel, type Article } from '../lib/sections';
 import SeriesBanner from '../components/SeriesBanner.astro';
+import MediaBand from '../components/MediaBand.astro';
 import { cleanHtml, takeArt } from '../lib/clean';
 import '../styles/article.css';
 import metaDescriptions from '../data/meta.json';
@@ -22,7 +23,7 @@ export async function getStaticPaths() {
 
 interface Props { article: Article; newer?: Article; older?: Article }
 const { article, newer, older } = Astro.props;
-const { title, description, pubDate, updated, revised, tags } = article.data;
+const { title, description, pubDate, updated, revised, tags, audio, audioTitle, audioDuration, youtube, youtubeTitle, youtubeDate } = article.data;
 const revisedLabel = revised ? new Date(revised + '-15T12:00:00').toLocaleDateString('en-US', { month: 'long', year: 'numeric' }) : '';
 const section = article.section;
 const gallery = section.look === 'gallery';
@@ -79,7 +80,31 @@ const jsonLd = {
         author: article.data.author ? { '@type': 'Person', name: article.data.author } : undefined,
       } : article.data.band ? { '@id': url + '#band' } : undefined,
       mentions: article.data.playlist ? [{ '@id': url + '#playlist' }] : undefined,
+      associatedMedia: [audio && { '@id': url + '#audio' }, youtube && { '@id': url + '#video' }].filter(Boolean).length
+        ? [audio && { '@id': url + '#audio' }, youtube && { '@id': url + '#video' }].filter(Boolean) : undefined,
     },
+    ...(audio ? [{
+      '@type': 'AudioObject',
+      '@id': url + '#audio',
+      name: audioTitle || `${title} — audio deep dive`,
+      description: meta || undefined,
+      contentUrl: absolute(audio),
+      encodingFormat: audio.endsWith('.m4a') ? 'audio/mp4' : 'audio/mpeg',
+      duration: audioDuration,
+      inLanguage: 'en',
+      creator: { '@id': absolute('/about/') + '#gary' },
+    }] : []),
+    ...(youtube ? [{
+      '@type': 'VideoObject',
+      '@id': url + '#video',
+      name: youtubeTitle || title,
+      description: meta || undefined,
+      thumbnailUrl: `https://i.ytimg.com/vi/${youtube}/hqdefault.jpg`,
+      uploadDate: youtubeDate || updated || pubDate,
+      embedUrl: `https://www.youtube.com/embed/${youtube}`,
+      contentUrl: `https://www.youtube.com/watch?v=${youtube}`,
+      creator: { '@id': absolute('/about/') + '#gary' },
+    }] : []),
     ...(article.data.band ? [{
       '@type': 'MusicGroup',
       '@id': url + '#band',
@@ -165,6 +190,7 @@ const jsonLd = {
   )}
 
   <main>
+    <MediaBand audio={audio} audioTitle={audioTitle} youtube={youtube} youtubeTitle={youtubeTitle} title={title} />
     {tracksHtml ? (
       <div class="with-drops">
         <article class={articleClass} set:html={bodyHtml} />

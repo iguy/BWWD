@@ -17,6 +17,13 @@ tags: ["Book Review", "Betty Smith", "A Tree Grows in Brooklyn", "Francie Nolan"
 wpId: 5057
 status: "pulled"
 customHero: true
+# Listen & watch band — uncomment and fill once the files exist
+# audio: "/media/books/a-tree-grows-in-brooklyn/gary-crossey-audio-deep-dive-a-tree-grows-in-brooklyn.mp3"
+# audioTitle: "A Tree Grows in Brooklyn: the seven dodges — audio deep dive"
+# audioDuration: "PT15M"
+# youtube: "VIDEO_ID"
+# youtubeTitle: "A Tree Grows in Brooklyn Review: Why Betty Smith's Classic Is a Missed Opportunity"
+# youtubeDate: "2026-12-08"
 ---
 
 <header class="hero tg-hero">

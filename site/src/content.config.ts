@@ -30,6 +30,12 @@ const articles = defineCollection({
     tags: z.array(z.string()).default([]),
     wpId: z.number(),
     status: z.string().default('pulled'),
+    audio: z.string().optional(), // audio deep-dive file URL (AudioObject schema + player band)
+    audioTitle: z.string().optional(),
+    audioDuration: z.string().optional(), // ISO 8601, e.g. PT14M30S
+    youtube: z.string().optional(), // YouTube video ID (VideoObject schema + embed)
+    youtubeTitle: z.string().optional(),
+    youtubeDate: z.string().optional(), // upload date YYYY-MM-DD
     customHero: z.boolean().optional(), // the body supplies its own <header class="hero ..."> for the masthead
   }),
 });
