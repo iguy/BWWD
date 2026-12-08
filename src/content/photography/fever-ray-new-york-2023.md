@@ -6,12 +6,12 @@ cover: "/photography/live-music/gary-crossey-fever-ray-performing-live-stage-liv
 tags: ["live music"]
 theme: "dark"
 group: "live"
-coverPosition: "center 30%"
+coverPosition: "center 16%"
 photoCount: 13
 ---
 
 <section class="act bleed">
-<figure class="act-hero"><img src="/photography/live-music/gary-crossey-fever-ray-performing-live-stage-live-music.jpg" alt="Fever Ray performing live on stage" style="object-position:center 30%" decoding="async"><figcaption class="act-title"><span class="when">New York · May 2023</span><h2>Fever Ray</h2></figcaption></figure>
+<figure class="act-hero"><img src="/photography/live-music/gary-crossey-fever-ray-performing-live-stage-live-music.jpg" alt="Fever Ray performing live on stage" style="object-position:center 16%" decoding="async"><figcaption class="act-title"><span class="when">New York · May 2023</span><h2>Fever Ray</h2></figcaption></figure>
 <div class="act-body"><div class="clip"><figure><img src="/photography/live-music/gary-crossey-singer-white-suit-microphone-blue-light-new-york-live-music.jpg" alt="Singer in a white suit at the microphone in blue light" loading="lazy" decoding="async"></figure></div><div><p class="lede">Suits, dancers, chains and a halo.</p><p>Fever Ray in New York: theatre more than concert, every member of the band in costume and the whole hall lit like a fever dream. My live film of “Even It Out” is on <a href="https://www.youtube.com/@GaryCrossey">my YouTube channel</a>.</p></div></div>
 </section>
 

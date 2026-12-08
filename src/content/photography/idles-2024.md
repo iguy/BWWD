@@ -7,7 +7,7 @@ tags: ["live music"]
 theme: "dark"
 group: "live"
 coverPosition: "center 60%"
-photoCount: 6
+photoCount: 10
 ---
 
 <section class="act bleed">
@@ -23,5 +23,10 @@ photoCount: 6
 
 <div class="photos photos-2"><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-band-silhouetted-under-red-lit-warehouse-live-music.jpg" width="1012" height="1800" alt="Band silhouetted under a red-lit warehouse roof" loading="lazy" decoding="async"></figure><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-guitarist-under-blue-beams-steel-roofed-live-music.jpg" width="1012" height="1800" alt="Guitarist under blue beams in a steel-roofed hall" loading="lazy" decoding="async"></figure></div>
 
+
+
+<div class="photos photos-3"><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-crowd-surfer-holding-guitar-aloft-over-crowd-live-music.jpg" width="1012" height="1800" alt="A crowd-surfer holding a guitar up over the crowd" loading="lazy" decoding="async"></figure><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-fans-filming-stage-blue-light-live-music.jpg" width="1012" height="1800" alt="Fans filming the stage in blue light" loading="lazy" decoding="async"></figure><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-crowd-watching-band-from-floor-live-music.jpg" width="1012" height="1800" alt="The crowd watching the band from the floor" loading="lazy" decoding="async"></figure></div>
+
+<figure class="narrow"><img src="/photography/live-music/gary-crossey-walkway-tunnel-after-show-night-live-music.jpg" width="1012" height="1800" alt="The walkway tunnel out of the venue after the show" loading="lazy" decoding="async"><figcaption>The walk out, after the last song.</figcaption></figure>
 
 <p><a href="/live-music/">← All live shows</a></p>
