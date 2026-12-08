@@ -16,8 +16,8 @@ photoCount: 10
 </section>
 
 <section class="earlier"><h2>The concert film</h2>
-<div style="position:relative;width:100%;aspect-ratio:16/9;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/tZpCsnFACmc" title="IDLES Live 2024 | TANGK Tour Concert Film from the Floor" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-<p class="watch">Four minutes from the floor, September 14, 2024. <a href="https://youtu.be/tZpCsnFACmc">Watch on YouTube</a></p></section>
+<div style="position:relative;width:100%;aspect-ratio:16/9;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/N64UktfjO70" title="IDLES Live 2024 | TANGK Tour Concert Film from the Floor" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p class="watch">Four minutes from the floor, September 14, 2024. <a href="https://youtu.be/N64UktfjO70">Watch on YouTube</a></p></section>
 
 
 
