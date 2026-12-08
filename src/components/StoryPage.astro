@@ -20,7 +20,7 @@ const group = story.data.group;
 const siblings = group
   ? (await getCollection('photography', (s) => s.data.group === group && s.id !== story.id)).sort((a, b) => b.data.pubDate.localeCompare(a.data.pubDate))
   : [];
-const groupLabel = group === 'cities' ? 'Other cities' : group === 'rugby' ? 'More rugby' : 'More in this series';
+const groupLabel = group === 'cities' ? 'Other cities' : group === 'rugby' ? 'More rugby' : group === 'live' ? 'More live shows' : 'More in this series';
 const cover = absolute(story.data.cover);
 const dateLabel = new Date(pubDate + 'T12:00:00').toLocaleDateString('en-US', {
   month: 'long', day: 'numeric', year: 'numeric',
@@ -40,7 +40,7 @@ const jsonLd = {
 ---
 <Layout title={`${title} — Photography — Better World With Design`} description={description} image={cover} type="article" jsonLd={jsonLd} theme={story.data.theme}>
   <header class="story-head" slot="masthead">
-    <a class="back" href="/">← Photography</a>
+    {group === 'live' ? <a class="back" href="/live-music/">← Live Music</a> : <a class="back" href="/">← Photography</a>}
     <h1>{title}</h1>
     <p class="meta">Gary Crossey · {photoCount ? `${dateLabel} · ${photoCount} ${photoCount === 1 ? 'photograph' : 'photographs'}` : 'Ranked by viewers'}</p>
   </header>
@@ -439,4 +439,55 @@ const jsonLd = {
   .group-meta { display: block; margin-top: 0.7rem; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); }
   .group-name { display: block; font-family: var(--font-display); font-size: 1.35rem; line-height: 1.2; margin-top: 0.2rem; }
   .group-card:hover .group-name { color: var(--brass); }
+
+  /* Lineup layout (festival-style show sections) */
+  .story :global(.bleed) { width: 100vw; max-width: none; margin-left: calc(50% - 50vw) !important; margin-right: calc(50% - 50vw) !important; }
+  .story :global(.lineup-poster) { background: #0d0b0a; color: #efe6d6; text-align: center; padding: clamp(3rem, 8vw, 6rem) 16px; margin: 0 0 0; }
+  .story :global(.lineup-poster .kicker) { font-size: 0.78rem; letter-spacing: 0.32em; text-transform: uppercase; color: #c8813a; margin: 0 auto 1.2rem; max-width: none; }
+  .story :global(.lineup-poster .bill) { list-style: none; padding: 0; margin: 0 auto; max-width: 1100px; }
+  .story :global(.lineup-poster .bill li) { font-family: var(--font-display); line-height: 1.02; margin: 0.15em 0; }
+  .story :global(.lineup-poster .bill li a) { color: inherit; text-decoration: none; }
+  .story :global(.lineup-poster .bill li a:hover) { color: #c8813a; }
+  .story :global(.lineup-poster .bill .head) { font-size: clamp(2.4rem, 8vw, 6rem); font-weight: 700; text-transform: uppercase; letter-spacing: -0.01em; }
+  .story :global(.lineup-poster .bill .sub) { font-size: clamp(1.3rem, 3.4vw, 2.4rem); text-transform: uppercase; color: #cdbfa6; }
+  .story :global(.lineup-poster .bill .small) { font-size: clamp(0.95rem, 2vw, 1.25rem); text-transform: uppercase; letter-spacing: 0.08em; color: #a8987f; }
+  .story :global(.lineup-poster .dates) { font-size: 0.95rem; color: #a8987f; margin: 1.6rem auto 0; max-width: none; }
+  .story :global(.act) { background: #0d0b0a; color: #efe6d6; margin: 0; }
+  .story :global(.act-hero) { position: relative; height: min(78vh, 760px); overflow: hidden; margin: 0; max-width: none; }
+  .story :global(.act-hero img) { width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: center 35%; cursor: zoom-in; }
+  .story :global(.act-hero::after) { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13,11,10,0) 45%, rgba(13,11,10,0.92) 100%); pointer-events: none; }
+  .story :global(.act-title) { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 0 clamp(16px, 5vw, 64px) clamp(1.5rem, 4vw, 3rem); max-width: none; pointer-events: none; }
+  .story :global(.act-title .when) { display: block; font-size: 0.8rem; letter-spacing: 0.28em; text-transform: uppercase; color: #c8813a; margin-bottom: 0.4rem; }
+  .story :global(.act-title h2) { font-size: clamp(2.6rem, 9vw, 7rem); line-height: 0.95; margin: 0; max-width: none; color: #efe6d6; text-transform: uppercase; letter-spacing: -0.01em; }
+  .story :global(.act-body) { max-width: var(--wide); margin: 0 auto; padding: 2.5rem 16px 3.5rem; display: grid; grid-template-columns: minmax(0, 360px) 1fr; gap: 2.5rem; align-items: start; }
+  .story :global(.act-body p) { color: #d9ccb4; max-width: none; margin: 0 0 1em; }
+  .story :global(.act-body .lede) { color: #efe6d6; }
+  .story :global(.act video) { width: 100%; height: auto; display: block; background: #000; border-radius: 4px; }
+  .story :global(.act .yt) { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 0 0 1.5rem; }
+  .story :global(.act .yt iframe) { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .story :global(.act .strip) { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 1.25rem 0 0; }
+  .story :global(.act .strip figure), .story :global(.act .clip figure) { margin: 0; max-width: none; }
+  .story :global(.act .strip img) { aspect-ratio: 4 / 5; object-fit: cover; height: 100%; }
+  .story :global(.act .watch) { font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; color: #a8987f; margin: 0.6rem 0 0; }
+  .story :global(.act + .act) { border-top: 1px solid #2a2420; }
+  .story :global(.earlier) { max-width: var(--wide); margin: 0 auto; padding: 3.5rem 16px 1rem; }
+  .story :global(.earlier > h2) { font-size: 0.85rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--brass); font-family: var(--font-body); }
+  .story :global(.earlier h3) { font-size: 1.35rem; margin: 2.5rem auto 0.75rem; }
+  @media (max-width: 800px) {
+    .story :global(.act-body) { grid-template-columns: 1fr; }
+    .story :global(.act-body .clip) { max-width: 420px; margin: 0 auto; }
+    .story :global(.act-hero) { height: 62vh; }
+  }
+  :global(body) { overflow-x: clip; }
+  .story :global(.show-card) { display: block; position: relative; height: min(72vh, 680px); overflow: hidden; color: #efe6d6; text-decoration: none; background: #0d0b0a; border-top: 1px solid #2a2420; }
+  .story :global(.show-card img) { width: 100%; height: 100%; max-width: none; object-fit: cover; transition: transform 0.8s ease, opacity 0.3s; cursor: pointer; }
+  .story :global(.show-card:hover img) { transform: scale(1.03); opacity: 0.9; }
+  .story :global(.show-card::after) { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(13,11,10,0) 40%, rgba(13,11,10,0.9) 100%); }
+  .story :global(.show-meta) { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; padding: 0 clamp(16px, 5vw, 64px) clamp(1.5rem, 4vw, 3rem); display: block; }
+  .story :global(.show-meta > span) { display: block; }
+  .story :global(.show-meta .when) { font-size: 0.8rem; letter-spacing: 0.28em; text-transform: uppercase; color: #c8813a; margin-bottom: 0.4rem; }
+  .story :global(.show-name) { font-family: var(--font-display); font-size: clamp(2.6rem, 9vw, 7rem); line-height: 0.95; text-transform: uppercase; letter-spacing: -0.01em; }
+  .story :global(.show-tag) { font-size: 1.15rem; color: #d9ccb4; margin-top: 0.6rem; max-width: 40ch; }
+  .story :global(.show-go) { font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; color: #c8813a; margin-top: 1rem; }
+  .story :global(.show-card:hover .show-go) { color: #efe6d6; }
 </style>
