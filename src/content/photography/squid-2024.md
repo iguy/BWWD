@@ -16,8 +16,8 @@ photoCount: 1
 </section>
 
 <section class="earlier"><h2>The film</h2>
-<div style="position:relative;width:100%;aspect-ratio:16/9;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/RMd1L_vqvIU" title="Squid Live 2024 | Short Concert Film with Brass, Blue Light and Pattern Photography" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
-<p class="watch">Squid, February 6, 2024. Two minutes from the floor, cut with my pattern photographs: brass, steel, light. <a href="https://youtu.be/RMd1L_vqvIU">Watch on YouTube</a></p></section>
+<div style="position:relative;width:100%;aspect-ratio:16/9;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/nnDiwvNzt2I" title="Squid Live 2024 | Short Concert Film with Brass, Blue Light and Pattern Photography" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p class="watch">Squid, February 6, 2024. Two minutes from the floor, cut with my pattern photographs: brass, steel, light. <a href="https://youtu.be/nnDiwvNzt2I">Watch on YouTube</a></p></section>
 
 
 <figure class="narrow"><img src="/photography/live-music/gary-crossey-squid-trumpet-guitarist-blue-stage-light-live-music.jpg" width="1012" height="1800" alt="Squid trumpet player and guitarist under blue stage lights" loading="lazy" decoding="async"></figure>
