@@ -15,6 +15,10 @@ photoCount: 1
 <div class="act-body"><div class="clip"><video autoplay muted loop playsinline controls preload="metadata" poster="/photography/live-music/gary-crossey-squid-live-clip-live-music-poster.jpg" src="/photography/live-music/gary-crossey-squid-live-clip-live-music.mp4"></video><p class="watch">Squid, live. Tap for sound</p></div><div><p class="lede">Brass, blue light and a band that plays like a machine.</p><p>The UK five-piece on a Tuesday night: trumpet over drums, everyone singing, and the stage washed in deep blue the whole set.</p></div></div>
 </section>
 
+<section class="earlier"><h2>The film</h2>
+<video controls playsinline preload="metadata" poster="/photography/live-music/gary-crossey-squid-film-live-music-poster.jpg" src="/photography/live-music/gary-crossey-squid-film-live-music.mp4" style="width:100%;height:auto;background:#000"></video>
+<p class="watch">Squid, February 6, 2024. Two minutes from the floor, cut with my pattern photographs: brass, steel, light.</p></section>
+
 
 <figure class="narrow"><img src="/photography/live-music/gary-crossey-squid-trumpet-guitarist-blue-stage-light-live-music.jpg" width="1012" height="1800" alt="Squid trumpet player and guitarist under blue stage lights" loading="lazy" decoding="async"></figure>
 
