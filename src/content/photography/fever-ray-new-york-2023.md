@@ -16,7 +16,7 @@ photoCount: 13
 </section>
 
 <section class="earlier"><h2>Even It Out, live</h2>
-<div style="position:relative;width:100%;max-width:560px;margin:0 auto;aspect-ratio:9/16;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/qDZ4ctFh8fU" title="Fever Ray – Even It Out (Live), New York City, May 2023" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div style="position:relative;width:100%;aspect-ratio:16/9;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/qDZ4ctFh8fU" title="Fever Ray – Even It Out (Live), New York City, May 2023" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 <p class="watch">Fever Ray, “Even It Out”, New York, May 2023. <a href="https://youtu.be/qDZ4ctFh8fU">Watch on YouTube</a></p></section>
 
 <figure class="wide"><img src="/photography/live-music/gary-crossey-fever-ray-performing-live-stage-live-music.jpg" alt="Fever Ray performing live on stage" loading="lazy" decoding="async"><figcaption>Fever Ray</figcaption></figure>
