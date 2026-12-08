@@ -15,6 +15,10 @@ photoCount: 10
 <div class="act-body"><div class="clip"><video autoplay muted loop playsinline controls preload="metadata" poster="/photography/live-music/gary-crossey-idles-live-clip-live-music-poster.jpg" src="/photography/live-music/gary-crossey-idles-live-clip-live-music.mp4"></video><p class="watch">IDLES, live. Tap for sound</p></div><div><p class="lede">The TANGK tour, and a crowd that never stopped moving.</p><p>IDLES toured North America in 2024 behind their album TANGK. I filmed from the floor: the walk in at dusk, the haze, the crowd-surfers and a frontman who never stood still.</p></div></div>
 </section>
 
+<section class="earlier"><h2>The concert film</h2>
+<div style="position:relative;width:100%;aspect-ratio:16/9;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/TFVRTm_NRBo" title="IDLES Live 2024 | TANGK Tour Concert Film from the Floor" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<p class="watch">Four minutes from the floor, September 14, 2024. <a href="https://youtu.be/TFVRTm_NRBo">Watch on YouTube</a></p></section>
+
 
 
 <figure class="wide"><img src="/photography/live-music/gary-crossey-festival-crowd-packed-front-stage-dusk-live-music.jpg" width="1800" height="1013" alt="Festival crowd packed in front of the stage at dusk" loading="lazy" decoding="async"></figure>
