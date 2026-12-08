@@ -143,7 +143,7 @@ body:has(.tg-page) .tags, body:has(.tg-page) .pager { max-width: 1180px; padding
 <script>
 (() => {
   const vids = document.querySelectorAll('.tg-window video, .tg-pane video');
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { vids.forEach((v) => { v.removeAttribute('autoplay'); v.pause(); }); return; }
+  vids.forEach((v) => { v.muted = true; });
   // Play panes only while on screen
   const io = new IntersectionObserver((es) => es.forEach((e) => { e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause(); }), { rootMargin: '120px' });
   vids.forEach((v) => io.observe(v));
