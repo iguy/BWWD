@@ -6,7 +6,7 @@ import json, os, re
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PER_STORY = 6
+PER_STORY = 8
 GROUPS = {
     'cities': 'Cities', 'rugby': 'Rugby', 'live': 'Live music',
 }
@@ -14,6 +14,7 @@ BY_STORY = {
     'live-music': 'Live music', 'patterns': 'Pattern & form', 'minimalist': 'Pattern & form',
     'smoke-photography': 'Pattern & form', 'colour': 'Pattern & form', 'two-up-photography': 'Pattern & form',
     'people': 'People', 'asheville-pride': 'People', 'spring-fling-2023': 'People', 'sandy-mush-community-center': 'People',
+    'food': 'Food',
     'fog-lifting': 'Nature', 'fallen': 'Nature', 'big-skies': 'Nature', 'animals-we-live-with': 'Nature',
 }
 SKIP = {'azelia-design-portfolio', 'best-of'}
