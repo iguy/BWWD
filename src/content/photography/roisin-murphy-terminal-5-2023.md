@@ -7,7 +7,7 @@ tags: ["live music"]
 theme: "dark"
 group: "live"
 coverPosition: "center 35%"
-photoCount: 4
+photoCount: 6
 ---
 
 <section class="act bleed">
@@ -22,6 +22,8 @@ photoCount: 4
 
 
 <div class="photos photos-3"><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-singer-blue-suit-hat-centre-stage-live-music.jpg" width="1012" height="1800" alt="Singer in a blue suit and hat centre stage in pink haze" loading="lazy" decoding="async"></figure><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-singer-long-blue-dress-beside-bright-live-music.jpg" width="1012" height="1800" alt="Singer in a long blue dress beside a bright projection screen" loading="lazy" decoding="async"></figure><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-guitarist-keyboard-rig-blue-light-live-music.jpg" width="1012" height="1800" alt="Guitarist at a keyboard rig in blue light" loading="lazy" decoding="async"></figure></div>
+
+<div class="photos photos-2"><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-singer-violet-costume-crossing-pink-beams-new-york-live-music.jpg" width="1012" height="1800" alt="Singer in a violet costume under crossing pink stage beams" loading="lazy" decoding="async"></figure><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-band-keyboards-drums-deep-blue-light-new-york-live-music.jpg" width="1012" height="1800" alt="Band at keyboards and drums in deep blue light" loading="lazy" decoding="async"></figure></div>
 
 <figure class="wide"><img src="/photography/live-music/gary-crossey-singer-sculpted-violet-costume-before-giant-live-music.jpg" width="1800" height="1013" alt="Singer in a sculpted violet costume before a giant video screen" loading="lazy" decoding="async"></figure>
 
