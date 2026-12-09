@@ -1,0 +1,163 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { sortedStories, storyPath, absolute, SITE } from '../lib/stories';
+
+const stories = await sortedStories();
+const byId = Object.fromEntries(stories.map((s) => [s.id, s]));
+const totalPhotos = stories.reduce((n, s) => n + s.data.photoCount, 0);
+const years = stories.map((s) => s.data.pubDate.slice(0, 4)).sort();
+
+// What I shoot: one genre per row, each with a story that shows it best.
+const genres = [
+  { title: 'Live music', text: 'Front of the stage, in the dark, waiting for the moment the light and the face line up.', id: 'live-music' },
+  { title: 'Rugby and sport', text: 'Close to the action on the touchline, where the effort shows on people’s faces.', id: 'beer-city-7s-rugby-tournament' },
+  { title: 'Cities and architecture', text: 'Slowing down in a city on my own and looking up: the line, the grid, the repeat.', id: 'chicago-architecture' },
+  { title: 'People and community', text: 'Pride, festivals and community days, where the people are the story.', id: 'asheville-pride' },
+  { title: 'Pattern and form', text: 'Cropping in until only the repeat is left, then looking for the one thing that breaks it.', id: 'patterns' },
+  { title: 'Landscape', text: 'The mountains and valleys of Western North Carolina, mostly at the edges of the day.', id: 'fog-lifting' },
+].filter((g) => byId[g.id]);
+
+const artists = [
+  ['Róisín Murphy', 'roisin-murphy-terminal-5-2023'],
+  ['Fever Ray', 'fever-ray-new-york-2023'],
+  ['IDLES', 'idles-2024'],
+  ['Squid', 'squid-2024'],
+  ['George Clinton & P-Funk', 'george-clinton-p-funk-cherokee-2024'],
+  ['Fruit Bats & Sarah Klang', 'fruit-bats-sarah-klang-2026'],
+].filter(([, id]) => byId[id]);
+
+const strip = ['live-music', 'chicago-architecture', 'asheville-pride', 'patterns', 'beer-city-7s-rugby-tournament', 'new-york-2023']
+  .map((id) => byId[id]).filter(Boolean);
+
+const title = 'About Gary Crossey, photographer — Photography — Better World With Design';
+const description = `Gary Crossey photographs live music, rugby, cities, people and pattern from his base near Asheville, North Carolina. ${stories.length} photo stories and ${totalPhotos} photographs.`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  url: `${SITE}/about/`,
+  mainEntity: {
+    '@type': 'Person',
+    name: 'Gary Crossey',
+    jobTitle: 'Photographer and designer',
+    homeLocation: { '@type': 'Place', name: 'Asheville, North Carolina' },
+    birthPlace: { '@type': 'Place', name: 'Belfast' },
+    url: `${SITE}/about/`,
+    sameAs: ['https://betterworldwithdesign.com/', 'https://irishguydesign.studio/'],
+    image: absolute(strip[0]?.data.cover ?? ''),
+  },
+};
+---
+
+<Layout title={title} description={description}>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />
+
+  <header class="ab-head" slot="masthead">
+    <a class="back" href="/">← Photography</a>
+    <h1>Gary Crossey,<br /><em>photographer.</em></h1>
+    <p class="meta">Live music · Rugby · Cities · People · Pattern · Based near Asheville, North Carolina</p>
+    <ul class="ab-strip" aria-hidden="true">
+      {strip.map((s) => <li><img src={s.data.cover} alt="" loading="eager" decoding="async" style={s.data.coverPosition ? `object-position:${s.data.coverPosition}` : undefined} /></li>)}
+    </ul>
+  </header>
+
+  <main class="ab">
+    <section class="ab-intro">
+      <p class="lede">I photograph the things most people walk past, and the moments that don’t come twice.</p>
+      <div class="ab-cols">
+        <p>I’m Gary Crossey. I was born in Belfast and live on a farm in the Sandy Mush valley outside Asheville, North Carolina. I’ve run Irishguy Design Studio for more than two decades, and photography is where the design eye goes when it’s off the clock.</p>
+        <p>I work in two ways. On my own in a city, I slow down and look up for structure: the line, the grid, the repetition. At gigs, matches and community events I stay close to the action, because the people are the story. Either way I’m looking for the one thing that breaks the pattern. In buildings that’s light. In people it’s expression.</p>
+      </div>
+      <dl class="ab-stats">
+        <div><dt>Photo stories</dt><dd>{stories.length}</dd></div>
+        <div><dt>Photographs</dt><dd>{totalPhotos}</dd></div>
+        <div><dt>Years on this site</dt><dd>{years[0]}–{years[years.length - 1]}</dd></div>
+      </dl>
+    </section>
+
+    <section class="ab-genres" aria-labelledby="g-h">
+      <h2 id="g-h">What I shoot</h2>
+      <ul>
+        {genres.map((g, i) => {
+          const s = byId[g.id];
+          return (
+            <li class={i % 2 ? 'flip' : undefined}>
+              <a href={storyPath(s)}>
+                <img src={s.data.cover} alt={`${g.title}: ${s.data.title}`} loading="lazy" decoding="async" style={s.data.coverPosition ? `object-position:${s.data.coverPosition}` : undefined} />
+                <div>
+                  <p class="num">0{i + 1}</p>
+                  <h3>{g.title}</h3>
+                  <p>{g.text}</p>
+                  <span class="more">See {s.data.title} →</span>
+                </div>
+              </a>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+
+    {artists.length > 0 && (
+      <section class="ab-artists" aria-labelledby="a-h">
+        <h2 id="a-h">On stage, through my lens</h2>
+        <ul>
+          {artists.map(([name, id]) => <li><a href={storyPath(byId[id])}>{name}</a></li>)}
+        </ul>
+      </section>
+    )}
+
+    <section class="ab-cta">
+      <h2>Have something worth photographing?</h2>
+      <p>Events, sports, portraits and performers, in and around Asheville and beyond.</p>
+      <a class="btn-book" href="/book/">Book a photo session →</a>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  .ab-head { max-width: var(--wide); margin: 0 auto; padding: 2.75rem 1.5rem 0; }
+  .back { font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; text-decoration: none; color: #c8813a; }
+  .back:hover { color: #efe6d6; }
+  .ab-head h1 { font-size: clamp(2.8rem, 8vw, 5.5rem); line-height: .95; margin: 1rem 0 .9rem; color: #efe6d6; font-weight: 400; }
+  .ab-head h1 em { color: #c79d4f; }
+  .meta { margin: 0; color: #a8987f; font-size: .95rem; }
+  .ab-strip { list-style: none; margin: 2.25rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; }
+  .ab-strip li { aspect-ratio: 3 / 4; overflow: hidden; border-radius: 8px 8px 0 0; }
+  .ab-strip img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s; }
+  .ab-strip li:hover img { transform: scale(1.06); }
+  @media (max-width: 700px) { .ab-strip { grid-template-columns: repeat(3, 1fr); } .ab-strip li:nth-child(n+4) { display: none; } }
+
+  .ab { max-width: var(--wide); margin: 0 auto; padding: 0 1.5rem 5rem; }
+  .ab-intro { padding: 3.5rem 0 1rem; }
+  .lede { font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.25; max-width: 28ch; margin: 0 0 2rem; }
+  .ab-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 3rem; }
+  .ab-cols p { margin: 0; color: var(--ink-soft); font-size: 1.05rem; }
+  @media (max-width: 760px) { .ab-cols { grid-template-columns: 1fr; } }
+  .ab-stats { display: flex; flex-wrap: wrap; gap: 1rem 3rem; margin: 2.5rem 0 0; padding: 1.25rem 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .ab-stats div { display: flex; flex-direction: column-reverse; }
+  .ab-stats dt { font: 600 .7rem/1 'Jost', 'Futura', sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); margin-top: .4rem; }
+  .ab-stats dd { margin: 0; font-family: var(--font-display); font-size: 2.2rem; line-height: 1; color: var(--brass); }
+
+  .ab-genres h2, .ab-artists h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 4.5rem 0 1.75rem; }
+  .ab-genres ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2.5rem; }
+  .ab-genres a { display: grid; grid-template-columns: 3fr 2fr; gap: 2.5rem; align-items: center; text-decoration: none; color: inherit; }
+  .ab-genres li.flip a { grid-template-columns: 2fr 3fr; }
+  .ab-genres li.flip img { order: 2; }
+  .ab-genres img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 10px; transition: transform .5s; }
+  .ab-genres a:hover img { transform: scale(1.02); }
+  .ab-genres .num { font: 600 .72rem/1 'Jost', 'Futura', sans-serif; letter-spacing: .2em; color: var(--brass); margin: 0 0 .6rem; }
+  .ab-genres h3 { font-size: clamp(1.6rem, 3vw, 2.3rem); margin: 0 0 .6rem; }
+  .ab-genres p { margin: 0; color: var(--ink-soft); }
+  .ab-genres .more { display: inline-block; margin-top: 1rem; color: var(--brass); font-weight: 600; }
+  .ab-genres a:hover h3 { color: var(--brass); }
+  @media (max-width: 760px) { .ab-genres a, .ab-genres li.flip a { grid-template-columns: 1fr; gap: 1rem; } .ab-genres li.flip img { order: 0; } }
+
+  .ab-artists ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .6rem; }
+  .ab-artists a { display: inline-block; padding: .7rem 1.1rem; border: 1px solid var(--rule); border-radius: 999px; text-decoration: none; color: var(--ink); font-family: var(--font-display); font-size: 1.15rem; transition: background .2s, color .2s; }
+  .ab-artists a:hover { background: var(--ink); color: var(--paper); }
+
+  .ab-cta { margin-top: 5rem; padding: 3rem; border-radius: 10px; background: #1c2b33; color: #ece4d2; }
+  .ab-cta h2 { margin: 0 0 .5rem; color: #ece4d2; font-size: clamp(1.8rem, 4vw, 2.6rem); }
+  .ab-cta p { margin: 0 0 1.5rem; color: #cfc8bb; }
+  .btn-book { display: inline-block; padding: .85rem 1.3rem; background: #a9503d; color: #ece4d2; text-decoration: none; font: 600 .8rem/1 'Jost', 'Futura', sans-serif; letter-spacing: .14em; text-transform: uppercase; border-radius: 6px; }
+  .btn-book:hover { background: #c79d4f; color: #2a2622; }
+</style>
