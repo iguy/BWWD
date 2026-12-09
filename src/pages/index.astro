@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import { sortedStories, storyPath, absolute } from '../lib/stories';
+import PhotoSphere from '../components/PhotoSphere.astro';
 
 const stories = await sortedStories();
 // Best of (the viewer-ranked gallery) is always the lead card; everything else follows in order.
@@ -92,6 +93,8 @@ const mail = 'mailto:garycrossey@irishguy.us?subject=Photography';
         <span class="more">View the series →</span>
       </div>
     </a>
+
+    <PhotoSphere />
 
     <div class="section-head">
       <h2>Photo stories</h2>

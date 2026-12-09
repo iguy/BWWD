@@ -1,0 +1,176 @@
+---
+// Photo sphere: photographs floating on a 3D sphere.
+// Drag/swipe to spin, click a photo to open it, filter by subject.
+// Data comes from src/data/sphere.json (built by scripts/make-sphere.py).
+import items from '../data/sphere.json';
+const types = [...new Set(items.map((i) => i.type))];
+---
+
+<section class="ps" aria-labelledby="ps-h">
+  <div class="ps-head">
+    <h2 id="ps-h">Spin the archive</h2>
+    <div class="ps-chips" role="toolbar" aria-label="Filter the sphere">
+      <button type="button" class="ps-chip is-on" data-type="all" aria-pressed="true">All <span>{items.length}</span></button>
+      {types.map((t) => (
+        <button type="button" class="ps-chip" data-type={t} aria-pressed="false">{t} <span>{items.filter((i) => i.type === t).length}</span></button>
+      ))}
+    </div>
+  </div>
+
+  <div class="ps-stage" tabindex="0" aria-describedby="ps-help">
+    <ul class="ps-items">
+      {items.map((it, i) => (
+        <li class="ps-item" data-type={it.type} data-i={i}>
+          <button type="button" class="ps-btn" data-full={it.full} data-alt={it.alt} data-story={it.story} data-href={it.href} aria-label={`Open: ${it.alt} (${it.story})`}>
+            <img src={it.thumb} alt="" loading="lazy" decoding="async" draggable="false" width="300" height="300" />
+          </button>
+        </li>
+      ))}
+    </ul>
+    <p id="ps-help" class="ps-help">Drag to spin · Click a photo to open it</p>
+  </div>
+
+  <dialog class="ps-dialog" aria-label="Photograph">
+    <div class="ps-box">
+      <button type="button" class="ps-close" aria-label="Close">×</button>
+      <img class="ps-big" src="" alt="" />
+      <p class="ps-cap"><span class="ps-story"></span> <a class="ps-link" href="/">View the story →</a></p>
+    </div>
+  </dialog>
+</section>
+
+<style>
+  .ps { margin: 4.5rem 0 0; }
+  .ps-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1.25rem; }
+  .ps-head h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.6rem); }
+  .ps-chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .ps-chip { font: 600 .72rem/1 'Jost', 'Futura', 'Century Gothic', sans-serif; letter-spacing: .14em; text-transform: uppercase; padding: .6rem .85rem; border: 1px solid var(--rule, #cbbd9e); background: transparent; color: var(--ink, #1c2b33); border-radius: 999px; cursor: pointer; transition: background .2s, color .2s, transform .2s; }
+  .ps-chip span { opacity: .55; margin-left: .3rem; }
+  .ps-chip:hover { transform: translateY(-2px); }
+  .ps-chip.is-on { background: var(--ink, #1c2b33); color: var(--paper, #ece4d2); border-color: var(--ink, #1c2b33); }
+  .ps-stage { position: relative; width: 100%; aspect-ratio: 16 / 10; max-height: 82vh; overflow: hidden; background: #141210; border-radius: 10px; touch-action: none; user-select: none; cursor: grab; }
+  .ps-stage:active { cursor: grabbing; }
+  .ps-stage:focus-visible { outline: 3px solid var(--brass, #7a5518); outline-offset: 3px; }
+  @media (max-width: 700px) { .ps-stage { aspect-ratio: 1; } }
+  .ps-items { position: absolute; inset: 0; margin: 0; padding: 0; list-style: none; }
+  .ps-item { position: absolute; left: 50%; top: 50%; width: var(--ps-size, 90px); height: var(--ps-size, 90px); margin: calc(var(--ps-size, 90px) / -2) 0 0 calc(var(--ps-size, 90px) / -2); will-change: transform, opacity; transition: opacity .4s; }
+  .ps-item.is-off { opacity: 0 !important; pointer-events: none; }
+  .ps-btn { display: block; width: 100%; height: 100%; padding: 0; border: 0; border-radius: 8px; overflow: hidden; background: #2a2622; cursor: pointer; transition: transform .2s; }
+  .ps-btn:hover { transform: scale(1.12); }
+  .ps-btn:focus-visible { outline: 3px solid var(--brass, #7a5518); }
+  .ps-btn img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+  .ps-help { position: absolute; bottom: .8rem; left: 50%; transform: translateX(-50%); margin: 0; z-index: 2000; white-space: nowrap; pointer-events: none; font: 600 .65rem/1 'Jost', 'Futura', sans-serif; letter-spacing: .16em; text-transform: uppercase; color: rgba(236, 228, 210, .6); }
+  .ps-dialog { padding: 0; border: 0; background: transparent; max-width: 94vw; max-height: 94vh; }
+  .ps-dialog::backdrop { background: rgba(20, 18, 16, .92); }
+  .ps-box { position: relative; background: #141210; border-radius: 10px; padding: 1rem; }
+  .ps-big { display: block; max-width: 88vw; max-height: 80vh; width: auto; height: auto; margin: 0 auto; border-radius: 6px; }
+  .ps-cap { margin: .8rem 0 0; display: flex; justify-content: space-between; gap: 1rem; font: 600 .72rem/1.3 'Jost', 'Futura', sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #ece4d2; }
+  .ps-link { color: #d8b26a; text-decoration: none; }
+  .ps-link:hover { text-decoration: underline; }
+  .ps-close { position: absolute; top: .5rem; right: .5rem; width: 2.4rem; height: 2.4rem; border: 0; border-radius: 999px; background: rgba(236, 228, 210, .15); color: #ece4d2; font-size: 1.4rem; cursor: pointer; z-index: 1; }
+  .ps-close:hover { background: rgba(236, 228, 210, .3); }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.ps').forEach((wrap) => {
+    const stage = wrap.querySelector<HTMLElement>('.ps-stage')!;
+    const all = [...wrap.querySelectorAll<HTMLElement>('.ps-item')];
+    const chips = [...wrap.querySelectorAll<HTMLButtonElement>('.ps-chip')];
+    const dlg = wrap.querySelector<HTMLDialogElement>('.ps-dialog')!;
+    const big = wrap.querySelector<HTMLImageElement>('.ps-big')!;
+    const story = wrap.querySelector<HTMLElement>('.ps-story')!;
+    const link = wrap.querySelector<HTMLAnchorElement>('.ps-link')!;
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let active = all.slice();
+    let pts: { x: number; y: number; z: number }[] = [];
+    const layout = () => {
+      const n = active.length;
+      const golden = Math.PI * (3 - Math.sqrt(5));
+      pts = active.map((_, i) => {
+        const y = n === 1 ? 0 : 1 - (i / (n - 1)) * 2;
+        const r = Math.sqrt(1 - y * y);
+        return { x: Math.cos(golden * i) * r, y, z: Math.sin(golden * i) * r };
+      });
+      const R = Math.min(stage.clientWidth, stage.clientHeight) * 0.42;
+      wrap.style.setProperty('--ps-size', `${Math.max(40, Math.min(120, (R * 1.9) / Math.sqrt(n)))}px`);
+    };
+
+    let rx = -0.25, ry = 0, vx = 0, vy = reduce ? 0 : 0.0025;
+    const render = () => {
+      const R = Math.min(stage.clientWidth, stage.clientHeight) * 0.42;
+      const cx = Math.cos(rx), sx = Math.sin(rx), cy = Math.cos(ry), sy = Math.sin(ry);
+      active.forEach((el, i) => {
+        const p = pts[i];
+        const x1 = p.x * cy + p.z * sy, z1 = -p.x * sy + p.z * cy;
+        const y2 = p.y * cx - z1 * sx, z2 = p.y * sx + z1 * cx;
+        const d = (z2 + 1) / 2;
+        el.style.transform = `translate3d(${x1 * R}px, ${y2 * R}px, 0) scale(${0.4 + d * 0.8})`;
+        el.style.zIndex = String(Math.round(d * 1000));
+        el.style.opacity = String(0.12 + d * 0.88);
+        el.style.filter = d < 0.35 ? 'grayscale(.6) blur(1px)' : 'none';
+      });
+    };
+
+    let dragging = false, lx = 0, ly = 0, moved = 0;
+    stage.addEventListener('pointerdown', (e) => { dragging = true; moved = 0; lx = e.clientX; ly = e.clientY; });
+    stage.addEventListener('pointermove', (e) => {
+      if (!dragging) return;
+      const dx = e.clientX - lx, dy = e.clientY - ly;
+      moved += Math.abs(dx) + Math.abs(dy);
+      if (moved > 8 && !stage.hasPointerCapture(e.pointerId)) stage.setPointerCapture(e.pointerId);
+      vy = dx * 0.0009; vx = -dy * 0.0009;
+      ry += dx * 0.006; rx -= dy * 0.006;
+      lx = e.clientX; ly = e.clientY;
+    });
+    const end = () => { dragging = false; };
+    stage.addEventListener('pointerup', end);
+    stage.addEventListener('pointercancel', end);
+    stage.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') ry -= 0.2;
+      if (e.key === 'ArrowRight') ry += 0.2;
+      if (e.key === 'ArrowUp') rx += 0.2;
+      if (e.key === 'ArrowDown') rx -= 0.2;
+    });
+
+    let visible = false, running = false;
+    const tick = () => {
+      if (!dragging) {
+        ry += vy; rx += vx; vx *= 0.96;
+        vy = vy * 0.97 + (reduce ? 0 : 0.0025) * 0.03;
+        rx = Math.max(-1.2, Math.min(1.2, rx));
+      }
+      render();
+      if (visible) requestAnimationFrame(tick); else running = false;
+    };
+    new IntersectionObserver(([e]) => {
+      visible = e.isIntersecting;
+      if (visible && !running) { running = true; requestAnimationFrame(tick); }
+    }).observe(stage);
+
+    wrap.querySelectorAll<HTMLButtonElement>('.ps-btn').forEach((b) => {
+      b.addEventListener('click', (e) => {
+        if (moved > 8) { e.preventDefault(); return; }
+        big.src = b.dataset.full ?? ''; big.alt = b.dataset.alt ?? '';
+        story.textContent = b.dataset.story ?? '';
+        link.href = b.dataset.href ?? '/';
+        dlg.showModal();
+      });
+    });
+    wrap.querySelector('.ps-close')?.addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+
+    chips.forEach((c) => c.addEventListener('click', () => {
+      chips.forEach((o) => { o.classList.toggle('is-on', o === c); o.setAttribute('aria-pressed', o === c ? 'true' : 'false'); });
+      const t = c.dataset.type;
+      active = all.filter((el) => t === 'all' || el.dataset.type === t);
+      all.forEach((el) => el.classList.toggle('is-off', !active.includes(el)));
+      layout();
+      vy += reduce ? 0 : 0.03;
+    }));
+
+    layout();
+    render();
+    addEventListener('resize', layout);
+  });
+</script>
