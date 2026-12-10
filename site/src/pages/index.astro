@@ -2,7 +2,7 @@
 // Home: a kinetic Bauhaus poster. Chapters arrive and leave as you scroll;
 // navigation lives in a dial in the bottom-left corner.
 import Layout from '../layouts/Layout.astro';
-import podcast from '../data/podcast.json';
+import { getEpisodes, LISTEN_LINKS } from '../lib/podcast';
 import featured from '../data/featured.json';
 import Shelf from '../components/Shelf.astro';
 import montaigneData from '../data/montaigne.json';
@@ -43,8 +43,8 @@ const books = (await withImg(bySection('books'))).slice(0, 18);
 
 // Podcast: latest episode leads, the next few follow
 const POD = 'https://podcast.betterworldwithdesign.com';
-const SPOTIFY_SHOW = 'https://open.spotify.com/show/4gzrOdC8LxmIBguCzoLjwM';
-const [latest, ...recent] = podcast.episodes;
+const episodes = await getEpisodes();
+const [latest, ...recent] = episodes;
 const moreEps = recent.slice(0, 6);
 const small = SECTIONS.filter((s) => s.nav === false).map((s) => ({ s, n: bySection(s.folder).length }));
 
@@ -188,8 +188,8 @@ const photos = [
         <div class="pod__actions">
           <button class="pod__play" type="button" data-audio={latest.audio} aria-label={`Play episode ${latest.n}`}><span></span>Play</button>
           <a class="ch__all" href={`${POD}/podcast/${latest.slug}/`}>Episode + transcript ↗</a>
-          <a class="ch__all" href={SPOTIFY_SHOW}>Spotify ↗</a>
         </div>
+        <p class="pod__listen"><span>Listen on</span>{LISTEN_LINKS.map((l) => <a href={l.url} target="_blank" rel="noopener">{l.name}</a>)}</p>
       </div>
       <a class="pod__rings" href={`${POD}/podcast/${latest.slug}/`} aria-label={`Episode ${latest.n}: ${latest.title}`} data-reveal="right">
         <span class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i><i><img src={latest.image} alt="" loading="lazy" decoding="async" /></i></span>
@@ -204,7 +204,7 @@ const photos = [
             </a>
           </li>
         ))}
-        <li class="eps__all"><a href={`${POD}/`}><span>All {podcast.episodes.length} episodes →</span></a></li>
+        <li class="eps__all"><a href={`${POD}/`}><span>All {episodes.length} episodes →</span></a></li>
       </ol>
     </section>
 
@@ -608,6 +608,10 @@ const photos = [
   .pod__title { margin: 0 0 0.9rem; font-size: clamp(1.5rem, 2.8vw, 2.4rem); line-height: 1.05; letter-spacing: -0.02em; max-width: 22ch; }
   .pod__title a { color: var(--paper); text-decoration: none; }
   .pod__title a:hover { color: var(--yellow); }
+  .pod__listen { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem; margin: 1.4rem 0 0; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+  .pod__listen span { color: var(--yellow); }
+  .pod__listen a { color: inherit; text-decoration: none; border-bottom: 2px solid var(--blue); }
+  .pod__listen a:hover { color: var(--yellow); border-color: var(--yellow); }
   .pod__summary { margin: 0 0 1.6rem; max-width: 46ch; color: #cfc8bb; font-size: 1.02rem; }
   .pod__actions { display: flex; align-items: center; flex-wrap: wrap; gap: 1.4rem; }
   .pod__play { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 0.7rem; padding: 0.8rem 1.3rem 0.8rem 0.9rem; background: var(--red); color: var(--paper); font-weight: 700; font-size: 0.8rem; letter-spacing: 0.18em; text-transform: uppercase; }
