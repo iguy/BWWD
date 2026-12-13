@@ -185,6 +185,22 @@ h1,h2,h3,h4,p,li,a,span{text-wrap:pretty}
 #q{width:100%;max-width:560px;font:16px/1.4 inherit;padding:12px 16px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);margin:0 0 16px}
 #q:focus{outline:none;border-color:var(--ink)}
 .toc li.hide,.toc .grp.hide{display:none}
+.tfil{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.tfil[hidden]{display:none}
+.tfil .fl{font:700 13px Archivo,sans-serif;color:var(--soft);align-self:center;margin-right:4px}
+.tfil .fc{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;border-radius:999px;border:2px solid color-mix(in srgb,var(--c,var(--ink)) 50%,var(--line));background:var(--card);color:var(--ink);font:600 14px Archivo,sans-serif;cursor:pointer}
+.tfil .fc span{color:var(--soft);font-weight:400}
+.tfil .fc.on{background:var(--c,var(--ink));border-color:var(--c,var(--ink));color:#fff}.tfil .fc.on span{color:#fff;opacity:.85}
+.toc .grp li a{font-size:16px;line-height:1.35;padding:3px 0}
+.toc .grp li .lt{flex:1 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.toc .grp li a .newb{flex:none;align-self:center}
+.toc .grp:not(.all) li.more{display:none}
+.toc.searching .grp li.more:not(.hide){display:block}
+.toc .grp li.shide,.toc .grp.fhide{display:none}
+.toc.onesec .list{grid-template-columns:minmax(0,1fr)}
+.toc .sall{margin-top:8px;border:2px solid var(--c);background:transparent;color:inherit;border-radius:999px;padding:6px 14px;min-height:36px;font:700 14px Archivo,sans-serif;cursor:pointer}
+.toc.searching .sall{display:none}
+
 .toc .grp{background:color-mix(in srgb,var(--c) 13%,var(--bg));border-radius:14px;padding:12px 18px;margin:0 0 14px;break-inside:avoid}
 .toc .grp h3{margin-top:0}
 .toc li a{display:block;padding:2px 0;text-decoration:none;font-size:17px;line-height:1.45;counter-increment:n}
@@ -213,7 +229,7 @@ h1,h2,h3,h4,p,li,a,span{text-wrap:pretty}
 .plan .refs a span{color:var(--soft)}
 .plan .pend{background:var(--done);padding:10px 20px;font:700 15px Archivo,sans-serif;color:var(--olive)}
 </style>
-<section class="toc" id="contents"><div class="tr"><h2 id="tochead">Contents</h2><input id="q" type="search" placeholder="Search cards and transcripts" aria-label="Search cards" autocomplete="off"></div><p id="qnone" hidden>No matches.</p><div class="list" id="tocgrid"></div></section><section id="planning" hidden><div id="plancols"></div></section><a class="planbtn" hidden></a>
+<section class="toc" id="contents"><div class="tr"><h2 id="tochead">Contents</h2><input id="q" type="search" placeholder="Search cards and transcripts" aria-label="Search cards" autocomplete="off"></div><div class="tfil" id="tfil" role="group" aria-label="Filter by section"></div><div class="tfil tst" id="tst" role="group" aria-label="Filter watch list by status" hidden></div><p id="qnone" hidden>No matches.</p><div class="list" id="tocgrid"></div></section><section id="planning" hidden><div id="plancols"></div></section><a class="planbtn" hidden></a>
 
 <main id="main"></main>
 
@@ -493,10 +509,22 @@ const relHtml=r=>{if(r.miss)return "";const rs=related(r),fs=featured(r);if(!rs.
  return `<div class="rel">${fs.length?`<div class="rrow"><h4>Featured in</h4>${fs.map(f=>`<a class="fchip ${f[0]==="Podcast"?"pod":"blog"}" href="#planning">${f[0]==="Podcast"?"🎙":"✍"} ${esc(f[1])}</a>`).join("")}</div>`:""}${rs.length?`<div class="rrow"><h4>Connected cards</h4>${rs.map(id=>{const x=byId[id],xs=SEC.find(s=>s.id===x.s);return `<a class="rchip" href="#${x.id}" style="--c:${xs.c}"><span class="ri">${x.g?sico(x.g,16):ico(x.s,16)}</span><b>${x.no}</b> ${esc(x.t)}</a>`}).join("")}</div>`:""}</div>`};
 const isNew=r=>r.added&&(Date.now()-new Date(r.added+"T00:00:00").getTime())<7*864e5;
 const newB=r=>(r.s==="music"&&!r.listen?`<span class="newb newsb">News</span>`:"")+(isNew(r)?`<span class="newb">New</span>`:"");
-const grpHtml=s=>`<div class="grp" style="--c:${s.c}"><h3 class="gh3"><a href="#${s.id}"><span class="hcode">${s.code}</span><span class="hico" style="color:${s.c}">${ico(s.id,18)}</span>${esc(s.name)} <span style="font-weight:400;margin:0 6px">(${R.filter(r=>r.s===s.id).length})</span>→</a><span class="gi" style="background:${s.c}">${ico(s.id,18)}</span></h3><ul>${R.filter(r=>r.s===s.id).map(r=>`<li data-k="${esc(norm([r.t,r.by,r.no,r.aka||"",...(r.ing||[]).flat(),r.u&&TX[r.u]?TX[r.u].v:""].join(" ")))}"><a href="#${r.id}"><b>${r.no}</b>${r.g?`<span class="lsi" title="${esc(r.g.name)}">${sico(r.g,16)}</span>`:""}${esc(r.t)}${newB(r)}</a></li>`).join("")}</ul></div>`;
+const LIM=8;const stOf=r=>r.s==="watch"&&r.g?r.g.name:"";
+const grpHtml=s=>{const list=R.filter(r=>r.s===s.id);return `<div class="grp" id="toc-${s.id}" data-s="${s.id}" style="--c:${s.c}"><h3 class="gh3"><a href="#${s.id}"><span class="hcode">${s.code}</span><span class="hico" style="color:${s.c}">${ico(s.id,18)}</span>${esc(s.name)} <span style="font-weight:400;margin:0 6px">(${list.length})</span>→</a><span class="gi" style="background:${s.c}">${ico(s.id,18)}</span></h3><ul>${list.map((r,n)=>`<li${n>=LIM?' class="more"':''} data-st="${esc(stOf(r))}" data-k="${esc(norm([r.t,r.by,r.no,r.aka||"",stOf(r),...(r.ing||[]).flat(),r.u&&TX[r.u]?TX[r.u].v:""].join(" ")))}"><a href="#${r.id}"><b>${r.no}</b>${r.g?`<span class="lsi" title="${esc(r.g.name)}">${sico(r.g,16)}</span>`:""}<span class="lt">${esc(r.t)}</span>${newB(r)}</a></li>`).join("")}</ul>${list.length>LIM?`<button class="sall" type="button" data-n="${list.length}">Show all ${list.length}</button>`:""}</div>`};
 {const sz=SEC.map(s=>R.filter(r=>r.s===s.id).length+3),tot=sz.reduce((a,b)=>a+b,0);let best=1,bd=1e9,acc=0;sz.forEach((v,i)=>{acc+=v;const d=Math.abs(tot/2-acc);if(d<bd&&i<SEC.length-1){bd=d;best=i+1}});
 document.getElementById("tocgrid").innerHTML=`<div>${SEC.slice(0,best).map(grpHtml).join("")}</div><div>${SEC.slice(best).map(grpHtml).join("")}</div>`;}
-const q=document.getElementById("q");q.addEventListener("input",()=>{if(location.hash&&location.hash!=="#contents")location.hash="#contents";const w=norm(q.value).split(" ").filter(Boolean);let any=0;document.querySelectorAll("#tocgrid .grp").forEach(g=>{let n=0;g.querySelectorAll("li").forEach(li=>{const ok=w.every(x=>li.dataset.k.includes(x));li.classList.toggle("hide",!ok);if(ok)n++});g.classList.toggle("hide",!n);any+=n});document.getElementById("qnone").hidden=!!any});
+const q=document.getElementById("q");q.addEventListener("input",()=>{if(location.hash&&location.hash!=="#contents")location.hash="#contents";const w=norm(q.value).split(" ").filter(Boolean);let any=0;document.querySelectorAll("#tocgrid .grp").forEach(g=>{let n=0;g.querySelectorAll("li").forEach(li=>{const ok=w.every(x=>li.dataset.k.includes(x));li.classList.toggle("hide",!ok);if(ok)n++});g.classList.toggle("hide",!n);any+=n});document.getElementById("qnone").hidden=!!any;document.getElementById("contents").classList.toggle("searching",w.length>0)});
+
+{const tf=document.getElementById("tfil"),ts=document.getElementById("tst"),toc=document.getElementById("contents");let fs="",fst="";
+const STS=["Streaming now","Rent or buy","Not found yet","Not in the US"].filter(n=>R.some(r=>stOf(r)===n));
+tf.innerHTML=`<button class="fc on" data-f="">All (${R.length})</button>`+SEC.map(x=>`<button class="fc" data-f="${x.id}" style="--c:${x.c}">${esc(x.name)} <span>${R.filter(r=>r.s===x.id).length}</span></button>`).join("");
+ts.innerHTML=`<span class="fl">Watch status</span><button class="fc on" data-t="">All</button>`+STS.map(n=>`<button class="fc" data-t="${esc(n)}">${esc(n)} <span>${R.filter(r=>stOf(r)===n).length}</span></button>`).join("");
+const apply=()=>{tf.querySelectorAll(".fc").forEach(b=>b.classList.toggle("on",b.dataset.f===fs));ts.querySelectorAll(".fc").forEach(b=>b.classList.toggle("on",b.dataset.t===fst));ts.hidden=fs!=="watch";
+ toc.classList.toggle("onesec",!!fs);document.querySelectorAll("#tocgrid .grp").forEach(g=>{g.classList.toggle("fhide",!!fs&&g.dataset.s!==fs);if(fs&&g.dataset.s===fs)g.classList.add("all")});
+ document.querySelectorAll('#tocgrid .grp[data-s="watch"] li').forEach(li=>li.classList.toggle("shide",!!fst&&li.dataset.st!==fst))};
+tf.addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(!b)return;fs=b.dataset.f;if(fs!=="watch")fst="";if(!fs)document.querySelectorAll("#tocgrid .grp.all").forEach(g=>{g.classList.remove("all");const sb=g.querySelector(".sall");if(sb)sb.textContent="Show all "+sb.dataset.n});apply()});
+ts.addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(!b)return;fst=b.dataset.t;apply()});
+document.getElementById("tocgrid").addEventListener("click",e=>{const b=e.target.closest(".sall");if(!b)return;const g=b.closest(".grp");const on=g.classList.toggle("all");b.textContent=on?"Show fewer":"Show all "+b.dataset.n;if(!on)g.scrollIntoView({block:"nearest"})});}
 let pd={};try{pd=JSON.parse(localStorage.getItem("ait-plan")||"{}")}catch(e){}
 document.getElementById("plancols").innerHTML=PLAN.map(g=>`<div class="pg" style="--c:${g.c}"><h3>${g.k} (${g.items.length})</h3>${g.items.map((it,i)=>{const key=g.k+i;return `<label class="it${pd[key]?" ok":""}"><input type="checkbox" data-p="${key}"${pd[key]?" checked":""}><div><b>${esc(it.t)}</b><p>${esc(it.a)}</p><div class="refs">${it.r.map(id=>{const r=R.find(x=>x.id===id);return r?`<a href="#${r.id}"><span>${r.no}</span> ${esc(r.t)}</a>`:""}).join("")}${(it.x||[]).map(x=>`<a href="${esc(x[1])}">↗ ${esc(x[0])}</a>`).join("")}</div></div></label>`}).join("")}<div class="pend">■ End of ${g.k.toLowerCase()} list</div></div>`).join("");
 document.getElementById("plancols").addEventListener("change",e=>{const c=e.target.closest("[data-p]");if(!c)return;pd[c.dataset.p]=c.checked;if(!c.checked)delete pd[c.dataset.p];c.closest(".it").classList.toggle("ok",c.checked);try{localStorage.setItem("ait-plan",JSON.stringify(pd))}catch(err){}});
