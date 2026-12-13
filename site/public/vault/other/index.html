@@ -75,6 +75,7 @@ if(best){best.classList.add("on");best.setAttribute("aria-current","page")}})();
 .start .tag{display:inline-flex;align-items:center;gap:6px}
 .newb{display:inline-flex;align-items:center;font:800 11px/1 Archivo,sans-serif;letter-spacing:.12em;text-transform:uppercase;background:#fff;color:#1d1b17;padding:5px 9px;border-radius:999px;margin-left:6px;vertical-align:middle}
 .grp .newb{background:#c2410c;color:#fff;padding:3px 7px;font-size:10px}
+.newb.newsb{background:#1d1b17;color:#fff}.grp .newb.newsb{background:#5d7f7a}
 
 .sec>h2 .hi{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;color:#fff;flex:none}
 .subh{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:900;margin:18px 0 0;padding-top:6px}
@@ -491,7 +492,7 @@ const featured=r=>{const o=[];PLAN.forEach(g=>g.items.forEach(it=>{if(it.r.inclu
 const relHtml=r=>{if(r.miss)return "";const rs=related(r),fs=featured(r);if(!rs.length&&!fs.length)return "";
  return `<div class="rel">${fs.length?`<div class="rrow"><h4>Featured in</h4>${fs.map(f=>`<a class="fchip ${f[0]==="Podcast"?"pod":"blog"}" href="#planning">${f[0]==="Podcast"?"🎙":"✍"} ${esc(f[1])}</a>`).join("")}</div>`:""}${rs.length?`<div class="rrow"><h4>Connected cards</h4>${rs.map(id=>{const x=byId[id],xs=SEC.find(s=>s.id===x.s);return `<a class="rchip" href="#${x.id}" style="--c:${xs.c}"><span class="ri">${x.g?sico(x.g,16):ico(x.s,16)}</span><b>${x.no}</b> ${esc(x.t)}</a>`}).join("")}</div>`:""}</div>`};
 const isNew=r=>r.added&&(Date.now()-new Date(r.added+"T00:00:00").getTime())<7*864e5;
-const newB=r=>isNew(r)?`<span class="newb">New</span>`:"";
+const newB=r=>(r.s==="music"&&!r.listen?`<span class="newb newsb">News</span>`:"")+(isNew(r)?`<span class="newb">New</span>`:"");
 const grpHtml=s=>`<div class="grp" style="--c:${s.c}"><h3 class="gh3"><a href="#${s.id}"><span class="hcode">${s.code}</span><span class="hico" style="color:${s.c}">${ico(s.id,18)}</span>${esc(s.name)} <span style="font-weight:400;margin:0 6px">(${R.filter(r=>r.s===s.id).length})</span>→</a><span class="gi" style="background:${s.c}">${ico(s.id,18)}</span></h3><ul>${R.filter(r=>r.s===s.id).map(r=>`<li data-k="${esc(norm([r.t,r.by,r.no,r.aka||"",...(r.ing||[]).flat(),r.u&&TX[r.u]?TX[r.u].v:""].join(" ")))}"><a href="#${r.id}"><b>${r.no}</b>${r.g?`<span class="lsi" title="${esc(r.g.name)}">${sico(r.g,16)}</span>`:""}${esc(r.t)}${newB(r)}</a></li>`).join("")}</ul></div>`;
 {const sz=SEC.map(s=>R.filter(r=>r.s===s.id).length+3),tot=sz.reduce((a,b)=>a+b,0);let best=1,bd=1e9,acc=0;sz.forEach((v,i)=>{acc+=v;const d=Math.abs(tot/2-acc);if(d<bd&&i<SEC.length-1){bd=d;best=i+1}});
 document.getElementById("tocgrid").innerHTML=`<div>${SEC.slice(0,best).map(grpHtml).join("")}</div><div>${SEC.slice(best).map(grpHtml).join("")}</div>`;}
