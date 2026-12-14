@@ -73,6 +73,43 @@ const photos = [
     <div class="poster__shapes" aria-hidden="true">
       <i class="p-circle"></i><i class="p-square"></i><i class="p-tri"></i><i class="p-bar"></i><i class="p-ring"></i>
     </div>
+    <div class="bw-pod">
+      <a class="bw-pod__head" href="https://podcast.betterworldwithdesign.com/podcast/episode-20-dopamine-nation-and-the-focus-i-find-in-an-emergency/">
+        <div class="bw-pod__top">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c89b4a" stroke-width="1.4" aria-hidden="true">
+            <circle cx="12" cy="12" r="2.2" fill="#c89b4a"/>
+            <ellipse cx="12" cy="12" rx="10" ry="3.8"/>
+            <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(60 12 12)"/>
+            <ellipse cx="12" cy="12" rx="10" ry="3.8" transform="rotate(120 12 12)"/>
+          </svg>
+          <span>The Podcast · Ep. 20</span><span class="bw-pod__rule"></span>
+        </div>
+        <div class="bw-pod__title">Dopamine Nation and the focus I find in an emergency</div>
+        <div class="bw-pod__row">
+          <span class="bw-pod__play" aria-hidden="true"><svg width="12" height="14" viewBox="0 0 12 14"><path d="M0 0L12 7L0 14Z" fill="#efe6d6"/></svg></span>
+          <span class="bw-pod__meta"><b>Listen now</b> · more episodes ↓</span>
+          <span class="bw-pod__dots" aria-hidden="true"><i style="background:#a84e3a;border-radius:50%"></i><i style="background:#c89b4a"></i><i style="background:#445a73"></i></span>
+        </div>
+      </a>
+
+      <div class="bw-pod__drop">
+        <div class="bw-pod__inner">
+          <div class="bw-pod__label"><span>Earlier episodes</span><span>Scroll ↕</span></div>
+          <ul class="bw-pod__list">
+            <li><a class="bw-pod__ep" href="https://podcast.betterworldwithdesign.com/podcast/episode-19-queer-mormon-history-what-d-michael-quinns-book-reveals/"><span class="bw-pod__num">19</span><span class="bw-pod__name">Queer Mormon History: What D. Michael Quinn’s Book Reveals</span><span class="bw-pod__len">60m</span></a></li>
+            <li><a class="bw-pod__ep" href="https://podcast.betterworldwithdesign.com/podcast/episode-18-thinking-fast-and-slow-the-two-systems-running-your-life/"><span class="bw-pod__num">18</span><span class="bw-pod__name">Thinking, Fast and Slow: The Two Systems Running Your Life</span><span class="bw-pod__len">31m</span></a></li>
+            <li><a class="bw-pod__ep" href="https://podcast.betterworldwithdesign.com/podcast/episode-17-the-wax-child-the-witch-trial-that-started-with-a-rumor-olga-ravn/"><span class="bw-pod__num">17</span><span class="bw-pod__name">The Wax Child: The Witch Trial That Started With a Rumor</span><span class="bw-pod__len">132m</span></a></li>
+            <li><a class="bw-pod__ep" href="https://podcast.betterworldwithdesign.com/podcast/episode-16-tom-lake-review-why-ann-patchetts-novel-feels-shallow-and-overpraised/"><span class="bw-pod__num">16</span><span class="bw-pod__name">Tom Lake Review: Why Ann Patchett’s Novel Feels Shallow</span><span class="bw-pod__len">11m</span></a></li>
+            <li><a class="bw-pod__ep" href="https://podcast.betterworldwithdesign.com/podcast/episode-15-the-better-world-with-design-book-review-if-we-were-villains/"><span class="bw-pod__num">15</span><span class="bw-pod__name">Book Review: If We Were Villains</span><span class="bw-pod__len">57m</span></a></li>
+            <li><a class="bw-pod__ep" href="https://podcast.betterworldwithdesign.com/podcast/episode-14-working-with-my-20-year-old-self-birth-of-the-answer-engine/"><span class="bw-pod__num">14</span><span class="bw-pod__name">Working with My 20-Year-Old Self: Birth of The Answer Engine</span><span class="bw-pod__len">17m</span></a></li>
+            <li><a class="bw-pod__all" href="https://podcast.betterworldwithdesign.com/">All episodes →</a></li>
+          </ul>
+          <svg class="bw-pod__wave" viewBox="0 0 120 10" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 5 Q7.5 0 15 5 T30 5 T45 5 T60 5 T75 5 T90 5 T105 5 T120 5" fill="none" stroke="#c89b4a" stroke-width="1"/>
+          </svg>
+        </div>
+      </div>
+    </div>
   </header>
 
   <main class="home">
@@ -403,6 +440,21 @@ const photos = [
 
     })();
   </script>
+  <!-- Section scroll strips (tri-stripe bar at the bottom-left of every .ch panel) -->
+  <script is:inline>
+  (function(){
+    var secs=document.querySelectorAll('.ch');
+    secs.forEach(function(s){var i=document.createElement('i');i.className='bw-strip';i.setAttribute('aria-hidden','true');s.appendChild(i);});
+    var t=0;
+    function run(){t=0;var vh=innerHeight;
+      document.querySelectorAll('.bw-strip').forEach(function(b){
+        var r=b.parentElement.getBoundingClientRect();
+        var p=Math.min(1,Math.max(0,(vh-r.top)/(vh+r.height)));
+        b.style.setProperty('--p',p.toFixed(3));});}
+    addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(run);},{passive:true});
+    addEventListener('resize',run);run();
+  })();
+  </script>
   <Fragment slot="footer-extra"> · <a href="/vault/food/" rel="nofollow" style="opacity:.55">Vault 1</a> · <a href="/vault/other/" rel="nofollow" style="opacity:.55">Vault 2</a></Fragment>
 </Layout>
 
@@ -691,4 +743,72 @@ const photos = [
   .marquee a:nth-child(3n+2):hover { background: var(--yellow); }
   .marquee a:nth-child(3n):hover { background: var(--blue); color: var(--paper); }
   .marquee sup { font-size: 0.4em; font-weight: 700; vertical-align: super; }
+
+  /* ---------- BWWD hero podcast overlay + tri-stripe scroll strips ---------- */
+  header.poster{position:relative}
+  .p-bar{background:linear-gradient(to bottom,#a84e3a 0 6px,#c89b4a 6px 12px,#445a73 12px 18px)} /* hero's scroll bar as a red/gold/blue tri-stripe */
+  .ch--pod ol.eps{border-top:0;padding-top:calc(25.6px + 9px);background:linear-gradient(to bottom,#a84e3a 0 3px,#c89b4a 3px 6px,#445a73 6px 9px) top left/100% 9px no-repeat} /* podcast section divider */
+  .ch__num{box-shadow:0 4px 0 0 #a84e3a,0 7px 0 0 #c89b4a,0 10px 0 0 #445a73} /* stripe under every section number badge */
+
+  /* scroll strip at the bottom-left of every section panel (matches the hero) */
+  .ch{position:relative}
+  .bw-strip{position:absolute;left:calc(50% - 50vw);bottom:0;width:24vw;height:18px;z-index:2;pointer-events:none;
+    background:linear-gradient(to bottom,#a84e3a 0 6px,#c89b4a 6px 12px,#445a73 12px 18px);
+    transform:scaleX(calc(1 + var(--p,0) * 3));transform-origin:left center;will-change:transform}
+  @media (prefers-reduced-motion:reduce){.bw-strip{transform:none}}
+  .ch--pod{z-index:3;margin-bottom:-10px} /* tucks .ch--mont's 10px dark top border under the podcast panel so its strip sits on the true edge */
+  .bw-pod{position:absolute;right:calc(5% + 75px);top:28px;width:330px;z-index:5;color:#efe6d6;font-family:Jost,Futura,sans-serif;
+    background:rgba(42,36,33,.82);backdrop-filter:blur(10px) saturate(1.1);-webkit-backdrop-filter:blur(10px);
+    border:1px solid rgba(239,230,214,.55)}
+  .bw-pod::before{content:"";position:absolute;inset:5px;border:1px solid rgba(239,230,214,.18);pointer-events:none}
+  .bw-pod a{color:inherit;text-decoration:none}
+  .bw-pod__head{display:block;padding:18px 20px 16px}
+  .bw-pod__top{display:flex;align-items:center;gap:10px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:#c89b4a}
+  .bw-pod__top svg{flex:none;transition:transform 1.2s cubic-bezier(.22,1,.36,1)}
+  .bw-pod:hover .bw-pod__top svg,.bw-pod:focus-within .bw-pod__top svg{transform:rotate(180deg)}
+  .bw-pod__rule{flex:1;height:1px;background:rgba(239,230,214,.35)}
+  .bw-pod__title{font-size:19px;line-height:1.2;font-weight:600;margin:12px 0 14px}
+  .bw-pod__row{display:flex;align-items:center;gap:12px}
+  .bw-pod__play{width:38px;height:38px;border-radius:50%;background:#a84e3a;display:grid;place-items:center;flex:none;transition:transform .2s}
+  .bw-pod__head:hover .bw-pod__play{transform:scale(1.08)}
+  .bw-pod__meta{font-size:12px;letter-spacing:.08em;color:rgba(239,230,214,.75)}
+  .bw-pod__meta b{color:#efe6d6;font-weight:600}
+  .bw-pod__dots{margin-left:auto;display:flex;gap:5px}
+  .bw-pod__dots i{width:7px;height:7px;display:block}
+
+  /* drop-down: grows like water filling a glass */
+  .bw-pod__drop{display:grid;grid-template-rows:0fr;transition:grid-template-rows .9s cubic-bezier(.22,1,.36,1)}
+  .bw-pod:hover .bw-pod__drop,.bw-pod:focus-within .bw-pod__drop{grid-template-rows:1fr}
+  .bw-pod__inner{overflow:hidden;position:relative}
+  .bw-pod__label{display:flex;justify-content:space-between;margin:0 20px;padding:10px 0 6px;border-top:1px solid rgba(239,230,214,.3);
+    font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:rgba(239,230,214,.55)}
+  .bw-pod__list{list-style:none;margin:0;padding:0 12px 0 20px;max-height:318px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#c89b4a transparent}
+  .bw-pod__list::-webkit-scrollbar{width:3px}
+  .bw-pod__list::-webkit-scrollbar-thumb{background:#c89b4a}
+  .bw-pod__list li{opacity:0;transform:translateY(-10px);filter:blur(3px);
+    transition:opacity .5s ease,transform .7s cubic-bezier(.22,1,.36,1),filter .5s ease}
+  .bw-pod:hover .bw-pod__list li,.bw-pod:focus-within .bw-pod__list li{opacity:1;transform:none;filter:none}
+  .bw-pod:hover .bw-pod__list li:nth-child(1){transition-delay:.12s}
+  .bw-pod:hover .bw-pod__list li:nth-child(2){transition-delay:.18s}
+  .bw-pod:hover .bw-pod__list li:nth-child(3){transition-delay:.24s}
+  .bw-pod:hover .bw-pod__list li:nth-child(4){transition-delay:.30s}
+  .bw-pod:hover .bw-pod__list li:nth-child(5){transition-delay:.36s}
+  .bw-pod:hover .bw-pod__list li:nth-child(n+6){transition-delay:.42s}
+  .bw-pod__ep{display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(239,230,214,.12);transition:padding .3s,color .3s}
+  .bw-pod__ep:hover,.bw-pod__ep:focus-visible{color:#c89b4a;padding-left:6px}
+  .bw-pod__num{font-size:10px;letter-spacing:.15em;color:#c89b4a;font-weight:600;flex:none;width:28px}
+  .bw-pod__name{font-size:13px;line-height:1.3;flex:1}
+  .bw-pod__len{font-size:10px;color:rgba(239,230,214,.5);flex:none}
+  .bw-pod__all{display:block;padding:12px 0 4px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:#c89b4a}
+
+  /* water line along the bottom while open */
+  .bw-pod__wave{display:block;width:200%;height:10px;margin-top:6px;opacity:0;transition:opacity .6s .3s}
+  .bw-pod:hover .bw-pod__wave,.bw-pod:focus-within .bw-pod__wave{opacity:1;animation:bwWave 4s linear infinite}
+  @keyframes bwWave{to{transform:translateX(-50%)}}
+
+  @media (max-width:900px){
+    .bw-pod{position:relative;right:auto;top:auto;width:auto;margin:24px}
+    .bw-pod__drop{grid-template-rows:1fr}.bw-pod__list li{opacity:1;transform:none;filter:none}}
+  @media (prefers-reduced-motion:reduce){
+    .bw-pod *{transition:none!important;animation:none!important}}
 </style>
