@@ -15,6 +15,7 @@ const { story, newer, older } = Astro.props;
 const { Content } = await render(story);
 const { title, description, pubDate, photoCount } = story.data;
 const immersive = story.data.layout === 'immersive';
+const rounded = story.data.frame === 'rounded';
 // Grouped stories (e.g. cities) link to the others in their group at the foot of the page.
 const group = story.data.group;
 const siblings = group
@@ -53,7 +54,7 @@ const jsonLd = {
     </div>
   )}
 
-  <main class:list={{ immersive }} data-norate={story.id === 'best-of' ? '' : undefined}>
+  <main class:list={{ immersive, rounded }} data-norate={story.id === 'best-of' ? '' : undefined}>
 
     <article class="story">
       <Content />
@@ -353,6 +354,22 @@ const jsonLd = {
     .story :global(.photos-4) { flex-wrap: wrap; }
     .story :global(.photos-4 figure) { flex: 0 0 calc(50% - 4px); }
   }
+
+
+  /* ---------- Rounded frame (frame: rounded) ---------- */
+  .rounded .story :global(figure img) {
+    border-radius: 14px;
+    box-shadow: 0 0 0 1px rgba(239, 230, 214, 0.10), 0 24px 48px -24px rgba(0, 0, 0, 0.75);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.2s;
+  }
+  .rounded .story :global(figure.wide img) { border-radius: 20px; }
+  .rounded .story :global(figure img:hover) {
+    opacity: 1;
+    transform: translateY(-3px);
+    box-shadow: 0 0 0 1px rgba(200, 129, 58, 0.55), 0 32px 60px -24px rgba(0, 0, 0, 0.85);
+  }
+  .rounded .story :global(.photos) { gap: 16px; }
+  @media (prefers-reduced-motion: reduce) { .rounded .story :global(figure img:hover) { transform: none; } }
 
   /* ---------- Immersive stories (layout: immersive) ---------- */
   :global(html:has(main.immersive)) { background: #0f0d0b; }

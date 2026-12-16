@@ -5,6 +5,8 @@ pubDate: "2023-06-02"
 cover: "/photography/asheville-rugby/gary-crossey-ball-air-defender-reaches-passer-asheville-rugby.jpg"
 tags: []
 group: "rugby"
+theme: "dark"
+frame: "rounded"
 legacy: true
 photoCount: 18
 ---
@@ -29,7 +31,7 @@ photoCount: 18
 
 <h2>Game face</h2>
 
-<div class="photos photos-3"><figure style="--ar:0.8000"><img src="/photography/asheville-rugby/gary-crossey-head-shoulders-player-standing-field-watching-asheville-rugby.jpg" data-full="/photography/asheville-rugby/gary-crossey-head-shoulders-player-standing-field-watching-asheville-rugby-full.jpg" width="400" height="500" alt="Head and shoulders of a player standing on the field, watching the drill" loading="lazy" decoding="async"></figure><figure style="--ar:0.8000"><img src="/photography/asheville-rugby/gary-crossey-player-running-toward-camera-eyes-fixed-asheville-rugby.jpg" data-full="/photography/asheville-rugby/gary-crossey-player-running-toward-camera-eyes-fixed-asheville-rugby-full.jpg" width="400" height="500" alt="Player running toward the camera, eyes fixed ahead" loading="lazy" decoding="async"></figure><figure style="--ar:0.8000"><img src="/photography/asheville-rugby/gary-crossey-forward-green-gold-shirt-ball-hand-asheville-rugby.jpg" data-full="/photography/asheville-rugby/gary-crossey-forward-green-gold-shirt-ball-hand-asheville-rugby-full.jpg" width="460" height="575" alt="Forward in a green and gold shirt, ball in hand, looking for the pass" loading="lazy" decoding="async"></figure></div>
+<div class="photos photos-3"><figure style="--ar:0.8000"><img src="/photography/asheville-rugby/gary-crossey-head-shoulders-player-standing-field-watching-asheville-rugby.jpg" data-full="/photography/asheville-rugby/gary-crossey-head-shoulders-player-standing-field-watching-asheville-rugby-full.jpg" width="400" height="500" alt="Head and shoulders of a player standing on the field, watching the drill" loading="lazy" decoding="async"></figure><figure style="--ar:0.8000"><img src="/photography/asheville-rugby/gary-crossey-forward-green-gold-shirt-ball-hand-asheville-rugby.jpg" data-full="/photography/asheville-rugby/gary-crossey-forward-green-gold-shirt-ball-hand-asheville-rugby-full.jpg" width="460" height="575" alt="Forward in a green and gold shirt, ball in hand, looking for the pass" loading="lazy" decoding="async"></figure><figure style="--ar:0.8000"><img src="/photography/asheville-rugby/gary-crossey-player-running-toward-camera-eyes-fixed-asheville-rugby.jpg" data-full="/photography/asheville-rugby/gary-crossey-player-running-toward-camera-eyes-fixed-asheville-rugby-full.jpg" width="400" height="500" alt="Player running toward the camera, eyes fixed ahead" loading="lazy" decoding="async"></figure></div>
 
 <h2>The squad</h2>
 
