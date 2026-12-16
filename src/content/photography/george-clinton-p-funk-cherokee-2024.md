@@ -7,7 +7,7 @@ tags: ["live music"]
 theme: "dark"
 group: "live"
 coverPosition: "center 40%"
-photoCount: 4
+photoCount: 5
 ---
 
 <section class="act bleed">
@@ -21,5 +21,7 @@ photoCount: 4
 
 <div class="photos photos-3"><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-band-stage-under-one-nation-under-live-music.jpg" width="1012" height="1800" alt="Band on stage under a One Nation Under a Groove banner" loading="lazy" decoding="async"></figure><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-full-stage-performers-seen-over-packed-live-music.jpg" width="1012" height="1800" alt="Full stage of performers seen over a packed theatre crowd" loading="lazy" decoding="async"></figure><figure style="--ar:0.5622"><img src="/photography/live-music/gary-crossey-costumed-performers-crowding-front-stage-live-music.jpg" width="1012" height="1800" alt="Costumed performers crowding the front of the stage" loading="lazy" decoding="async"></figure></div>
 
+
+<figure class="wide"><img src="/photography/live-music/gary-crossey-live-show-photographed-live-music.jpg" alt="Crowd with hands raised under the stage lights at George Clinton and P-Funk" loading="lazy" decoding="async"></figure>
 
 <p><a href="/live-music/">← All live shows</a></p>

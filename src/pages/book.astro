@@ -145,7 +145,7 @@ const uses = [
   .choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 1rem; }
   .choice { display: flex; gap: 0.75rem; align-items: flex-start; padding: 0.9rem 1rem; border: 1px solid var(--rule); background: var(--paper-deep); cursor: pointer; transition: border-color 0.15s, background 0.15s; }
   .choice:hover { border-color: var(--brass); }
-  .choice:has(input:checked) { border-color: #c8813a; background: #f3e6cf; }
+  .choice:has(input:checked) { border-color: #c8813a; background: #2b241d; }
   .choice input { margin-top: 0.3rem; width: 18px; height: 18px; accent-color: #c8813a; flex: none; }
   .choice strong { display: block; font-weight: 600; font-size: 1rem; }
   .choice small { display: block; color: var(--ink-soft); font-size: 0.85rem; line-height: 1.4; }
@@ -153,14 +153,14 @@ const uses = [
   label:not(.choice) { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.95rem; font-weight: 600; }
   .full { margin-top: 0.25rem; }
   .opt { font-weight: 400; color: var(--ink-soft); }
-  input:not([type='checkbox']), select, textarea { font: inherit; font-weight: 400; font-size: 1rem; color: var(--ink); background: #faf5ea; border: 1px solid var(--rule); padding: 0.7rem 0.8rem; border-radius: 0; width: 100%; }
+  input:not([type='checkbox']), select, textarea { font: inherit; font-weight: 400; font-size: 1rem; color: var(--ink); background: #221e19; border: 1px solid var(--rule); padding: 0.7rem 0.8rem; border-radius: 0; width: 100%; }
   input:focus, select:focus, textarea:focus, .choice:focus-within { outline: 2px solid #c8813a; outline-offset: 1px; }
   .hp { position: absolute; left: -9999px; }
-  .error { color: #a3341f; font-size: 0.9rem; margin: 0.75rem 0 0; }
+  .error { color: #e07a5f; font-size: 0.9rem; margin: 0.75rem 0 0; }
   .submit { font: inherit; font-weight: 600; font-size: 1.05rem; background: #1a1714; color: #efe6d6; border: 0; padding: 1rem 1.75rem; cursor: pointer; border-bottom: 3px solid #c8813a; }
   .submit:hover { background: #2b241d; }
   .status { margin: 1.25rem 0 0; font-size: 1rem; }
-  .status.ok { color: #2f5d1e; }
+  .status.ok { color: #8fbf6a; }
   .submit:disabled { opacity: 0.7; cursor: wait; }
   .done { background: #1a1714; color: #efe6d6; border-bottom: 4px solid #c8813a; padding: 2.25rem 2rem; outline: none; }
   .done h2 { color: #efe6d6; font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 0.25rem 0 1rem; }
@@ -168,6 +168,6 @@ const uses = [
   .done strong { color: #efe6d6; }
   .done a { color: #c8813a; }
   .done-mark { font-size: 2.25rem; line-height: 1; color: #c8813a; margin: 0 !important; }
-  .status.bad { color: #a3341f; }
+  .status.bad { color: #e07a5f; }
   @media (max-width: 640px) { .choices, .fields { grid-template-columns: 1fr; } }
 </style>

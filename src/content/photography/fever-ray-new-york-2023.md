@@ -7,7 +7,7 @@ tags: ["live music"]
 theme: "dark"
 group: "live"
 coverPosition: "center 16%"
-photoCount: 13
+photoCount: 12
 ---
 
 <section class="act bleed">
@@ -21,7 +21,6 @@ photoCount: 13
 
 <figure class="wide"><img src="/photography/live-music/gary-crossey-fever-ray-performing-live-stage-live-music.jpg" alt="Fever Ray performing live on stage" loading="lazy" decoding="async"><figcaption>Fever Ray</figcaption></figure>
 
-<figure class="wide"><img src="/photography/live-music/gary-crossey-live-show-photographed-live-music.jpg" alt="Live show photographed by Gary Crossey" loading="lazy" decoding="async"></figure>
 
 
 

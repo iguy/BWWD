@@ -147,7 +147,7 @@ const mail = 'mailto:garycrossey@irishguy.us?subject=Photography';
 </Layout>
 
 <style>
-  :root { --night: #1a1714; --night-soft: #2b241d; }
+  :root { --night: #1a1714; --night-soft: #2b241d; --cream: #ece4d2; }
   .wrap { max-width: var(--wide); margin: 0 auto; padding: 0 16px; }
   main { max-width: var(--wide); margin: 0 auto; padding: 0 16px; scroll-margin-top: 1rem; }
   .eyebrow {
@@ -163,21 +163,21 @@ const mail = 'mailto:garycrossey@irishguy.us?subject=Photography';
   .btn {
     display: inline-block;
     padding: 0.8rem 1.4rem;
-    background: var(--paper);
+    background: var(--cream);
     color: var(--night);
     text-decoration: none;
     font-size: 0.95rem;
     font-weight: 600;
     letter-spacing: 0.02em;
-    border: 1px solid var(--paper);
+    border: 1px solid var(--cream);
     transition: background 0.2s, color 0.2s;
   }
-  .btn:hover { background: transparent; color: var(--paper); }
-  .btn-ghost { background: transparent; color: var(--paper); }
-  .btn-ghost:hover { background: var(--paper); color: var(--night); }
+  .btn:hover { background: transparent; color: var(--cream); }
+  .btn-ghost { background: transparent; color: var(--cream); }
+  .btn-ghost:hover { background: var(--cream); color: var(--night); }
 
   /* 1. Hero: dark band, photo mosaic, short headline */
-  .hero { background: var(--night); color: var(--paper); padding: 2.5rem 0 3.5rem; }
+  .hero { background: var(--night); color: var(--cream); padding: 2.5rem 0 3.5rem; }
   .hero .eyebrow { color: #c8813a; }
   .mosaic {
     display: grid;
@@ -200,7 +200,7 @@ const mail = 'mailto:garycrossey@irishguy.us?subject=Photography';
     align-items: end;
     margin-top: 2.25rem;
   }
-  .hero h1 { color: var(--paper); font-size: clamp(2.1rem, 4.6vw, 3.6rem); font-weight: 400; margin: 0; }
+  .hero h1 { color: var(--cream); font-size: clamp(2.1rem, 4.6vw, 3.6rem); font-weight: 400; margin: 0; }
   .hero-side p { margin: 0 0 1.25rem; color: #d6ccb6; font-size: 1.05rem; }
   .buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 
@@ -286,10 +286,10 @@ const mail = 'mailto:garycrossey@irishguy.us?subject=Photography';
   .about-link:hover { text-decoration: underline; }
 
   /* 4. Contact on a dark panel */
-  .contact-panel { background: var(--night); color: var(--paper); padding: 2.25rem 0; }
+  .contact-panel { background: var(--night); color: var(--cream); padding: 2.25rem 0; }
   .contact { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.5rem 2rem; }
   .contact p { margin: 0; color: #d6ccb6; }
-  .contact a { color: var(--paper); }
+  .contact a { color: var(--cream); }
   .contact a:hover { color: var(--brass-decorative, #c8a46a); }
   .contact a.btn-book { color: #c8813a; font-weight: 600; text-decoration: none; }
 
